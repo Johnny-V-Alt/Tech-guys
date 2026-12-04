@@ -72,11 +72,11 @@ export function Portal() {
   const queryClient = useQueryClient()
   const refresh = () => queryClient.invalidateQueries({ queryKey: ["portal"] })
   const isHome = path === "/", title = path === "/admin" ? "运行与管理" : nav.find(n => n[0] === path)?.[2] || "资讯详情"
-  useEffect(() => { document.title = `${isHome ? "科技资讯，值得读的变化" : title} · 知潮` }, [title, isHome])
+  useEffect(() => { document.title = `${isHome ? "科技资讯，值得读的变化" : title} · Tech-guys` }, [title, isHome])
   const closeMenu = () => setMobileMenu(false)
   return <div className={`portal ${darkTheme ? "discovery-mode" : ""} ${isHome ? "feed-mode" : ""} ${path.startsWith("/articles/") ? "reader-mode" : ""}`}>
     <a className="skip-link" href="#content">跳至正文</a>
-    <header className="masthead"><a href="/" className="brand" aria-label="知潮首页"><span className="brand-mark"><Icon name="news" size={23} /></span><strong>知潮<span>科技资讯</span></strong></a>
+    <header className="masthead"><a href="/" className="brand" aria-label="Tech-guys首页"><span className="brand-mark"><Icon name="news" size={23} /></span><strong>Tech-guys<span>科技资讯</span></strong></a>
 
       <form action="/" className="top-search" role="search"><Icon name="search" size={18} /><input aria-label="搜索资讯" name="q" maxLength={200} placeholder="搜索科技资讯、工具、关键词" defaultValue={params.get("q") || ""} key={params.get("q")} /><button type="submit" aria-label="提交搜索">搜索</button><input type="hidden" name="window" value="all" /></form>
       <button className="icon-button refresh-button" onClick={refresh} aria-label="刷新已入库数据" title="刷新已入库数据"><Icon name="refresh" /></button><button className="icon-button menu-button" onClick={() => setMobileMenu(!mobileMenu)} aria-expanded={mobileMenu} aria-label="展开导航"><Icon name="menu" /></button>
@@ -97,7 +97,7 @@ export function Portal() {
         : path === "/admin" ? <Admin />
         : path === "/hot" ? <><PageHead eyebrow="UPSTREAM · NEWSNOW" title="平台热榜" description="直接复用 NewsNow 的科技来源卡片和抓取接口。热度榜单未经本站质量评选，采集与分析范围以信息来源页为准。" /><div className="hot-grid"><CardWrapper id="ithome" /><CardWrapper id="solidot" /><CardWrapper id="hackernews" /></div></>
         : <Empty title="没有找到这个页面"><a href="/">返回最新资讯</a></Empty>}
-      <footer className="portal-footer"><span>知潮 · 看见科技的变化</span><p>基于 <a href="https://github.com/newsnext/newsnow" target="_blank" rel="noreferrer">NewsNow</a> 与 <a href="https://github.com/sansan0/TrendRadar" target="_blank" rel="noreferrer">TrendRadar</a> 构建 · 界面改编自 <a href="https://github.com/dailydotdev/apps" target="_blank" rel="noreferrer">daily.dev</a> / <a href="https://github.com/RSSNext/Folo" target="_blank" rel="noreferrer">Folo</a> · 时间均为北京时间</p><a href="https://github.com/Johnny-V-Alt/zhichao-tech-news" target="_blank" rel="noreferrer">项目源码 ↗</a><a href="/sources">来源与说明 <Icon name="arrow" size={14} /></a></footer>
+      <footer className="portal-footer"><span>Tech-guys · 看见科技的变化</span><p>基于 <a href="https://github.com/newsnext/newsnow" target="_blank" rel="noreferrer">NewsNow</a> 与 <a href="https://github.com/sansan0/TrendRadar" target="_blank" rel="noreferrer">TrendRadar</a> 构建 · 界面改编自 <a href="https://github.com/dailydotdev/apps" target="_blank" rel="noreferrer">daily.dev</a> / <a href="https://github.com/RSSNext/Folo" target="_blank" rel="noreferrer">Folo</a> · 时间均为北京时间</p><a href="https://github.com/Johnny-V-Alt/zhichao-tech-news" target="_blank" rel="noreferrer">项目源码 ↗</a><a href="/sources">来源与说明 <Icon name="arrow" size={14} /></a></footer>
     </main>
     <nav className="mobile-dock" aria-label="手机导航">{nav.slice(0, 4).map(([url, icon, name]) => <a key={url} href={url} aria-current={path === url ? "page" : undefined} className={path === url ? "active" : ""}><Icon name={icon} size={19} />{name}</a>)}</nav>
   </div>

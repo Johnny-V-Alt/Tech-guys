@@ -1,5 +1,5 @@
 {
-  "name": "newsnow",
+  "name": "tech-guys",
   "type": "module",
   "version": "0.0.43",
   "private": true,
@@ -9,7 +9,7 @@
     "email": "orongxing@gmail.com",
     "name": "ourongxing"
   },
-  "homepage": "https://github.com/ourongxing/newsnow",
+  "homepage": "https://github.com/Johnny-V-Alt/zhichao-tech-news",
   "scripts": {
     "dev": "npm run presource && cross-env NODE_OPTIONS=--use-env-proxy vite dev",
     "build": "npm run presource && vite build",

@@ -22,7 +22,7 @@ try {
         $url = "http://127.0.0.1:4320/admin#access=$localKey"
     }
     if (-not $NoBrowser) { Start-Process $url }
-    Write-Output '知潮已启动：http://127.0.0.1:4320/'
+    Write-Output 'Tech-guys已启动：http://127.0.0.1:4320/'
     Write-Output '此窗口保持网站运行。Ctrl+C停止；关闭浏览器不会停止采集。'
     if ($ownedServer) { Wait-Process -Id $ownedServer.Id }
 } finally {

@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'scripts\env.ps1')
-Write-Output '知潮：本机运行检查'
+Write-Output 'Tech-guys：本机运行检查'
 foreach ($required in @('web\dist\output\server\index.mjs','web\node_modules','vendor\TrendRadar\LICENSE','web\LICENSE','config\sources.json','config\editorial.json')) {
     if (-not (Test-Path -LiteralPath (Join-Path $appRoot $required))) { throw "缺少：$required" }
 }

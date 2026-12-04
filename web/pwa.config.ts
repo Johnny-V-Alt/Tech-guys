@@ -7,10 +7,10 @@ const pwaOption: Partial<VitePWAOptions> = {
   includeAssets: ["icon.svg", "apple-touch-icon.png"],
   filename: "swx.js",
   manifest: {
-    name: "知潮 · 科技资讯",
-    short_name: "知潮 · 科技资讯",
+    name: "Tech-guys · 科技资讯",
+    short_name: "Tech-guys",
     description: "聚合计算机领域的资讯，带着来源读科技",
-    theme_color: "#087f80",
+    theme_color: "#0066cc",
     icons: [{ src: "icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }],
   },
   workbox: {
