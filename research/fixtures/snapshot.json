@@ -1,0 +1,1527 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T00:00:00Z",
+  "as_of": "2026-12-05T00:00:00Z",
+  "provenance": {
+    "kind": "synthetic",
+    "real_world_claims": false
+  },
+  "articles": [
+    {
+      "id": "aster-launch",
+      "canonical_url": "https://maker.example.invalid/aster-launch",
+      "title": "AsterPad 2 launch notes",
+      "published_at": "2026-11-11T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "AsterPad 2 launch notes. AsterPad 2 launched on 2026-11-11. The initial list price was 120 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "464e5a71169dc2ab3d0ec9df5098939c019d4e9f5a404979f38444f24197bd65",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "computing"
+      ],
+      "event_id": "event-aster",
+      "dedup_key": "aster-launch"
+    },
+    {
+      "id": "aster-lab",
+      "canonical_url": "https://lab.example.invalid/aster-lab",
+      "title": "AsterPad 2 independent runtime test",
+      "published_at": "2026-11-11T10:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "AsterPad 2 independent laboratory notes. North Testing measured 9 hours of battery runtime using workload R on a loaned sample. This is an observed test result, not a manufacturer guarantee.",
+      "content_sha256": "b90ca9b872f450c3965cf0f49c976704dd886a3cb56e1920ae23e34611ac3f3d",
+      "source_id": "synthetic-lab",
+      "source_name": "Fictional North Testing",
+      "source_kind": "independent",
+      "sources": [
+        {
+          "id": "synthetic-lab",
+          "source_id": "synthetic-lab",
+          "name": "Fictional North Testing",
+          "kind": "independent",
+          "url": "https://lab.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "computing"
+      ],
+      "event_id": "event-aster",
+      "dedup_key": "aster-lab"
+    },
+    {
+      "id": "aster-correction",
+      "canonical_url": "https://maker.example.invalid/aster-correction",
+      "title": "AsterPad 2 price correction",
+      "published_at": "2026-11-11T11:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "AsterPad 2 correction notice. The list price is corrected to 115 credits, replacing the initial 120 credits. The launch date remains 2026-11-11. The corrected price supersedes the earlier launch notice.",
+      "content_sha256": "4aaa0281c3f1914f941d110858db67e63c5e0dfd6382e9e9b851ef0a83bd47f9",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "computing"
+      ],
+      "event_id": "event-aster",
+      "dedup_key": "aster-correction"
+    },
+    {
+      "id": "aster-reprint",
+      "canonical_url": "https://mirror.example.invalid/aster-reprint",
+      "title": "Reprint: AsterPad 2 launch notes",
+      "published_at": "2026-11-11T12:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "AsterPad 2 launch notes. AsterPad 2 launched on 2026-11-11. The initial list price was 120 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "464e5a71169dc2ab3d0ec9df5098939c019d4e9f5a404979f38444f24197bd65",
+      "source_id": "synthetic-mirror",
+      "source_name": "Fictional Notice Mirror",
+      "source_kind": "reprint",
+      "sources": [
+        {
+          "id": "synthetic-mirror",
+          "source_id": "synthetic-mirror",
+          "name": "Fictional Notice Mirror",
+          "kind": "reprint",
+          "url": "https://mirror.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "computing"
+      ],
+      "event_id": "event-aster",
+      "dedup_key": "aster-launch"
+    },
+    {
+      "id": "aster-old",
+      "canonical_url": "https://maker.example.invalid/aster-old",
+      "title": "AsterPad 1 archive",
+      "published_at": "2025-06-10T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "AsterPad 1 historical archive. The previous generation launched on 2025-06-10 at 80 credits. This archive describes the previous generation, not the current AsterPad 2 release.",
+      "content_sha256": "fc117aa04c203608ae1e708680029df42f16a85b350f65b2299cc685e78f7648",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "computing"
+      ],
+      "event_id": "event-aster",
+      "dedup_key": "aster-old"
+    },
+    {
+      "id": "aster-missing",
+      "canonical_url": "https://maker.example.invalid/aster-missing",
+      "title": "AsterPad 2: coolant recipe",
+      "published_at": "2026-11-11T14:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "missing",
+      "content_text": "",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "computing"
+      ],
+      "event_id": "event-aster",
+      "dedup_key": "aster-missing"
+    },
+    {
+      "id": "boreal-launch",
+      "canonical_url": "https://maker.example.invalid/boreal-launch",
+      "title": "BorealCompiler 4 launch notes",
+      "published_at": "2026-11-12T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "BorealCompiler 4 launch notes. BorealCompiler 4 launched on 2026-11-12. The initial list price was 240 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "fc7e78b2986d029d8d66c3f7be5ae9708d5628586adb4f837c0bc7cdf1ac2ac1",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-boreal",
+      "dedup_key": "boreal-launch"
+    },
+    {
+      "id": "boreal-lab",
+      "canonical_url": "https://lab.example.invalid/boreal-lab",
+      "title": "BorealCompiler 4 independent runtime test",
+      "published_at": "2026-11-12T10:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "BorealCompiler 4 independent laboratory notes. North Testing measured 11 hours of battery runtime using workload R on a loaned sample. This is an observed test result, not a manufacturer guarantee.",
+      "content_sha256": "508303fdd041fba39d0a7f46aabc03b3c44f1a9305b1a96127f6b7ec2783fcaf",
+      "source_id": "synthetic-lab",
+      "source_name": "Fictional North Testing",
+      "source_kind": "independent",
+      "sources": [
+        {
+          "id": "synthetic-lab",
+          "source_id": "synthetic-lab",
+          "name": "Fictional North Testing",
+          "kind": "independent",
+          "url": "https://lab.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-boreal",
+      "dedup_key": "boreal-lab"
+    },
+    {
+      "id": "boreal-correction",
+      "canonical_url": "https://maker.example.invalid/boreal-correction",
+      "title": "BorealCompiler 4 price correction",
+      "published_at": "2026-11-12T11:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "BorealCompiler 4 correction notice. The list price is corrected to 225 credits, replacing the initial 240 credits. The launch date remains 2026-11-12. The corrected price supersedes the earlier launch notice.",
+      "content_sha256": "7af02ee7fb00d9b142e2459f3c4d42948ec6aa8f9277d0f0525a9db9818c467e",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-boreal",
+      "dedup_key": "boreal-correction"
+    },
+    {
+      "id": "boreal-reprint",
+      "canonical_url": "https://mirror.example.invalid/boreal-reprint",
+      "title": "Reprint: BorealCompiler 4 launch notes",
+      "published_at": "2026-11-12T12:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "BorealCompiler 4 launch notes. BorealCompiler 4 launched on 2026-11-12. The initial list price was 240 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "fc7e78b2986d029d8d66c3f7be5ae9708d5628586adb4f837c0bc7cdf1ac2ac1",
+      "source_id": "synthetic-mirror",
+      "source_name": "Fictional Notice Mirror",
+      "source_kind": "reprint",
+      "sources": [
+        {
+          "id": "synthetic-mirror",
+          "source_id": "synthetic-mirror",
+          "name": "Fictional Notice Mirror",
+          "kind": "reprint",
+          "url": "https://mirror.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-boreal",
+      "dedup_key": "boreal-launch"
+    },
+    {
+      "id": "boreal-old",
+      "canonical_url": "https://maker.example.invalid/boreal-old",
+      "title": "BorealCompiler 3 archive",
+      "published_at": "2025-06-10T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "BorealCompiler 3 historical archive. The previous generation launched on 2025-06-10 at 190 credits. This archive describes the previous generation, not the current BorealCompiler 4 release.",
+      "content_sha256": "26cc660951577579c478e370718cd0c2241b487e15909a7f83f0fa88003bfd08",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-boreal",
+      "dedup_key": "boreal-old"
+    },
+    {
+      "id": "boreal-missing",
+      "canonical_url": "https://maker.example.invalid/boreal-missing",
+      "title": "BorealCompiler 4: private signing key",
+      "published_at": "2026-11-12T14:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "missing",
+      "content_text": "",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-boreal",
+      "dedup_key": "boreal-missing"
+    },
+    {
+      "id": "cedar-launch",
+      "canonical_url": "https://maker.example.invalid/cedar-launch",
+      "title": "CedarVault 3 launch notes",
+      "published_at": "2026-11-13T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "CedarVault 3 launch notes. CedarVault 3 launched on 2026-11-13. The initial list price was 360 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "5bf7358bd3643639293458c3e487be0e5dc74aca536e170df057627a9a122a39",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "security"
+      ],
+      "event_id": "event-cedar",
+      "dedup_key": "cedar-launch"
+    },
+    {
+      "id": "cedar-lab",
+      "canonical_url": "https://lab.example.invalid/cedar-lab",
+      "title": "CedarVault 3 independent runtime test",
+      "published_at": "2026-11-13T10:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "CedarVault 3 independent laboratory notes. North Testing measured 13 hours of battery runtime using workload R on a loaned sample. This is an observed test result, not a manufacturer guarantee.",
+      "content_sha256": "942a49c89b47a0d869de4671797b7f3345098adf7feff7df362c4526a881c20a",
+      "source_id": "synthetic-lab",
+      "source_name": "Fictional North Testing",
+      "source_kind": "independent",
+      "sources": [
+        {
+          "id": "synthetic-lab",
+          "source_id": "synthetic-lab",
+          "name": "Fictional North Testing",
+          "kind": "independent",
+          "url": "https://lab.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "security"
+      ],
+      "event_id": "event-cedar",
+      "dedup_key": "cedar-lab"
+    },
+    {
+      "id": "cedar-correction",
+      "canonical_url": "https://maker.example.invalid/cedar-correction",
+      "title": "CedarVault 3 price correction",
+      "published_at": "2026-11-13T11:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "CedarVault 3 correction notice. The list price is corrected to 340 credits, replacing the initial 360 credits. The launch date remains 2026-11-13. The corrected price supersedes the earlier launch notice.",
+      "content_sha256": "d22f102156493bf4d9bbcb5195c5d9792a6f9f2f669d564085ec4c8b161eb7ce",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "security"
+      ],
+      "event_id": "event-cedar",
+      "dedup_key": "cedar-correction"
+    },
+    {
+      "id": "cedar-reprint",
+      "canonical_url": "https://mirror.example.invalid/cedar-reprint",
+      "title": "Reprint: CedarVault 3 launch notes",
+      "published_at": "2026-11-13T12:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "CedarVault 3 launch notes. CedarVault 3 launched on 2026-11-13. The initial list price was 360 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "5bf7358bd3643639293458c3e487be0e5dc74aca536e170df057627a9a122a39",
+      "source_id": "synthetic-mirror",
+      "source_name": "Fictional Notice Mirror",
+      "source_kind": "reprint",
+      "sources": [
+        {
+          "id": "synthetic-mirror",
+          "source_id": "synthetic-mirror",
+          "name": "Fictional Notice Mirror",
+          "kind": "reprint",
+          "url": "https://mirror.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "security"
+      ],
+      "event_id": "event-cedar",
+      "dedup_key": "cedar-launch"
+    },
+    {
+      "id": "cedar-old",
+      "canonical_url": "https://maker.example.invalid/cedar-old",
+      "title": "CedarVault 2 archive",
+      "published_at": "2025-06-10T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "CedarVault 2 historical archive. The previous generation launched on 2025-06-10 at 280 credits. This archive describes the previous generation, not the current CedarVault 3 release.",
+      "content_sha256": "2d0e08bbd6124b950cdd8dde7688a183b3d2e29107d72a169c7136709db163ad",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "security"
+      ],
+      "event_id": "event-cedar",
+      "dedup_key": "cedar-old"
+    },
+    {
+      "id": "cedar-missing",
+      "canonical_url": "https://maker.example.invalid/cedar-missing",
+      "title": "CedarVault 3: unannounced audit budget",
+      "published_at": "2026-11-13T14:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "missing",
+      "content_text": "",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "security"
+      ],
+      "event_id": "event-cedar",
+      "dedup_key": "cedar-missing"
+    },
+    {
+      "id": "delta-launch",
+      "canonical_url": "https://maker.example.invalid/delta-launch",
+      "title": "DeltaLink 6 launch notes",
+      "published_at": "2026-11-14T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "DeltaLink 6 launch notes. DeltaLink 6 launched on 2026-11-14. The initial list price was 480 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "06c16e9c28f8a0a66cae35ca1194a10a35eeac34e308215d0d8769762262ee93",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-delta",
+      "dedup_key": "delta-launch"
+    },
+    {
+      "id": "delta-lab",
+      "canonical_url": "https://lab.example.invalid/delta-lab",
+      "title": "DeltaLink 6 independent runtime test",
+      "published_at": "2026-11-14T10:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "DeltaLink 6 independent laboratory notes. North Testing measured 15 hours of battery runtime using workload R on a loaned sample. This is an observed test result, not a manufacturer guarantee.",
+      "content_sha256": "d933229efba2293b82137055bfa47da119481f239a29c85c3082e872b9095b23",
+      "source_id": "synthetic-lab",
+      "source_name": "Fictional North Testing",
+      "source_kind": "independent",
+      "sources": [
+        {
+          "id": "synthetic-lab",
+          "source_id": "synthetic-lab",
+          "name": "Fictional North Testing",
+          "kind": "independent",
+          "url": "https://lab.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-delta",
+      "dedup_key": "delta-lab"
+    },
+    {
+      "id": "delta-correction",
+      "canonical_url": "https://maker.example.invalid/delta-correction",
+      "title": "DeltaLink 6 price correction",
+      "published_at": "2026-11-14T11:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "DeltaLink 6 correction notice. The list price is corrected to 465 credits, replacing the initial 480 credits. The launch date remains 2026-11-14. The corrected price supersedes the earlier launch notice.",
+      "content_sha256": "cfc7e1e39941e3db58b877f1a92c4eb632d755e5f06bb5dbd86b281dcdbb795a",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-delta",
+      "dedup_key": "delta-correction"
+    },
+    {
+      "id": "delta-reprint",
+      "canonical_url": "https://mirror.example.invalid/delta-reprint",
+      "title": "Reprint: DeltaLink 6 launch notes",
+      "published_at": "2026-11-14T12:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "DeltaLink 6 launch notes. DeltaLink 6 launched on 2026-11-14. The initial list price was 480 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "06c16e9c28f8a0a66cae35ca1194a10a35eeac34e308215d0d8769762262ee93",
+      "source_id": "synthetic-mirror",
+      "source_name": "Fictional Notice Mirror",
+      "source_kind": "reprint",
+      "sources": [
+        {
+          "id": "synthetic-mirror",
+          "source_id": "synthetic-mirror",
+          "name": "Fictional Notice Mirror",
+          "kind": "reprint",
+          "url": "https://mirror.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-delta",
+      "dedup_key": "delta-launch"
+    },
+    {
+      "id": "delta-old",
+      "canonical_url": "https://maker.example.invalid/delta-old",
+      "title": "DeltaLink 5 archive",
+      "published_at": "2025-06-10T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "DeltaLink 5 historical archive. The previous generation launched on 2025-06-10 at 390 credits. This archive describes the previous generation, not the current DeltaLink 6 release.",
+      "content_sha256": "e1d8ee3d76dc190d453961a175db7bdeac8be15237b0edc7e67c7b3cb0021907",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-delta",
+      "dedup_key": "delta-old"
+    },
+    {
+      "id": "delta-missing",
+      "canonical_url": "https://maker.example.invalid/delta-missing",
+      "title": "DeltaLink 6: factory access code",
+      "published_at": "2026-11-14T14:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "missing",
+      "content_text": "",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-delta",
+      "dedup_key": "delta-missing"
+    },
+    {
+      "id": "ember-launch",
+      "canonical_url": "https://maker.example.invalid/ember-launch",
+      "title": "EmberBoard 5 launch notes",
+      "published_at": "2026-12-01T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "EmberBoard 5 launch notes. EmberBoard 5 launched on 2026-12-01. The initial list price was 150 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "07e4c27b99e00b3d3c8d1b7f324ec4134a851e5f92e7ab2a0a44f30cd220ae15",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-ember",
+      "dedup_key": "ember-launch"
+    },
+    {
+      "id": "ember-lab",
+      "canonical_url": "https://lab.example.invalid/ember-lab",
+      "title": "EmberBoard 5 independent runtime test",
+      "published_at": "2026-12-01T10:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "EmberBoard 5 independent laboratory notes. North Testing measured 8 hours of battery runtime using workload R on a loaned sample. This is an observed test result, not a manufacturer guarantee.",
+      "content_sha256": "f3d5053bec0583ba27c6292ad1bd386e0d841376cf96d4eaf9d0c65f6102686e",
+      "source_id": "synthetic-lab",
+      "source_name": "Fictional North Testing",
+      "source_kind": "independent",
+      "sources": [
+        {
+          "id": "synthetic-lab",
+          "source_id": "synthetic-lab",
+          "name": "Fictional North Testing",
+          "kind": "independent",
+          "url": "https://lab.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-ember",
+      "dedup_key": "ember-lab"
+    },
+    {
+      "id": "ember-correction",
+      "canonical_url": "https://maker.example.invalid/ember-correction",
+      "title": "EmberBoard 5 price correction",
+      "published_at": "2026-12-01T11:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "EmberBoard 5 correction notice. The list price is corrected to 140 credits, replacing the initial 150 credits. The launch date remains 2026-12-01. The corrected price supersedes the earlier launch notice.",
+      "content_sha256": "8ec973e4c3f00d4a7faea733b7f7b5b679067e01e6ee9b28218bf4113831c239",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-ember",
+      "dedup_key": "ember-correction"
+    },
+    {
+      "id": "ember-reprint",
+      "canonical_url": "https://mirror.example.invalid/ember-reprint",
+      "title": "Reprint: EmberBoard 5 launch notes",
+      "published_at": "2026-12-01T12:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "EmberBoard 5 launch notes. EmberBoard 5 launched on 2026-12-01. The initial list price was 150 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "07e4c27b99e00b3d3c8d1b7f324ec4134a851e5f92e7ab2a0a44f30cd220ae15",
+      "source_id": "synthetic-mirror",
+      "source_name": "Fictional Notice Mirror",
+      "source_kind": "reprint",
+      "sources": [
+        {
+          "id": "synthetic-mirror",
+          "source_id": "synthetic-mirror",
+          "name": "Fictional Notice Mirror",
+          "kind": "reprint",
+          "url": "https://mirror.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-ember",
+      "dedup_key": "ember-launch"
+    },
+    {
+      "id": "ember-old",
+      "canonical_url": "https://maker.example.invalid/ember-old",
+      "title": "EmberBoard 4 archive",
+      "published_at": "2025-06-10T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "EmberBoard 4 historical archive. The previous generation launched on 2025-06-10 at 100 credits. This archive describes the previous generation, not the current EmberBoard 5 release.",
+      "content_sha256": "48cff522fc8bf866a43cd86307066aa93cd2ae4f49800723058b0f1a0e083d37",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-ember",
+      "dedup_key": "ember-old"
+    },
+    {
+      "id": "ember-missing",
+      "canonical_url": "https://maker.example.invalid/ember-missing",
+      "title": "EmberBoard 5: unpublished repair rate",
+      "published_at": "2026-12-01T14:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "missing",
+      "content_text": "",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-ember",
+      "dedup_key": "ember-missing"
+    },
+    {
+      "id": "fjord-launch",
+      "canonical_url": "https://maker.example.invalid/fjord-launch",
+      "title": "FjordRuntime 8 launch notes",
+      "published_at": "2026-12-02T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "FjordRuntime 8 launch notes. FjordRuntime 8 launched on 2026-12-02. The initial list price was 270 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "144bb5091d9dc776ae3a346160cdc5283ba715cce6861ca08a86be0bec89f6bf",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-fjord",
+      "dedup_key": "fjord-launch"
+    },
+    {
+      "id": "fjord-lab",
+      "canonical_url": "https://lab.example.invalid/fjord-lab",
+      "title": "FjordRuntime 8 independent runtime test",
+      "published_at": "2026-12-02T10:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "FjordRuntime 8 independent laboratory notes. North Testing measured 10 hours of battery runtime using workload R on a loaned sample. This is an observed test result, not a manufacturer guarantee.",
+      "content_sha256": "cca0781d17464ddf1e86b039ddf394fd77e2525364bbcadab267c080e9498815",
+      "source_id": "synthetic-lab",
+      "source_name": "Fictional North Testing",
+      "source_kind": "independent",
+      "sources": [
+        {
+          "id": "synthetic-lab",
+          "source_id": "synthetic-lab",
+          "name": "Fictional North Testing",
+          "kind": "independent",
+          "url": "https://lab.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-fjord",
+      "dedup_key": "fjord-lab"
+    },
+    {
+      "id": "fjord-correction",
+      "canonical_url": "https://maker.example.invalid/fjord-correction",
+      "title": "FjordRuntime 8 price correction",
+      "published_at": "2026-12-02T11:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "FjordRuntime 8 correction notice. The list price is corrected to 250 credits, replacing the initial 270 credits. The launch date remains 2026-12-02. The corrected price supersedes the earlier launch notice.",
+      "content_sha256": "6be571f2c0f7f722ff9b3fa57261af7ce3f989b14b6490432be8b3f21d6e0f1b",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-fjord",
+      "dedup_key": "fjord-correction"
+    },
+    {
+      "id": "fjord-reprint",
+      "canonical_url": "https://mirror.example.invalid/fjord-reprint",
+      "title": "Reprint: FjordRuntime 8 launch notes",
+      "published_at": "2026-12-02T12:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "FjordRuntime 8 launch notes. FjordRuntime 8 launched on 2026-12-02. The initial list price was 270 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "144bb5091d9dc776ae3a346160cdc5283ba715cce6861ca08a86be0bec89f6bf",
+      "source_id": "synthetic-mirror",
+      "source_name": "Fictional Notice Mirror",
+      "source_kind": "reprint",
+      "sources": [
+        {
+          "id": "synthetic-mirror",
+          "source_id": "synthetic-mirror",
+          "name": "Fictional Notice Mirror",
+          "kind": "reprint",
+          "url": "https://mirror.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-fjord",
+      "dedup_key": "fjord-launch"
+    },
+    {
+      "id": "fjord-old",
+      "canonical_url": "https://maker.example.invalid/fjord-old",
+      "title": "FjordRuntime 7 archive",
+      "published_at": "2025-06-10T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "FjordRuntime 7 historical archive. The previous generation launched on 2025-06-10 at 210 credits. This archive describes the previous generation, not the current FjordRuntime 8 release.",
+      "content_sha256": "c85e9ca50c0292398b0e4430859aa7a0af2dc4e9dcda30ac8614117f8a1a0bc8",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-fjord",
+      "dedup_key": "fjord-old"
+    },
+    {
+      "id": "fjord-missing",
+      "canonical_url": "https://maker.example.invalid/fjord-missing",
+      "title": "FjordRuntime 8: unannounced payroll total",
+      "published_at": "2026-12-02T14:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "missing",
+      "content_text": "",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "software"
+      ],
+      "event_id": "event-fjord",
+      "dedup_key": "fjord-missing"
+    },
+    {
+      "id": "granite-launch",
+      "canonical_url": "https://maker.example.invalid/granite-launch",
+      "title": "GraniteGPU 3 launch notes",
+      "published_at": "2026-12-03T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "GraniteGPU 3 launch notes. GraniteGPU 3 launched on 2026-12-03. The initial list price was 390 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "8266e651bf432fefa2bc020b46d6bf1d04030bda8203e4e5fa95c309e0e0ab28",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-granite",
+      "dedup_key": "granite-launch"
+    },
+    {
+      "id": "granite-lab",
+      "canonical_url": "https://lab.example.invalid/granite-lab",
+      "title": "GraniteGPU 3 independent runtime test",
+      "published_at": "2026-12-03T10:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "GraniteGPU 3 independent laboratory notes. North Testing measured 12 hours of battery runtime using workload R on a loaned sample. This is an observed test result, not a manufacturer guarantee.",
+      "content_sha256": "2ba1c77a75525784df6cba0ebce9735b28ad4d6a64da1c9810f919907b887245",
+      "source_id": "synthetic-lab",
+      "source_name": "Fictional North Testing",
+      "source_kind": "independent",
+      "sources": [
+        {
+          "id": "synthetic-lab",
+          "source_id": "synthetic-lab",
+          "name": "Fictional North Testing",
+          "kind": "independent",
+          "url": "https://lab.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-granite",
+      "dedup_key": "granite-lab"
+    },
+    {
+      "id": "granite-correction",
+      "canonical_url": "https://maker.example.invalid/granite-correction",
+      "title": "GraniteGPU 3 price correction",
+      "published_at": "2026-12-03T11:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "GraniteGPU 3 correction notice. The list price is corrected to 370 credits, replacing the initial 390 credits. The launch date remains 2026-12-03. The corrected price supersedes the earlier launch notice.",
+      "content_sha256": "9800078e32ae908c8a705219e1b2bbebe1ecd79d9e297cfe5d456dd09c3e37e5",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-granite",
+      "dedup_key": "granite-correction"
+    },
+    {
+      "id": "granite-reprint",
+      "canonical_url": "https://mirror.example.invalid/granite-reprint",
+      "title": "Reprint: GraniteGPU 3 launch notes",
+      "published_at": "2026-12-03T12:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "GraniteGPU 3 launch notes. GraniteGPU 3 launched on 2026-12-03. The initial list price was 390 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "8266e651bf432fefa2bc020b46d6bf1d04030bda8203e4e5fa95c309e0e0ab28",
+      "source_id": "synthetic-mirror",
+      "source_name": "Fictional Notice Mirror",
+      "source_kind": "reprint",
+      "sources": [
+        {
+          "id": "synthetic-mirror",
+          "source_id": "synthetic-mirror",
+          "name": "Fictional Notice Mirror",
+          "kind": "reprint",
+          "url": "https://mirror.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-granite",
+      "dedup_key": "granite-launch"
+    },
+    {
+      "id": "granite-old",
+      "canonical_url": "https://maker.example.invalid/granite-old",
+      "title": "GraniteGPU 2 archive",
+      "published_at": "2025-06-10T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "GraniteGPU 2 historical archive. The previous generation launched on 2025-06-10 at 310 credits. This archive describes the previous generation, not the current GraniteGPU 3 release.",
+      "content_sha256": "956c288d243959cfe4272a30576eb08888c3ef7e9fceb4732c6e16f8bc3043fd",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-granite",
+      "dedup_key": "granite-old"
+    },
+    {
+      "id": "granite-missing",
+      "canonical_url": "https://maker.example.invalid/granite-missing",
+      "title": "GraniteGPU 3: undisclosed shipping weight",
+      "published_at": "2026-12-03T14:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "missing",
+      "content_text": "",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "event_id": "event-granite",
+      "dedup_key": "granite-missing"
+    },
+    {
+      "id": "harbor-launch",
+      "canonical_url": "https://maker.example.invalid/harbor-launch",
+      "title": "HarborHub 9 launch notes",
+      "published_at": "2026-12-04T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "HarborHub 9 launch notes. HarborHub 9 launched on 2026-12-04. The initial list price was 510 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "b06cbcf7e6c4be5d095ad0f547e4a73b61ff0793bc1e407163bb1a1200c303bf",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-harbor",
+      "dedup_key": "harbor-launch"
+    },
+    {
+      "id": "harbor-lab",
+      "canonical_url": "https://lab.example.invalid/harbor-lab",
+      "title": "HarborHub 9 independent runtime test",
+      "published_at": "2026-12-04T10:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "HarborHub 9 independent laboratory notes. North Testing measured 14 hours of battery runtime using workload R on a loaned sample. This is an observed test result, not a manufacturer guarantee.",
+      "content_sha256": "6cdffc9283b5ad7289cbcda2eea672a30e9b9dbb6dc3a61bacaf5cda76b63cba",
+      "source_id": "synthetic-lab",
+      "source_name": "Fictional North Testing",
+      "source_kind": "independent",
+      "sources": [
+        {
+          "id": "synthetic-lab",
+          "source_id": "synthetic-lab",
+          "name": "Fictional North Testing",
+          "kind": "independent",
+          "url": "https://lab.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-harbor",
+      "dedup_key": "harbor-lab"
+    },
+    {
+      "id": "harbor-correction",
+      "canonical_url": "https://maker.example.invalid/harbor-correction",
+      "title": "HarborHub 9 price correction",
+      "published_at": "2026-12-04T11:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "HarborHub 9 correction notice. The list price is corrected to 490 credits, replacing the initial 510 credits. The launch date remains 2026-12-04. The corrected price supersedes the earlier launch notice.",
+      "content_sha256": "e5196d525fe0ef233ad26ba69b42e5e35a38b9e5cbe53f7c1c1f69c5db4ae5d7",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-harbor",
+      "dedup_key": "harbor-correction"
+    },
+    {
+      "id": "harbor-reprint",
+      "canonical_url": "https://mirror.example.invalid/harbor-reprint",
+      "title": "Reprint: HarborHub 9 launch notes",
+      "published_at": "2026-12-04T12:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "HarborHub 9 launch notes. HarborHub 9 launched on 2026-12-04. The initial list price was 510 credits. Manufacturer estimates are not independent measurements.",
+      "content_sha256": "b06cbcf7e6c4be5d095ad0f547e4a73b61ff0793bc1e407163bb1a1200c303bf",
+      "source_id": "synthetic-mirror",
+      "source_name": "Fictional Notice Mirror",
+      "source_kind": "reprint",
+      "sources": [
+        {
+          "id": "synthetic-mirror",
+          "source_id": "synthetic-mirror",
+          "name": "Fictional Notice Mirror",
+          "kind": "reprint",
+          "url": "https://mirror.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-harbor",
+      "dedup_key": "harbor-launch"
+    },
+    {
+      "id": "harbor-old",
+      "canonical_url": "https://maker.example.invalid/harbor-old",
+      "title": "HarborHub 8 archive",
+      "published_at": "2025-06-10T08:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "full_text",
+      "content_text": "HarborHub 8 historical archive. The previous generation launched on 2025-06-10 at 420 credits. This archive describes the previous generation, not the current HarborHub 9 release.",
+      "content_sha256": "78673cfa287d426814427c9c7ab6d4f8938d156840bf33ca9c7f7e3e8d36388e",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-harbor",
+      "dedup_key": "harbor-old"
+    },
+    {
+      "id": "harbor-missing",
+      "canonical_url": "https://maker.example.invalid/harbor-missing",
+      "title": "HarborHub 9: unreleased circuit diagram",
+      "published_at": "2026-12-04T14:00:00Z",
+      "enabled": true,
+      "publication_precision": "second",
+      "content_status": "missing",
+      "content_text": "",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_id": "synthetic-primary",
+      "source_name": "Fictional Maker Notices",
+      "source_kind": "primary",
+      "sources": [
+        {
+          "id": "synthetic-primary",
+          "source_id": "synthetic-primary",
+          "name": "Fictional Maker Notices",
+          "kind": "primary",
+          "url": "https://maker.example.invalid/",
+          "enabled": true
+        }
+      ],
+      "topics": [
+        "networking"
+      ],
+      "event_id": "event-harbor",
+      "dedup_key": "harbor-missing"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-aster",
+      "title": "AsterPad 2 release",
+      "article_ids": [
+        "aster-launch",
+        "aster-lab",
+        "aster-correction",
+        "aster-reprint",
+        "aster-old",
+        "aster-missing"
+      ]
+    },
+    {
+      "id": "event-boreal",
+      "title": "BorealCompiler 4 release",
+      "article_ids": [
+        "boreal-launch",
+        "boreal-lab",
+        "boreal-correction",
+        "boreal-reprint",
+        "boreal-old",
+        "boreal-missing"
+      ]
+    },
+    {
+      "id": "event-cedar",
+      "title": "CedarVault 3 release",
+      "article_ids": [
+        "cedar-launch",
+        "cedar-lab",
+        "cedar-correction",
+        "cedar-reprint",
+        "cedar-old",
+        "cedar-missing"
+      ]
+    },
+    {
+      "id": "event-delta",
+      "title": "DeltaLink 6 release",
+      "article_ids": [
+        "delta-launch",
+        "delta-lab",
+        "delta-correction",
+        "delta-reprint",
+        "delta-old",
+        "delta-missing"
+      ]
+    },
+    {
+      "id": "event-ember",
+      "title": "EmberBoard 5 release",
+      "article_ids": [
+        "ember-launch",
+        "ember-lab",
+        "ember-correction",
+        "ember-reprint",
+        "ember-old",
+        "ember-missing"
+      ]
+    },
+    {
+      "id": "event-fjord",
+      "title": "FjordRuntime 8 release",
+      "article_ids": [
+        "fjord-launch",
+        "fjord-lab",
+        "fjord-correction",
+        "fjord-reprint",
+        "fjord-old",
+        "fjord-missing"
+      ]
+    },
+    {
+      "id": "event-granite",
+      "title": "GraniteGPU 3 release",
+      "article_ids": [
+        "granite-launch",
+        "granite-lab",
+        "granite-correction",
+        "granite-reprint",
+        "granite-old",
+        "granite-missing"
+      ]
+    },
+    {
+      "id": "event-harbor",
+      "title": "HarborHub 9 release",
+      "article_ids": [
+        "harbor-launch",
+        "harbor-lab",
+        "harbor-correction",
+        "harbor-reprint",
+        "harbor-old",
+        "harbor-missing"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "synthetic-primary",
+      "source_id": "synthetic-primary",
+      "name": "Fictional Maker Notices",
+      "kind": "primary",
+      "url": "https://maker.example.invalid/",
+      "enabled": true
+    },
+    {
+      "id": "synthetic-lab",
+      "source_id": "synthetic-lab",
+      "name": "Fictional North Testing",
+      "kind": "independent",
+      "url": "https://lab.example.invalid/",
+      "enabled": true
+    },
+    {
+      "id": "synthetic-mirror",
+      "source_id": "synthetic-mirror",
+      "name": "Fictional Notice Mirror",
+      "kind": "reprint",
+      "url": "https://mirror.example.invalid/",
+      "enabled": true
+    }
+  ]
+}

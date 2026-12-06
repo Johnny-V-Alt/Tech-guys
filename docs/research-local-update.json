@@ -1,0 +1,108 @@
+{
+  "research_page_status": 200,
+  "protected_configuration_unchanged": true,
+  "backup": "D:\\CodexProjects\\tech-news-audit-20261125\\research-backup-20261206T055617",
+  "copied_source_files": 54,
+  "content_status": {
+    "schema_version": 1,
+    "articles": 1068,
+    "with_publication_date": 1025,
+    "with_content": 771,
+    "page_texts": 724,
+    "sources": 8,
+    "failed_sources": 0,
+    "last_batch": {
+      "batch_id": "body-1f53ebbb2f9240d4b9a76f4aa048beea",
+      "collected_at": "2026-12-06T13:53:46+08:00",
+      "imported_at": "2026-12-06T05:53:47.76Z",
+      "item_count": 1,
+      "source_count": 1
+    },
+    "processing": {
+      "processed": 1068,
+      "unprocessed": 0,
+      "needs_review": 840,
+      "provisional": 13,
+      "stale": 0,
+      "snapshot_changed": false,
+      "types": [
+        {
+          "content_type": "knowledge",
+          "count": 13
+        },
+        {
+          "content_type": "news",
+          "count": 358
+        },
+        {
+          "content_type": "review",
+          "count": 5
+        },
+        {
+          "content_type": "tool",
+          "count": 4
+        },
+        {
+          "content_type": "tutorial",
+          "count": 33
+        },
+        {
+          "content_type": "unknown",
+          "count": 655
+        }
+      ],
+      "relations": [
+        {
+          "kind": "possible_related",
+          "decision": "pending",
+          "count": 16
+        }
+      ],
+      "events": 0,
+      "last_run": {
+        "run_id": "6aed2e3337b4bfd4197488a94aa68e5de04408c3318504ffd17de73591c907bf",
+        "snapshot_id": "8eccc686edd86cd3d311d5ed0a3bc7d724a88cd8f8639718525e5ed74bc296fe",
+        "rules_version": "clean-classify-v1.1:4feaafd930a2:e9b839a6fae3:rules",
+        "processed_at": "2026-12-06T13:53:57+08:00",
+        "activated_at": "2026-12-06T05:53:58.716Z"
+      }
+    },
+    "editorial": {
+      "state": "not_configured",
+      "last_attempt": "2026-12-06T05:54:04.664Z",
+      "published_at": null,
+      "published": false,
+      "selected_count": 0,
+      "coverage": {
+        "candidate_units": 193,
+        "analyzed_units": 0,
+        "pending_units": 193
+      },
+      "metrics": {
+        "calls": 0,
+        "writer_calls": 0,
+        "checker_calls": 0,
+        "estimated_token_upper_bound": 0,
+        "actual_usage_available": false
+      },
+      "errors": [],
+      "message": "模型尚未配置；没有生成新的AI精选"
+    },
+    "body_backfill": {
+      "enabled": true,
+      "updated_at": "2026-12-06T13:56:27+08:00",
+      "counts": {
+        "complete": 721,
+        "blocked": 272,
+        "failed": 3,
+        "awaiting_import": 3,
+        "queued": 69
+      },
+      "queued": 69,
+      "scheduled": 0,
+      "next_retry_at": null
+    }
+  },
+  "updated_at": "2026-12-06T05:56:27.4619306Z",
+  "pid": 24384
+}

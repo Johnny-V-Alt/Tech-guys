@@ -37,7 +37,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 | `打开管理.cmd` | 打开本机管理页面 |
 | `停止网站.cmd` | 停止启动器记录的本项目服务 |
 
-首页：`http://127.0.0.1:4320/`。保持启动窗口打开；Ctrl+C停止服务。首次内容库为空，服务启动后会自动采集，状态可在来源页和管理页查看。迁移电脑后需要重新安装依赖，不能只搬运构建产物。
+首页：`http://127.0.0.1:4320/`。启动器会在就绪后返回，关闭启动窗口不会停止后台服务；需要停止时双击 `停止网站.cmd`。电脑重启后需要重新运行 `启动网站.cmd`。首次内容库为空，服务启动后会自动采集，状态可在来源页和管理页查看。迁移电脑后需要重新安装依赖，不能只搬运构建产物。
 
 `setup.ps1` 会在项目内创建 `.runtime`、`.cache`、`data`、`logs`。不依赖原开发电脑上的D盘路径。需要指定Python位置时：
 
@@ -89,7 +89,7 @@ Remove-Variable secret
 | Trafilatura | 网页正文提取备用实现 | [adbar/trafilatura](https://github.com/adbar/trafilatura) |
 | RapidFuzz | 相似标题候选检索 | [rapidfuzz/RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) |
 
-`zenfeed`、`Folo`仅作结构参考，没有复制它们的代码。新增的主要是模块衔接、存储协议、跨来源处理规则、评分门槛、阅读页面组合和本机管理。上游固定提交、文件指纹与说明见 `UPSTREAM.json`。
+`zenfeed`仅作结构参考，没有复制其代码；Folo 的文章行组件与 daily.dev 的卡片组件直接复用，来源与许可证见下文及 `THIRD_PARTY_NOTICES.md`。新增的主要是模块衔接、存储协议、跨来源处理规则、评分门槛、阅读页面组合和本机管理。上游固定提交、文件指纹与说明见 `UPSTREAM.json`。
 
 保留所有第三方许可证和来源声明。TrendRadar及采集端为GPLv3，NewsNow原代码保留MIT声明；详见 `LICENSE`、`web/LICENSE`、`collector/LICENSE`、`vendor/TrendRadar/LICENSE` 和 `THIRD_PARTY_NOTICES.md`。后端整合代码按GPLv3提供，改版后的 portal 前端采用AGPL-3.0-only；第三方代码继续适用各自许可证。
 
@@ -141,7 +141,7 @@ try {
 
 ## 新闻配图与阅读排版
 
-正文补抓现在直接复用 Trafilatura 的 HTML、图片、格式和链接提取，前端使用 DOMPurify 清洗外部 HTML，并导入 github-markdown-css 的现成正文样式。保留原有网站配色与阅读器，可调整字号；纯文本仍用于搜索、分类和无图文版本时的阅读。
+正文补抓现在直接复用 Trafilatura 的 HTML、图片、格式和链接提取，前端使用 DOMPurify 清洗外部 HTML，并导入 github-markdown-css 的现成正文样式。保留阅读器与字号调整功能，配色跟随下文的桌面界面改版；纯文本仍用于搜索、分类和无图文版本时的阅读。
 
 - 图文单独存入 `content_article_documents`，与正文指纹关联。普通纯文本采集不会覆盖已有图文；实际内容变化后，旧图文会失效并重新补全。图片和格式升级本身不冒充新闻的新进展，也不改写原始发布日期。
 - 已有纯文本全文也会重新进入 Huey 队列；按原始发布时间优先补全最新新闻，已有队列会同步更新优先级，未知日期不冒充新资讯。管理员可用“图文补全与重试”重试失败记录和存在缺图的文章。
@@ -154,3 +154,20 @@ try {
 ### 桌面界面（2026-12-04）
 
 采用系统字体、中性色和蓝色交互强调，页面统一跟随系统明暗外观；精简首页入口与筛选，突出真实入库时间和采集状态。阅读页的 AI 说明改为可展开的一行，原文、摘要与仅标题入口仍明确区分。配色、验证记录和边界见 [桌面界面改版](docs/apple-desktop-design.md)。
+
+
+## 可溯源科技情报研究（2026-12-05）
+
+新增 `/research`：PraisonAI 资料检索、证据核查、报告撰写三个 Agent，带有限补检、片段引文和持久历史。文章内容仍由已有 Node/SQLite 入库协议管理；Qdrant 是可重建的独立检索索引。关键词搜索与既有 writer/checker 编辑、人工推荐和审计继续保留。
+
+先运行 `research-setup.ps1` 安装锁定的独立 Python 环境，再启动网站；本机管理会话解锁研究页。默认不调用真实模型。无密钥时可明确选择“确定性证据摘录”，不会将其冒充多 Agent 模型分析。真实模式需要管理员在本机配置服务与 `RESEARCH_LIVE=1`。
+
+2026-12-06 根据用户澄清，前端改为 Cursor 编辑器系深色工作台：紧凑导航、内容标签、分栏阅读与真实任务状态，替代此前误用的官网暖白配色；参考与适配见 [DESIGN.md](DESIGN.md)。没有使用专有字体和品牌标识。
+
+- [架构、配置、索引更新与恢复](docs/research-agent.md)
+- [三 Agent 交接、上限与实际协议运行记录](docs/research-multi-agent.md)
+- [演示命令与3–5分钟讲解脚本](docs/research-demo.md)
+- [验收记录及待配置事项](docs/research-verification.md)
+- [复用来源与许可证](docs/research-provenance.md)
+
+附带32题为明确标注的合成工程评测，独立人工审核数为0；真实模型/embedding/重排质量和30–50题人工核验仍待外部配置与人工验收，不能据模拟协议或合成分数声称真实效果。

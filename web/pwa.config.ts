@@ -10,7 +10,7 @@ const pwaOption: Partial<VitePWAOptions> = {
     name: "Tech-guys · 科技资讯",
     short_name: "Tech-guys",
     description: "聚合计算机领域的资讯，带着来源读科技",
-    theme_color: "#0066cc",
+    theme_color: "#18181a",
     icons: [{ src: "icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }],
   },
   workbox: {

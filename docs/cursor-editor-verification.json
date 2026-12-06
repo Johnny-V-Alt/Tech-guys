@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-12-06T08:09:44.564Z",
+  "research": {
+    "button": "rgb(228, 228, 233)",
+    "canvas": "rgb(24, 24, 26)",
+    "overflow": false,
+    "systemLight": true,
+    "width": 1440
+  },
+  "home": {
+    "canvas": "rgb(24, 24, 26)",
+    "images": [
+      {
+        "complete": true,
+        "naturalWidth": 711
+      },
+      {
+        "complete": true,
+        "naturalWidth": 1440
+      }
+    ],
+    "overflow": false,
+    "rowHeight": 174.14584350585938,
+    "script": [
+      "http://127.0.0.1:4320/assets/index-5nwZTwgM.js"
+    ],
+    "width": 1440
+  },
+  "reader": {
+    "bodyBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "queue": "flex",
+    "tabsTop": 44,
+    "toolbarTop": 84,
+    "width": 1440
+  },
+  "mobile": {
+    "button": "rgb(228, 228, 233)",
+    "canvas": "rgb(24, 24, 26)",
+    "overflow": false,
+    "width": 390
+  }
+}

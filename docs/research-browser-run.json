@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-06T05:59:48.681Z",
+  "scope": "Manual browser acceptance of final production build",
+  "qa": {
+    "desktop_width": 1280,
+    "mobile_width": 390,
+    "horizontal_overflow": false,
+    "citation_hash": "#evidence-0",
+    "citation_focus": "evidence-0",
+    "refresh_task": "d81a35bcce534b68a09fab568c78f083",
+    "refresh_claims": 2,
+    "quote_color_after_fix": "rgb(38, 37, 30)",
+    "console_errors_captured": 0
+  },
+  "installed": {
+    "claims": 3,
+    "execution": "evidence_extract",
+    "horizontal_overflow": false,
+    "scripts": [
+      "http://127.0.0.1:4320/assets/index-DOG6TpKt.js"
+    ],
+    "stylesheets": [
+      "http://127.0.0.1:4320/assets/index-CrWQ28eX.css"
+    ],
+    "url": "http://127.0.0.1:4320/research?task=4ae5c9b1157a440ca1eee16592d83b8f"
+  }
+}

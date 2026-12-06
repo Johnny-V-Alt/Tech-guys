@@ -1,3 +1,4 @@
+import { Research } from "./research"
 import { useEffect, useState, type ReactNode } from "react"
 import { useLocation } from "@tanstack/react-router"
 import { useQueryClient } from "@tanstack/react-query"
@@ -13,6 +14,7 @@ import "./portal.css"
 import "./upstream/daily-card.css"
 import "./redesign.css"
 import "./desktop.css"
+import "./cursor.css"
 import { Freshness } from "./freshness"
 
 export function Icon({ name, size = 20 }: { name: string, size?: number }) {
@@ -56,39 +58,35 @@ function useSaved() {
   return { saved, toggle: (id: string) => setSaved(current => { const next = current.includes(id) ? current.filter(x => x !== id) : [id, ...current].slice(0, 100); try { localStorage.setItem("zhichao-saved", JSON.stringify(next)) } catch { alert("当前浏览器无法保存收藏，请检查存储设置。") } return next }) }
 }
 function SaveButton({ id, saved, toggle }: { id: string, saved: string[], toggle: (id: string) => void }) { const yes = saved.includes(id); return <button className={`icon-button ${yes ? "saved" : ""}`} onClick={() => toggle(id)} aria-pressed={yes} title={yes ? "取消收藏" : "收藏文章"} aria-label={yes ? "取消收藏文章" : "收藏文章"}><Icon name="bookmark" size={18} /></button> }
-const nav = [["/", "news", "最新资讯"], ["/featured", "star", "近期精选"], ["/events", "layers", "事件脉络"], ["/digests", "digest", "简报归档"], ["/saved", "bookmark", "我的收藏"], ["/sources", "source", "信息来源"]]
+const nav = [["/research", "sparkle", "情报研究"], ["/", "news", "最新资讯"], ["/featured", "star", "近期精选"], ["/events", "layers", "事件脉络"], ["/digests", "digest", "简报归档"], ["/saved", "bookmark", "我的收藏"], ["/sources", "source", "信息来源"]]
 
 export function Portal() {
   const location = useLocation(), path = location.pathname, params = new URLSearchParams(location.searchStr)
   const status = useData("/api/content/status", true, true), sources = useData<Row[]>("/api/content/sources"), ops = useData("/api/content/operations", true, true)
   const [mobileMenu, setMobileMenu] = useState(false), { saved, toggle } = useSaved()
-  const [darkTheme, setDarkTheme] = useState(() => typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches)
-  useEffect(() => {
-    const appearance = window.matchMedia("(prefers-color-scheme: dark)")
-    const syncAppearance = () => setDarkTheme(appearance.matches)
-    syncAppearance(); appearance.addEventListener("change", syncAppearance)
-    return () => appearance.removeEventListener("change", syncAppearance)
-  }, [])
   const queryClient = useQueryClient()
   const refresh = () => queryClient.invalidateQueries({ queryKey: ["portal"] })
   const isHome = path === "/", title = path === "/admin" ? "运行与管理" : nav.find(n => n[0] === path)?.[2] || "资讯详情"
   useEffect(() => { document.title = `${isHome ? "科技资讯，值得读的变化" : title} · Tech-guys` }, [title, isHome])
   const closeMenu = () => setMobileMenu(false)
-  return <div className={`portal ${darkTheme ? "discovery-mode" : ""} ${isHome ? "feed-mode" : ""} ${path.startsWith("/articles/") ? "reader-mode" : ""}`}>
+  return <div className={`portal editor-workbench discovery-mode ${isHome ? "feed-mode" : ""} ${path.startsWith("/articles/") ? "reader-mode" : ""}`}>
     <a className="skip-link" href="#content">跳至正文</a>
     <header className="masthead"><a href="/" className="brand" aria-label="Tech-guys首页"><span className="brand-mark"><Icon name="news" size={23} /></span><strong>Tech-guys<span>科技资讯</span></strong></a>
 
-      <form action="/" className="top-search" role="search"><Icon name="search" size={18} /><input aria-label="搜索资讯" name="q" maxLength={200} placeholder="搜索科技资讯、工具、关键词" defaultValue={params.get("q") || ""} key={params.get("q")} /><button type="submit" aria-label="提交搜索">搜索</button><input type="hidden" name="window" value="all" /></form>
+      <form action="/" className="top-search" role="search"><Icon name="search" size={15} /><input aria-label="搜索资讯" name="q" maxLength={200} placeholder="搜索已收录资料、模型与技术名称" defaultValue={params.get("q") || ""} key={params.get("q")} /><button type="submit" aria-label="提交搜索">搜索</button><input type="hidden" name="window" value="all" /></form><span className="workspace-label">科技情报工作区</span>
       <button className="icon-button refresh-button" onClick={refresh} aria-label="刷新已入库数据" title="刷新已入库数据"><Icon name="refresh" /></button><button className="icon-button menu-button" onClick={() => setMobileMenu(!mobileMenu)} aria-expanded={mobileMenu} aria-label="展开导航"><Icon name="menu" /></button>
     </header>
+    <nav className="activity-rail" aria-label="工作区快捷入口">{[["/", "news", "资料库"],["/research", "sparkle", "研究 Agent"],["/events", "layers", "事件脉络"],["/saved", "bookmark", "收藏"],["/admin", "settings", "运行管理"]].map(([url,icon,name]) => <a key={url} href={url} title={name} aria-label={name} aria-current={path === url ? "page" : undefined}><Icon name={icon} size={21} /></a>)}</nav>
     <aside className={`sidebar ${mobileMenu ? "open" : ""}`} aria-label="资讯导航">
-      <div className="nav-group">阅读空间</div><nav>{nav.map(([url, icon, name]) => <a key={url} href={url} aria-current={path === url ? "page" : undefined} onClick={closeMenu} className={path === url ? "selected" : ""}><Icon name={icon} size={18} />{name}{url === "/saved" && saved.length > 0 && <span className="nav-count">{saved.length}</span>}</a>)}</nav>
+      <div className="nav-group">工作区</div><nav>{nav.map(([url, icon, name]) => <a key={url} href={url} aria-current={path === url ? "page" : undefined} onClick={closeMenu} className={path === url ? "selected" : ""}><Icon name={icon} size={16} />{name}{url === "/saved" && saved.length > 0 && <span className="nav-count">{saved.length}</span>}</a>)}</nav>
       <div className="nav-group">探索领域 <span>COMPUTING</span></div><nav className="topic-nav">{Object.entries(topics).map(([id, name], i) => <a key={id} href={filtered(params, { topic: id, window: params.get("window") || "72h" })} className={params.get("topic") === id ? "selected" : ""}><i style={{ background: ["#168c8a", "#668ad4", "#9575bf", "#dc9a50"][i % 4] }} />{name}</a>)}</nav>
       <div className="sidebar-bottom"><a href="/hot"><Icon name="source" size={17} />平台热榜<span>NewsNow</span></a><a href="/admin"><Icon name="settings" size={17} />运行与管理</a><p><span className={`status-dot ${status.isError ? "warning" : ""}`} />{status.isError ? "连接中断" : "本机内容库"}<span>来源可追溯</span></p></div>
     </aside>
     {mobileMenu && <button className="menu-backdrop" aria-label="关闭导航" onClick={closeMenu} />}
     <main id="content" className="portal-main" tabIndex={-1}>
-      {isHome || path === "/saved" ? <Feed params={params} saved={saved} toggle={toggle} bookmarks={path === "/saved"} status={status} sources={sources} ops={ops} />
+      <nav className="workspace-tabs" aria-label="内容工作区">{[["/", "news", "资料库"],["/research", "sparkle", "研究 Agent"],["/featured", "star", "精选"]].map(([url,icon,name]) => <a key={url} href={url} aria-current={path === url ? "page" : undefined}><Icon name={icon} size={14} />{name}</a>)}{!["/","/research","/featured"].includes(path) && <a href={path} aria-current="page"><Icon name="digest" size={14} />{title}</a>}</nav>
+      <div className="workspace-body">
+      {path === "/research" ? <Research /> : isHome || path === "/saved" ? <Feed params={params} saved={saved} toggle={toggle} bookmarks={path === "/saved"} status={status} sources={sources} ops={ops} />
         : path === "/featured" ? <Featured saved={saved} toggle={toggle} />
         : path.startsWith("/articles/") ? <Article id={path.split("/")[2]} saved={saved} toggle={toggle} />
         : path === "/events" ? <Events /> : path.startsWith("/events/") ? <Event id={path.split("/")[2]} saved={saved} toggle={toggle} />
@@ -97,8 +95,10 @@ export function Portal() {
         : path === "/admin" ? <Admin />
         : path === "/hot" ? <><PageHead eyebrow="UPSTREAM · NEWSNOW" title="平台热榜" description="直接复用 NewsNow 的科技来源卡片和抓取接口。热度榜单未经本站质量评选，采集与分析范围以信息来源页为准。" /><div className="hot-grid"><CardWrapper id="ithome" /><CardWrapper id="solidot" /><CardWrapper id="hackernews" /></div></>
         : <Empty title="没有找到这个页面"><a href="/">返回最新资讯</a></Empty>}
-      <footer className="portal-footer"><span>Tech-guys · 看见科技的变化</span><p>基于 <a href="https://github.com/newsnext/newsnow" target="_blank" rel="noreferrer">NewsNow</a> 与 <a href="https://github.com/sansan0/TrendRadar" target="_blank" rel="noreferrer">TrendRadar</a> 构建 · 界面改编自 <a href="https://github.com/dailydotdev/apps" target="_blank" rel="noreferrer">daily.dev</a> / <a href="https://github.com/RSSNext/Folo" target="_blank" rel="noreferrer">Folo</a> · 时间均为北京时间</p><a href="https://github.com/Johnny-V-Alt/zhichao-tech-news" target="_blank" rel="noreferrer">项目源码 ↗</a><a href="/sources">来源与说明 <Icon name="arrow" size={14} /></a></footer>
+      <footer className="portal-footer"><span>Tech-guys · 看见科技的变化</span><p>基于 <a href="https://github.com/newsnext/newsnow" target="_blank" rel="noreferrer">NewsNow</a> 与 <a href="https://github.com/sansan0/TrendRadar" target="_blank" rel="noreferrer">TrendRadar</a> 构建 · 界面改编自 <a href="https://github.com/dailydotdev/apps" target="_blank" rel="noreferrer">daily.dev</a> / <a href="https://github.com/RSSNext/Folo" target="_blank" rel="noreferrer">Folo</a> · 时间均为北京时间</p><a href="https://github.com/Johnny-V-Alt/Tech-guys" target="_blank" rel="noreferrer">项目源码 ↗</a><a href="/sources">来源与说明 <Icon name="arrow" size={14} /></a></footer>
+      </div>
     </main>
+    <div className="workspace-statusbar"><span><i className={`status-dot ${status.isError ? "warning" : ""}`} />{status.isError ? "内容库连接中断" : status.isPending ? "正在连接内容库" : "本机内容库"}<span>·</span>{status.data?.articles ?? "—"} 篇资料</span><span><a href="/research">PraisonAI 研究</a><span>·</span>原始发布时间 · UTC+8</span></div>
     <nav className="mobile-dock" aria-label="手机导航">{nav.slice(0, 4).map(([url, icon, name]) => <a key={url} href={url} aria-current={path === url ? "page" : undefined} className={path === url ? "active" : ""}><Icon name={icon} size={19} />{name}</a>)}</nav>
   </div>
 }
@@ -110,7 +110,7 @@ function Feed({ params, bookmarks, saved, toggle, status, sources, ops }: { para
   for (const [key, value] of Object.entries({ topic, q, type, source })) if (value) query.set(key, value)
   if (bookmarks && saved.length) query.set("ids", saved.join(","))
   const feed = useData(`/api/content/articles?${query}`, !bookmarks || saved.length > 0)
-  const [view, setView] = useState<"grid" | "list">("grid")
+  const [view, setView] = useState<"grid" | "list">("list")
   const label = q ? `“${q}”的搜索结果` : bookmarks ? "我的收藏" : topics[topic] || "最新资讯"
   const count = status.data?.articles
   return <>

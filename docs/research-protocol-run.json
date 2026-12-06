@@ -1,0 +1,940 @@
+{
+  "scope": "Actual PraisonAI 1.8.8 agents and tool executions; mocked OpenAI responses, no model quality claim",
+  "task": {
+    "id": "6190e315938847169bfb9f98a9f4f829",
+    "request": {
+      "question": "Orion tools security",
+      "mode": "keyword",
+      "execution": "praisonai"
+    },
+    "state": "succeeded",
+    "created_at": "2026-12-06T05:47:34.094441+00:00",
+    "updated_at": "2026-12-06T05:47:34.948010+00:00",
+    "attempt": 1,
+    "report": {
+      "title": "Synthetic multi-agent result",
+      "claims": [
+        {
+          "id": "claim-1",
+          "text": "Patch CVE-2026-12345 applies to Agent tools.",
+          "verification": "source_report",
+          "kind": "source_report",
+          "citations": [
+            {
+              "chunk_id": "bf081115f85f559a180a3a0ce0e66a2a221001f3cf401df036ca39a21e2a2a0d",
+              "article_id": "b",
+              "body_version": "2b78a46fb6fd51cbf9f6b44fef774be04dc49386aaea6108787b34fd6a942759",
+              "content_hash": "2b78a46fb6fd51cbf9f6b44fef774be04dc49386aaea6108787b34fd6a942759",
+              "source_url": "https://example.org/b",
+              "published_at": "2026-11-25T12:00:00Z",
+              "source_kind": "official",
+              "quote": "Patch CVE-2026-12345 applies to Agent tools.",
+              "start_char": 0,
+              "end_char": 44
+            }
+          ],
+          "checked": true
+        }
+      ],
+      "limitations": [
+        "Mock provider protocol; not a real model quality evaluation."
+      ],
+      "model_verified": false,
+      "execution": "praisonai",
+      "provider_mode": "mock_protocol",
+      "answer_status": "supported",
+      "agents": [
+        "retrieval",
+        "verification",
+        "writing"
+      ],
+      "supplement_rounds": 1,
+      "issues": [],
+      "verification_method": "program_checks_and_separate_evidence_agent",
+      "sdk": "praisonaiagents",
+      "sdk_version": "1.8.8",
+      "question": "Orion tools security",
+      "snapshot_hash": "c058ff0e64ba3c878118ba5f118a04a27efeb27f006abf097134da247138d218",
+      "metrics": {
+        "tool_calls": 6,
+        "model_calls": 10,
+        "actual_usage": [
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        ],
+        "embedding_usage": null,
+        "reranker_usage": null,
+        "input_byte_budget_bound": 34791,
+        "output_tokens_per_call_limit": 1800,
+        "usage_note": "Provider-reported usage only; budget bounds are not billing measurements."
+      }
+    },
+    "failure_reason": null,
+    "checkpoint": {
+      "stage": "validated",
+      "snapshot_hash": "c058ff0e64ba3c878118ba5f118a04a27efeb27f006abf097134da247138d218"
+    },
+    "lease_until": null,
+    "question": "Orion tools security",
+    "needs_configuration": false,
+    "events": [
+      {
+        "sequence": 1,
+        "at": "2026-12-06T05:47:34.096491+00:00",
+        "type": "created",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "execution": "praisonai"
+        }
+      },
+      {
+        "sequence": 2,
+        "at": "2026-12-06T05:47:34.102053+00:00",
+        "type": "started",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "concurrency": 1
+        }
+      },
+      {
+        "sequence": 3,
+        "at": "2026-12-06T05:47:34.124700+00:00",
+        "type": "index_started",
+        "level": "info",
+        "tool": null,
+        "data": {}
+      },
+      {
+        "sequence": 4,
+        "at": "2026-12-06T05:47:34.150746+00:00",
+        "type": "index_completed",
+        "level": "info",
+        "tool": null,
+        "data": {}
+      },
+      {
+        "sequence": 5,
+        "at": "2026-12-06T05:47:34.154442+00:00",
+        "type": "research_round",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "round": 0,
+          "maximum_supplement_rounds": 1
+        }
+      },
+      {
+        "sequence": 6,
+        "at": "2026-12-06T05:47:34.159202+00:00",
+        "type": "agent_started",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "retrieval",
+          "input_keys": [
+            "previous_accepted_evidence",
+            "request",
+            "supplemental_queries"
+          ],
+          "round": 0
+        }
+      },
+      {
+        "sequence": 7,
+        "at": "2026-12-06T05:47:34.558951+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 1,
+          "role": "retrieval",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 8,
+        "at": "2026-12-06T05:47:34.626484+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 1,
+          "agent": "retrieval",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 9,
+        "at": "2026-12-06T05:47:34.664497+00:00",
+        "type": "tool_call",
+        "level": "info",
+        "tool": "search_articles",
+        "data": {
+          "arguments": {
+            "query": "Orion",
+            "limit": 2
+          },
+          "call": 1
+        }
+      },
+      {
+        "sequence": 10,
+        "at": "2026-12-06T05:47:34.683551+00:00",
+        "type": "tool_result",
+        "level": "info",
+        "tool": "search_articles",
+        "data": {
+          "characters": 715,
+          "count": 1
+        }
+      },
+      {
+        "sequence": 11,
+        "at": "2026-12-06T05:47:34.693401+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 2,
+          "role": "retrieval",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 12,
+        "at": "2026-12-06T05:47:34.700983+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 2,
+          "agent": "retrieval",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 13,
+        "at": "2026-12-06T05:47:34.707043+00:00",
+        "type": "tool_call",
+        "level": "info",
+        "tool": "read_article",
+        "data": {
+          "arguments": {
+            "article_id": "a"
+          },
+          "call": 2
+        }
+      },
+      {
+        "sequence": 14,
+        "at": "2026-12-06T05:47:34.710928+00:00",
+        "type": "tool_result",
+        "level": "info",
+        "tool": "read_article",
+        "data": {
+          "characters": 589,
+          "count": 1
+        }
+      },
+      {
+        "sequence": 15,
+        "at": "2026-12-06T05:47:34.720925+00:00",
+        "type": "tool_call",
+        "level": "info",
+        "tool": "get_event_history",
+        "data": {
+          "arguments": {
+            "article_id": "a"
+          },
+          "call": 3
+        }
+      },
+      {
+        "sequence": 16,
+        "at": "2026-12-06T05:47:34.725439+00:00",
+        "type": "tool_result",
+        "level": "info",
+        "tool": "get_event_history",
+        "data": {
+          "characters": 620,
+          "count": 1
+        }
+      },
+      {
+        "sequence": 17,
+        "at": "2026-12-06T05:47:34.733982+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 3,
+          "role": "retrieval",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 18,
+        "at": "2026-12-06T05:47:34.740505+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 3,
+          "agent": "retrieval",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 19,
+        "at": "2026-12-06T05:47:34.747526+00:00",
+        "type": "agent_completed",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "retrieval",
+          "round": 0,
+          "output": {
+            "evidence_chunk_ids": [
+              "7e3e0c834267bbb9202afae9ac4e2d73b7490bae905ac921d6bf62f13bd6487c"
+            ],
+            "search_summary": "Read actual returned archive bodies",
+            "open_questions": []
+          }
+        }
+      },
+      {
+        "sequence": 20,
+        "at": "2026-12-06T05:47:34.751514+00:00",
+        "type": "agent_started",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "verification",
+          "input_keys": [
+            "evidence",
+            "previous_issues",
+            "request"
+          ],
+          "round": 0
+        }
+      },
+      {
+        "sequence": 21,
+        "at": "2026-12-06T05:47:34.756453+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 4,
+          "role": "verification",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 22,
+        "at": "2026-12-06T05:47:34.762101+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 4,
+          "agent": "verification",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 23,
+        "at": "2026-12-06T05:47:34.766565+00:00",
+        "type": "agent_completed",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "verification",
+          "round": 0,
+          "output": {
+            "decision": "request_more",
+            "accepted_chunk_ids": [
+              "7e3e0c834267bbb9202afae9ac4e2d73b7490bae905ac921d6bf62f13bd6487c"
+            ],
+            "issues": [
+              {
+                "kind": "missing",
+                "chunk_ids": [],
+                "reason": "Need the exact security patch evidence."
+              }
+            ],
+            "supplemental_queries": [
+              "CVE-2026-12345"
+            ]
+          }
+        }
+      },
+      {
+        "sequence": 24,
+        "at": "2026-12-06T05:47:34.770472+00:00",
+        "type": "evidence_handoff",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "accepted_chunk_ids": [
+            "7e3e0c834267bbb9202afae9ac4e2d73b7490bae905ac921d6bf62f13bd6487c"
+          ],
+          "decision": "request_more",
+          "issues": [
+            {
+              "kind": "missing",
+              "chunk_ids": [],
+              "reason": "Need the exact security patch evidence."
+            }
+          ]
+        }
+      },
+      {
+        "sequence": 25,
+        "at": "2026-12-06T05:47:34.775202+00:00",
+        "type": "supplement_requested",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "queries": [
+            "CVE-2026-12345"
+          ],
+          "round": 1
+        }
+      },
+      {
+        "sequence": 26,
+        "at": "2026-12-06T05:47:34.778815+00:00",
+        "type": "research_round",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "round": 1,
+          "maximum_supplement_rounds": 1
+        }
+      },
+      {
+        "sequence": 27,
+        "at": "2026-12-06T05:47:34.783560+00:00",
+        "type": "agent_started",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "retrieval",
+          "input_keys": [
+            "previous_accepted_evidence",
+            "request",
+            "supplemental_queries"
+          ],
+          "round": 1
+        }
+      },
+      {
+        "sequence": 28,
+        "at": "2026-12-06T05:47:34.789931+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 5,
+          "role": "retrieval",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 29,
+        "at": "2026-12-06T05:47:34.796124+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 5,
+          "agent": "retrieval",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 30,
+        "at": "2026-12-06T05:47:34.802087+00:00",
+        "type": "tool_call",
+        "level": "info",
+        "tool": "search_articles",
+        "data": {
+          "arguments": {
+            "query": "CVE-2026-12345",
+            "limit": 2
+          },
+          "call": 4
+        }
+      },
+      {
+        "sequence": 31,
+        "at": "2026-12-06T05:47:34.806604+00:00",
+        "type": "tool_result",
+        "level": "info",
+        "tool": "search_articles",
+        "data": {
+          "characters": 698,
+          "count": 1
+        }
+      },
+      {
+        "sequence": 32,
+        "at": "2026-12-06T05:47:34.814974+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 6,
+          "role": "retrieval",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 33,
+        "at": "2026-12-06T05:47:34.822963+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 6,
+          "agent": "retrieval",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 34,
+        "at": "2026-12-06T05:47:34.827802+00:00",
+        "type": "tool_call",
+        "level": "info",
+        "tool": "read_article",
+        "data": {
+          "arguments": {
+            "article_id": "b"
+          },
+          "call": 5
+        }
+      },
+      {
+        "sequence": 35,
+        "at": "2026-12-06T05:47:34.831605+00:00",
+        "type": "tool_result",
+        "level": "info",
+        "tool": "read_article",
+        "data": {
+          "characters": 572,
+          "count": 1
+        }
+      },
+      {
+        "sequence": 36,
+        "at": "2026-12-06T05:47:34.841163+00:00",
+        "type": "tool_call",
+        "level": "info",
+        "tool": "get_event_history",
+        "data": {
+          "arguments": {
+            "article_id": "b"
+          },
+          "call": 6
+        }
+      },
+      {
+        "sequence": 37,
+        "at": "2026-12-06T05:47:34.845751+00:00",
+        "type": "tool_result",
+        "level": "info",
+        "tool": "get_event_history",
+        "data": {
+          "characters": 603,
+          "count": 1
+        }
+      },
+      {
+        "sequence": 38,
+        "at": "2026-12-06T05:47:34.854557+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 7,
+          "role": "retrieval",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 39,
+        "at": "2026-12-06T05:47:34.861703+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 7,
+          "agent": "retrieval",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 40,
+        "at": "2026-12-06T05:47:34.866253+00:00",
+        "type": "agent_completed",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "retrieval",
+          "round": 1,
+          "output": {
+            "evidence_chunk_ids": [
+              "bf081115f85f559a180a3a0ce0e66a2a221001f3cf401df036ca39a21e2a2a0d"
+            ],
+            "search_summary": "Read actual returned archive bodies",
+            "open_questions": []
+          }
+        }
+      },
+      {
+        "sequence": 41,
+        "at": "2026-12-06T05:47:34.870018+00:00",
+        "type": "agent_started",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "verification",
+          "input_keys": [
+            "evidence",
+            "previous_issues",
+            "request"
+          ],
+          "round": 1
+        }
+      },
+      {
+        "sequence": 42,
+        "at": "2026-12-06T05:47:34.874948+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 8,
+          "role": "verification",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 43,
+        "at": "2026-12-06T05:47:34.880462+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 8,
+          "agent": "verification",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 44,
+        "at": "2026-12-06T05:47:34.884455+00:00",
+        "type": "agent_completed",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "verification",
+          "round": 1,
+          "output": {
+            "decision": "ready",
+            "accepted_chunk_ids": [
+              "7e3e0c834267bbb9202afae9ac4e2d73b7490bae905ac921d6bf62f13bd6487c",
+              "bf081115f85f559a180a3a0ce0e66a2a221001f3cf401df036ca39a21e2a2a0d"
+            ],
+            "issues": [],
+            "supplemental_queries": []
+          }
+        }
+      },
+      {
+        "sequence": 45,
+        "at": "2026-12-06T05:47:34.888971+00:00",
+        "type": "evidence_handoff",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "accepted_chunk_ids": [
+            "7e3e0c834267bbb9202afae9ac4e2d73b7490bae905ac921d6bf62f13bd6487c",
+            "bf081115f85f559a180a3a0ce0e66a2a221001f3cf401df036ca39a21e2a2a0d"
+          ],
+          "decision": "ready",
+          "issues": []
+        }
+      },
+      {
+        "sequence": 46,
+        "at": "2026-12-06T05:47:34.892996+00:00",
+        "type": "agent_started",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "writing",
+          "input_keys": [
+            "accepted_evidence",
+            "issues",
+            "request"
+          ],
+          "round": 1
+        }
+      },
+      {
+        "sequence": 47,
+        "at": "2026-12-06T05:47:34.898512+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 9,
+          "role": "writing",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 48,
+        "at": "2026-12-06T05:47:34.904322+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 9,
+          "agent": "writing",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 49,
+        "at": "2026-12-06T05:47:34.907898+00:00",
+        "type": "agent_completed",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "writing",
+          "round": 1,
+          "output": {
+            "title": "Synthetic multi-agent result",
+            "claims": [
+              {
+                "text": "Patch CVE-2026-12345 applies to Agent tools.",
+                "verification": "source_report",
+                "citations": [
+                  {
+                    "chunk_id": "bf081115f85f559a180a3a0ce0e66a2a221001f3cf401df036ca39a21e2a2a0d",
+                    "quote": "Patch CVE-2026-12345 applies to Agent tools."
+                  }
+                ]
+              }
+            ],
+            "limitations": [
+              "Mock provider protocol; not a real model quality evaluation."
+            ]
+          }
+        }
+      },
+      {
+        "sequence": 50,
+        "at": "2026-12-06T05:47:34.912503+00:00",
+        "type": "agent_started",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "verification",
+          "input_keys": [
+            "accepted_evidence",
+            "draft_claims"
+          ],
+          "round": 1
+        }
+      },
+      {
+        "sequence": 51,
+        "at": "2026-12-06T05:47:34.918350+00:00",
+        "type": "model_call",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 10,
+          "role": "verification",
+          "max_output_tokens": 1800
+        }
+      },
+      {
+        "sequence": 52,
+        "at": "2026-12-06T05:47:34.924578+00:00",
+        "type": "model_usage",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "number": 10,
+          "agent": "verification",
+          "provider_usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 11,
+            "total_tokens": 18,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          }
+        }
+      },
+      {
+        "sequence": 53,
+        "at": "2026-12-06T05:47:34.929158+00:00",
+        "type": "agent_completed",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "agent": "verification",
+          "round": 1,
+          "output": {
+            "checks": [
+              {
+                "claim_id": "claim-1",
+                "supported": true,
+                "reason": "Exact synthetic source quote."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sequence": 54,
+        "at": "2026-12-06T05:47:34.948010+00:00",
+        "type": "succeeded",
+        "level": "info",
+        "tool": null,
+        "data": {
+          "reason": null
+        }
+      }
+    ]
+  }
+}

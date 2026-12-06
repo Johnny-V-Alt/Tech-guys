@@ -12,3 +12,6 @@
 
 # Preserve pinned upstream UI snapshots for reproducible source hashes.
 vendor/frontend/** text eol=lf
+
+# Frozen evaluation manifests hash exact bytes, including line endings.
+research/fixtures/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

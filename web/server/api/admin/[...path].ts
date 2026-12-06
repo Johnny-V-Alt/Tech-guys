@@ -1,3 +1,4 @@
+import { getResearchService } from "../../services/research"
 import { getCookie, setCookie, deleteCookie, getRequestURL, getHeader, readBody, createError, getRequestIP } from "h3"
 import { getOperations, equalKeys, signSession, verifySession } from "../../services/operations"
 import { getContentStore } from "../../database/content"
@@ -24,6 +25,9 @@ export default defineEventHandler(async (event) => {
     return { authenticated: true }
   }
   if (!authenticated) throw createError({ statusCode: 401, message: "请先使用本机管理码登录" })
+  if (path === "research") {
+    try { return await getResearchService().handle(method, url.searchParams, method === "POST" ? await readBody(event) : undefined) } catch { throw createError({ statusCode: 400, message: "研究请求失败，请检查时间范围、任务状态或本机研究环境。" }) }
+  }
   if (path === "state" && method === "GET") return ops.adminState()
   if (path === "log" && method === "GET") {
     const id = url.searchParams.get("id") || ""

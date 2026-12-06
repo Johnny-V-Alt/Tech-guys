@@ -65,7 +65,7 @@
 .portal :is(input,textarea)::placeholder { color:var(--muted); }
 .portal .button { background:var(--paper)!important; border-color:var(--line)!important; color:var(--ink)!important; border-radius:8px; }
 .portal .button:hover { background:var(--subtle)!important; border-color:var(--muted)!important; }
-.portal .button.primary { background:#0066cc!important; color:#fff!important; border-color:#0066cc!important; }
+.portal .button.primary { background:#0066cc; color:#fff; border-color:#0066cc; }
 .portal .text-link,.portal .reset-link { color:var(--teal)!important; font-size:13px; }
 .portal :is(.panel,.aside-card,.source-card,.event-card,.article-detail,.reader-pane,.reader-toolbar,.summary-strip) { background:var(--paper); color:var(--ink); border-color:var(--line); }
 .portal :is(.aside-card>p,.source-mini>div,.source-mini small,.metrics dt,.aside-note,.aside-note p,.aside-note span,.model-state) { color:var(--muted); font-size:13px; }
@@ -154,7 +154,7 @@
 .portal .feed-freshness details { margin-top:4px; }
 .portal .feed-freshness summary { cursor:pointer; color:var(--warning); }
 .portal .feed-freshness details>a { display:inline-block; margin-top:4px; }
-.portal .freshness-warning { border-left:3px solid var(--warning); padding:9px 12px; background:var(--warning-bg); border-bottom:0; border-radius:0 8px 8px 0; }
+.portal .freshness-warning { border:1px solid var(--warning); padding:9px 12px; background:var(--warning-bg); border-bottom:0; border-radius:0 8px 8px 0; }
 .portal .freshness-warning strong { color:var(--warning); }
 .portal .compact-filters { align-items:flex-start; padding:12px 0 16px; gap:10px; }
 .portal .compact-filters .filter-primary { display:flex; align-items:center; gap:10px; font-size:13px; }
@@ -201,3 +201,11 @@
   .portal.discovery-mode { --muted:#e0e0e4; --line:#929298; }
 }
 @media(prefers-reduced-motion:reduce) { .portal * { transition:none!important; animation:none!important; scroll-behavior:auto!important; } }
+
+/* Keep the existing drawer breakpoint and remove legacy purple overrides. */
+@media(min-width:761px) and (max-width:850px) {
+  .portal .reader-workspace { grid-template-columns:minmax(0,1fr); }
+}
+.portal.discovery-mode .aside-card>.text-link { color:var(--teal)!important; }
+.portal .daily-card-actions .icon-button.saved { background:var(--selected)!important; }
+.portal .icon-button.saved svg { fill:var(--selected); }

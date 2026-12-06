@@ -47,11 +47,11 @@ export function validateCitation(c: Citation, unit: EditorialUnit) {
   const article = unit.articles.find(a => a.id === c.article_id)
   check(article && ["full_text", "source_summary"].includes(article.content_status) && article.content_text?.includes(c.quote), "citation is not in source content")
 }
-function numericTokens(text: string) {
+export function numericTokens(text: string) {
   const normalized = text.replace(/(?<=\d),(?=\d{3}\b)/g, "")
   return [...normalized.replace(/−/g, "-").matchAll(/(?<![A-Za-z0-9])-?\d+(?:\.\d+)*/g)].map(m => m[0])
 }
-function quantities(text: string) {
+export function quantities(text: string) {
   return [...text.toLowerCase().matchAll(/\d+(?:\.\d+)?\s*(?:gb|tb|mb|nm|%|美元|元|倍|ms|秒|小时|watts?)/g)].map(m => m[0].replace(/\s/g, ""))
 }
 export function validateAssessment(a: Assessment, unit: EditorialUnit) {

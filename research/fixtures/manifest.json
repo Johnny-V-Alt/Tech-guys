@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "dataset_id": "synthetic-research-v1",
+  "as_of": "2026-12-05T00:00:00Z",
+  "corpus_kind": "synthetic",
+  "human_review_status": "pending_independent_human_review",
+  "independently_human_checked_questions": 0,
+  "question_count": 32,
+  "event_count": 8,
+  "splits": {
+    "dev": {
+      "questions": 16,
+      "events": [
+        "event-aster",
+        "event-boreal",
+        "event-cedar",
+        "event-delta"
+      ]
+    },
+    "validation": {
+      "questions": 16,
+      "events": [
+        "event-ember",
+        "event-fjord",
+        "event-granite",
+        "event-harbor"
+      ]
+    }
+  },
+  "sha256": {
+    "snapshot.json": "a3aaf6c97a3f950c1cce7e126676229719b7c3555aea50c0a28866190e67722f",
+    "questions.json": "6baf6f37f93cdee08954f4e46112ebf3544b7de5afdf05e7e988db883220b347"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "checked_at": "2026-12-06T07:16:01.052172+00:00",
+  "requests": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "bytes": 1020
+    },
+    {
+      "path": "/api/content/health",
+      "status": 200,
+      "bytes": 37
+    }
+  ],
+  "repeated_launch_preserved_owner": true,
+  "health_post": 405,
+  "unauthenticated_research": 401
+}

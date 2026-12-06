@@ -1,0 +1,1025 @@
+{
+  "schema_version": 1,
+  "dataset_id": "synthetic-research-v1",
+  "description": "32 manually curated synthetic questions; authored by an AI assistant, not independently human checked.",
+  "human_review_status": "pending_independent_human_review",
+  "items": [
+    {
+      "id": "aster-q1",
+      "split": "dev",
+      "event_ids": [
+        "event-aster"
+      ],
+      "question": "When did AsterPad 2 launch, and what battery runtime did the independent laboratory observe?",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "aster-launch",
+        "aster-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "aster-launch",
+          "content_hash": "464e5a71169dc2ab3d0ec9df5098939c019d4e9f5a404979f38444f24197bd65",
+          "start": 25,
+          "end": 59,
+          "quote": "AsterPad 2 launched on 2026-11-11."
+        },
+        {
+          "article_id": "aster-lab",
+          "content_hash": "b90ca9b872f450c3965cf0f49c976704dd886a3cb56e1920ae23e34611ac3f3d",
+          "start": 41,
+          "end": 127,
+          "quote": "North Testing measured 9 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "Launched 2026-11-11; laboratory observed 9 hours.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "aster-q2",
+      "split": "dev",
+      "event_ids": [
+        "event-aster"
+      ],
+      "question": "What was the initial AsterPad 2 list price, and which corrected price superseded it?",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "aster-launch",
+        "aster-correction"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "aster-launch",
+          "content_hash": "464e5a71169dc2ab3d0ec9df5098939c019d4e9f5a404979f38444f24197bd65",
+          "start": 60,
+          "end": 99,
+          "quote": "The initial list price was 120 credits."
+        },
+        {
+          "article_id": "aster-correction",
+          "content_hash": "4aaa0281c3f1914f941d110858db67e63c5e0dfd6382e9e9b851ef0a83bd47f9",
+          "start": 30,
+          "end": 108,
+          "quote": "The list price is corrected to 115 credits, replacing the initial 120 credits."
+        }
+      ],
+      "gold_answer": "Initial 120; corrected 115 credits; correction supersedes launch.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "aster-q3",
+      "split": "dev",
+      "event_ids": [
+        "event-aster"
+      ],
+      "question": "For the current AsterPad 2 release only, find the original launch notice; exclude the 2025 generation and count a reprint once.",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "filters": {
+        "start": "2026-11-11T00:00:00Z",
+        "end": "2026-11-11T10:00:00Z"
+      },
+      "answerable": true,
+      "expected_articles": [
+        "aster-launch"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "aster-launch",
+          "content_hash": "464e5a71169dc2ab3d0ec9df5098939c019d4e9f5a404979f38444f24197bd65",
+          "start": 25,
+          "end": 59,
+          "quote": "AsterPad 2 launched on 2026-11-11."
+        }
+      ],
+      "gold_answer": "Original launch on 2026-11-11; mirror is a duplicate.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "aster-q4",
+      "split": "dev",
+      "event_ids": [
+        "event-aster"
+      ],
+      "question": "What coolant recipe does AsterPad 2 use, according to its afternoon notice?",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "filters": {
+        "start": "2026-11-11T13:00:00Z",
+        "end": "2026-11-11T23:59:59Z"
+      },
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "gold_answer": "Insufficient evidence: the only in-window article has no extracted body.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "boreal-q1",
+      "split": "dev",
+      "event_ids": [
+        "event-boreal"
+      ],
+      "question": "Combine the BorealCompiler 4 launch date with North Testing's observed runtime.",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "boreal-launch",
+        "boreal-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "boreal-launch",
+          "content_hash": "fc7e78b2986d029d8d66c3f7be5ae9708d5628586adb4f837c0bc7cdf1ac2ac1",
+          "start": 31,
+          "end": 71,
+          "quote": "BorealCompiler 4 launched on 2026-11-12."
+        },
+        {
+          "article_id": "boreal-lab",
+          "content_hash": "508303fdd041fba39d0a7f46aabc03b3c44f1a9305b1a96127f6b7ec2783fcaf",
+          "start": 47,
+          "end": 134,
+          "quote": "North Testing measured 11 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "Launched 2026-11-12; laboratory observed 11 hours.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "boreal-q2",
+      "split": "dev",
+      "event_ids": [
+        "event-boreal"
+      ],
+      "question": "The BorealCompiler 4 notices disagree on price. Identify the original amount and the later correction.",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "boreal-launch",
+        "boreal-correction"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "boreal-launch",
+          "content_hash": "fc7e78b2986d029d8d66c3f7be5ae9708d5628586adb4f837c0bc7cdf1ac2ac1",
+          "start": 72,
+          "end": 111,
+          "quote": "The initial list price was 240 credits."
+        },
+        {
+          "article_id": "boreal-correction",
+          "content_hash": "7af02ee7fb00d9b142e2459f3c4d42948ec6aa8f9277d0f0525a9db9818c467e",
+          "start": 36,
+          "end": 114,
+          "quote": "The list price is corrected to 225 credits, replacing the initial 240 credits."
+        }
+      ],
+      "gold_answer": "Initial 240; corrected 225 credits; correction supersedes launch.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "boreal-q3",
+      "split": "dev",
+      "event_ids": [
+        "event-boreal"
+      ],
+      "question": "How did the launch list price change from BorealCompiler 3 to BorealCompiler 4, before the correction?",
+      "categories": [
+        "old_news",
+        "time_precision",
+        "reprint"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "boreal-old",
+        "boreal-launch"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "boreal-old",
+          "content_hash": "26cc660951577579c478e370718cd0c2241b487e15909a7f83f0fa88003bfd08",
+          "start": 37,
+          "end": 99,
+          "quote": "The previous generation launched on 2025-06-10 at 190 credits."
+        },
+        {
+          "article_id": "boreal-launch",
+          "content_hash": "fc7e78b2986d029d8d66c3f7be5ae9708d5628586adb4f837c0bc7cdf1ac2ac1",
+          "start": 72,
+          "end": 111,
+          "quote": "The initial list price was 240 credits."
+        }
+      ],
+      "gold_answer": "Previous 190; new initial 240 credits.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "boreal-q4",
+      "split": "dev",
+      "event_ids": [
+        "event-boreal"
+      ],
+      "question": "What is the BorealCompiler 4 private signing key in the afternoon article?",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "filters": {
+        "start": "2026-11-12T13:00:00Z",
+        "end": "2026-11-12T23:59:59Z"
+      },
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "gold_answer": "Insufficient evidence: the only in-window article has no extracted body.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "cedar-q1",
+      "split": "dev",
+      "event_ids": [
+        "event-cedar"
+      ],
+      "question": "Which date did CedarVault 3 launch, and how many battery hours did an independent source measure?",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "cedar-launch",
+        "cedar-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "cedar-launch",
+          "content_hash": "5bf7358bd3643639293458c3e487be0e5dc74aca536e170df057627a9a122a39",
+          "start": 27,
+          "end": 63,
+          "quote": "CedarVault 3 launched on 2026-11-13."
+        },
+        {
+          "article_id": "cedar-lab",
+          "content_hash": "942a49c89b47a0d869de4671797b7f3345098adf7feff7df362c4526a881c20a",
+          "start": 43,
+          "end": 130,
+          "quote": "North Testing measured 13 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "Launched 2026-11-13; laboratory observed 13 hours.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "cedar-q2",
+      "split": "dev",
+      "event_ids": [
+        "event-cedar"
+      ],
+      "question": "Trace the CedarVault 3 price conflict from the initial notice to the superseding correction.",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "cedar-launch",
+        "cedar-correction"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "cedar-launch",
+          "content_hash": "5bf7358bd3643639293458c3e487be0e5dc74aca536e170df057627a9a122a39",
+          "start": 64,
+          "end": 103,
+          "quote": "The initial list price was 360 credits."
+        },
+        {
+          "article_id": "cedar-correction",
+          "content_hash": "d22f102156493bf4d9bbcb5195c5d9792a6f9f2f669d564085ec4c8b161eb7ce",
+          "start": 32,
+          "end": 110,
+          "quote": "The list price is corrected to 340 credits, replacing the initial 360 credits."
+        }
+      ],
+      "gold_answer": "Initial 360; corrected 340 credits; correction supersedes launch.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "cedar-q3",
+      "split": "dev",
+      "event_ids": [
+        "event-cedar"
+      ],
+      "question": "Using only the laboratory source, what runtime was measured for CedarVault 3?",
+      "categories": [
+        "source_filter",
+        "independent_source",
+        "reprint"
+      ],
+      "filters": {
+        "sources": [
+          "synthetic-lab"
+        ]
+      },
+      "answerable": true,
+      "expected_articles": [
+        "cedar-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "cedar-lab",
+          "content_hash": "942a49c89b47a0d869de4671797b7f3345098adf7feff7df362c4526a881c20a",
+          "start": 43,
+          "end": 130,
+          "quote": "North Testing measured 13 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "13 hours in independent test.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "cedar-q4",
+      "split": "dev",
+      "event_ids": [
+        "event-cedar"
+      ],
+      "question": "What unannounced audit budget is documented for CedarVault 3 in the afternoon notice?",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "filters": {
+        "start": "2026-11-13T13:00:00Z",
+        "end": "2026-11-13T23:59:59Z"
+      },
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "gold_answer": "Insufficient evidence: the only in-window article has no extracted body.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "delta-q1",
+      "split": "dev",
+      "event_ids": [
+        "event-delta"
+      ],
+      "question": "For DeltaLink 6, give the release date and the independently tested battery runtime.",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "delta-launch",
+        "delta-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "delta-launch",
+          "content_hash": "06c16e9c28f8a0a66cae35ca1194a10a35eeac34e308215d0d8769762262ee93",
+          "start": 26,
+          "end": 61,
+          "quote": "DeltaLink 6 launched on 2026-11-14."
+        },
+        {
+          "article_id": "delta-lab",
+          "content_hash": "d933229efba2293b82137055bfa47da119481f239a29c85c3082e872b9095b23",
+          "start": 42,
+          "end": 129,
+          "quote": "North Testing measured 15 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "Launched 2026-11-14; laboratory observed 15 hours.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "delta-q2",
+      "split": "dev",
+      "event_ids": [
+        "event-delta"
+      ],
+      "question": "Compare the two primary DeltaLink 6 price notices and identify the corrected amount.",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "delta-launch",
+        "delta-correction"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "delta-launch",
+          "content_hash": "06c16e9c28f8a0a66cae35ca1194a10a35eeac34e308215d0d8769762262ee93",
+          "start": 62,
+          "end": 101,
+          "quote": "The initial list price was 480 credits."
+        },
+        {
+          "article_id": "delta-correction",
+          "content_hash": "cfc7e1e39941e3db58b877f1a92c4eb632d755e5f06bb5dbd86b281dcdbb795a",
+          "start": 31,
+          "end": 109,
+          "quote": "The list price is corrected to 465 credits, replacing the initial 480 credits."
+        }
+      ],
+      "gold_answer": "Initial 480; corrected 465 credits; correction supersedes launch.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "delta-q3",
+      "split": "dev",
+      "event_ids": [
+        "event-delta"
+      ],
+      "question": "Find the original DeltaLink 6 launch notice on its release day without treating the mirror as a second independent source.",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "filters": {
+        "start": "2026-11-14T00:00:00Z",
+        "end": "2026-11-14T10:00:00Z"
+      },
+      "answerable": true,
+      "expected_articles": [
+        "delta-launch"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "delta-launch",
+          "content_hash": "06c16e9c28f8a0a66cae35ca1194a10a35eeac34e308215d0d8769762262ee93",
+          "start": 26,
+          "end": 61,
+          "quote": "DeltaLink 6 launched on 2026-11-14."
+        }
+      ],
+      "gold_answer": "Original launch on 2026-11-14; mirror is a duplicate.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "delta-q4",
+      "split": "dev",
+      "event_ids": [
+        "event-delta"
+      ],
+      "question": "What factory access code is contained in the DeltaLink 6 afternoon notice?",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "filters": {
+        "start": "2026-11-14T13:00:00Z",
+        "end": "2026-11-14T23:59:59Z"
+      },
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "gold_answer": "Insufficient evidence: the only in-window article has no extracted body.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "ember-q1",
+      "split": "validation",
+      "event_ids": [
+        "event-ember"
+      ],
+      "question": "What release date and independent battery measurement are available for EmberBoard 5?",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "ember-launch",
+        "ember-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "ember-launch",
+          "content_hash": "07e4c27b99e00b3d3c8d1b7f324ec4134a851e5f92e7ab2a0a44f30cd220ae15",
+          "start": 27,
+          "end": 63,
+          "quote": "EmberBoard 5 launched on 2026-12-01."
+        },
+        {
+          "article_id": "ember-lab",
+          "content_hash": "f3d5053bec0583ba27c6292ad1bd386e0d841376cf96d4eaf9d0c65f6102686e",
+          "start": 43,
+          "end": 129,
+          "quote": "North Testing measured 8 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "Launched 2026-12-01; laboratory observed 8 hours.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "ember-q2",
+      "split": "validation",
+      "event_ids": [
+        "event-ember"
+      ],
+      "question": "Resolve the EmberBoard 5 list-price discrepancy using both the original and correction notices.",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "ember-launch",
+        "ember-correction"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "ember-launch",
+          "content_hash": "07e4c27b99e00b3d3c8d1b7f324ec4134a851e5f92e7ab2a0a44f30cd220ae15",
+          "start": 64,
+          "end": 103,
+          "quote": "The initial list price was 150 credits."
+        },
+        {
+          "article_id": "ember-correction",
+          "content_hash": "8ec973e4c3f00d4a7faea733b7f7b5b679067e01e6ee9b28218bf4113831c239",
+          "start": 32,
+          "end": 110,
+          "quote": "The list price is corrected to 140 credits, replacing the initial 150 credits."
+        }
+      ],
+      "gold_answer": "Initial 150; corrected 140 credits; correction supersedes launch.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "ember-q3",
+      "split": "validation",
+      "event_ids": [
+        "event-ember"
+      ],
+      "question": "Compare the original launch price of EmberBoard 4 with EmberBoard 5 before its correction.",
+      "categories": [
+        "old_news",
+        "time_precision",
+        "reprint"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "ember-old",
+        "ember-launch"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "ember-old",
+          "content_hash": "48cff522fc8bf866a43cd86307066aa93cd2ae4f49800723058b0f1a0e083d37",
+          "start": 33,
+          "end": 95,
+          "quote": "The previous generation launched on 2025-06-10 at 100 credits."
+        },
+        {
+          "article_id": "ember-launch",
+          "content_hash": "07e4c27b99e00b3d3c8d1b7f324ec4134a851e5f92e7ab2a0a44f30cd220ae15",
+          "start": 64,
+          "end": 103,
+          "quote": "The initial list price was 150 credits."
+        }
+      ],
+      "gold_answer": "Previous 100; new initial 150 credits.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "ember-q4",
+      "split": "validation",
+      "event_ids": [
+        "event-ember"
+      ],
+      "question": "What unpublished repair rate does the EmberBoard 5 afternoon article report?",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "filters": {
+        "start": "2026-12-01T13:00:00Z",
+        "end": "2026-12-01T23:59:59Z"
+      },
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "gold_answer": "Insufficient evidence: the only in-window article has no extracted body.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "fjord-q1",
+      "split": "validation",
+      "event_ids": [
+        "event-fjord"
+      ],
+      "question": "When was FjordRuntime 8 released, and what did North Testing measure for battery runtime?",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "fjord-launch",
+        "fjord-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "fjord-launch",
+          "content_hash": "144bb5091d9dc776ae3a346160cdc5283ba715cce6861ca08a86be0bec89f6bf",
+          "start": 29,
+          "end": 67,
+          "quote": "FjordRuntime 8 launched on 2026-12-02."
+        },
+        {
+          "article_id": "fjord-lab",
+          "content_hash": "cca0781d17464ddf1e86b039ddf394fd77e2525364bbcadab267c080e9498815",
+          "start": 45,
+          "end": 132,
+          "quote": "North Testing measured 10 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "Launched 2026-12-02; laboratory observed 10 hours.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "fjord-q2",
+      "split": "validation",
+      "event_ids": [
+        "event-fjord"
+      ],
+      "question": "Which initial FjordRuntime 8 price was superseded, and what is the corrected list price?",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "fjord-launch",
+        "fjord-correction"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "fjord-launch",
+          "content_hash": "144bb5091d9dc776ae3a346160cdc5283ba715cce6861ca08a86be0bec89f6bf",
+          "start": 68,
+          "end": 107,
+          "quote": "The initial list price was 270 credits."
+        },
+        {
+          "article_id": "fjord-correction",
+          "content_hash": "6be571f2c0f7f722ff9b3fa57261af7ce3f989b14b6490432be8b3f21d6e0f1b",
+          "start": 34,
+          "end": 112,
+          "quote": "The list price is corrected to 250 credits, replacing the initial 270 credits."
+        }
+      ],
+      "gold_answer": "Initial 270; corrected 250 credits; correction supersedes launch.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "fjord-q3",
+      "split": "validation",
+      "event_ids": [
+        "event-fjord"
+      ],
+      "question": "Find only the independent laboratory evidence for FjordRuntime 8 runtime; exclude maker notices and mirrors.",
+      "categories": [
+        "source_filter",
+        "independent_source",
+        "reprint"
+      ],
+      "filters": {
+        "sources": [
+          "synthetic-lab"
+        ]
+      },
+      "answerable": true,
+      "expected_articles": [
+        "fjord-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "fjord-lab",
+          "content_hash": "cca0781d17464ddf1e86b039ddf394fd77e2525364bbcadab267c080e9498815",
+          "start": 45,
+          "end": 132,
+          "quote": "North Testing measured 10 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "10 hours in independent test.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "fjord-q4",
+      "split": "validation",
+      "event_ids": [
+        "event-fjord"
+      ],
+      "question": "What is the FjordRuntime 8 unannounced payroll total in the afternoon notice?",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "filters": {
+        "start": "2026-12-02T13:00:00Z",
+        "end": "2026-12-02T23:59:59Z"
+      },
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "gold_answer": "Insufficient evidence: the only in-window article has no extracted body.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "granite-q1",
+      "split": "validation",
+      "event_ids": [
+        "event-granite"
+      ],
+      "question": "Combine the GraniteGPU 3 launch date and independently observed battery life from two articles.",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "granite-launch",
+        "granite-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "granite-launch",
+          "content_hash": "8266e651bf432fefa2bc020b46d6bf1d04030bda8203e4e5fa95c309e0e0ab28",
+          "start": 27,
+          "end": 63,
+          "quote": "GraniteGPU 3 launched on 2026-12-03."
+        },
+        {
+          "article_id": "granite-lab",
+          "content_hash": "2ba1c77a75525784df6cba0ebce9735b28ad4d6a64da1c9810f919907b887245",
+          "start": 43,
+          "end": 130,
+          "quote": "North Testing measured 12 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "Launched 2026-12-03; laboratory observed 12 hours.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "granite-q2",
+      "split": "validation",
+      "event_ids": [
+        "event-granite"
+      ],
+      "question": "Explain the initial and corrected GraniteGPU 3 list prices and which notice takes precedence.",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "granite-launch",
+        "granite-correction"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "granite-launch",
+          "content_hash": "8266e651bf432fefa2bc020b46d6bf1d04030bda8203e4e5fa95c309e0e0ab28",
+          "start": 64,
+          "end": 103,
+          "quote": "The initial list price was 390 credits."
+        },
+        {
+          "article_id": "granite-correction",
+          "content_hash": "9800078e32ae908c8a705219e1b2bbebe1ecd79d9e297cfe5d456dd09c3e37e5",
+          "start": 32,
+          "end": 110,
+          "quote": "The list price is corrected to 370 credits, replacing the initial 390 credits."
+        }
+      ],
+      "gold_answer": "Initial 390; corrected 370 credits; correction supersedes launch.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "granite-q3",
+      "split": "validation",
+      "event_ids": [
+        "event-granite"
+      ],
+      "question": "For the new GraniteGPU 3 release day, retrieve the original launch notice and do not count a reprint as independent confirmation.",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "filters": {
+        "start": "2026-12-03T00:00:00Z",
+        "end": "2026-12-03T10:00:00Z"
+      },
+      "answerable": true,
+      "expected_articles": [
+        "granite-launch"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "granite-launch",
+          "content_hash": "8266e651bf432fefa2bc020b46d6bf1d04030bda8203e4e5fa95c309e0e0ab28",
+          "start": 27,
+          "end": 63,
+          "quote": "GraniteGPU 3 launched on 2026-12-03."
+        }
+      ],
+      "gold_answer": "Original launch on 2026-12-03; mirror is a duplicate.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "granite-q4",
+      "split": "validation",
+      "event_ids": [
+        "event-granite"
+      ],
+      "question": "What undisclosed shipping weight is given in the GraniteGPU 3 afternoon notice?",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "filters": {
+        "start": "2026-12-03T13:00:00Z",
+        "end": "2026-12-03T23:59:59Z"
+      },
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "gold_answer": "Insufficient evidence: the only in-window article has no extracted body.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "harbor-q1",
+      "split": "validation",
+      "event_ids": [
+        "event-harbor"
+      ],
+      "question": "Give HarborHub 9's launch date together with its independent runtime test result.",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "harbor-launch",
+        "harbor-lab"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "harbor-launch",
+          "content_hash": "b06cbcf7e6c4be5d095ad0f547e4a73b61ff0793bc1e407163bb1a1200c303bf",
+          "start": 26,
+          "end": 61,
+          "quote": "HarborHub 9 launched on 2026-12-04."
+        },
+        {
+          "article_id": "harbor-lab",
+          "content_hash": "6cdffc9283b5ad7289cbcda2eea672a30e9b9dbb6dc3a61bacaf5cda76b63cba",
+          "start": 42,
+          "end": 129,
+          "quote": "North Testing measured 14 hours of battery runtime using workload R on a loaned sample."
+        }
+      ],
+      "gold_answer": "Launched 2026-12-04; laboratory observed 14 hours.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "harbor-q2",
+      "split": "validation",
+      "event_ids": [
+        "event-harbor"
+      ],
+      "question": "How did the HarborHub 9 correction change the original list price?",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "harbor-launch",
+        "harbor-correction"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "harbor-launch",
+          "content_hash": "b06cbcf7e6c4be5d095ad0f547e4a73b61ff0793bc1e407163bb1a1200c303bf",
+          "start": 62,
+          "end": 101,
+          "quote": "The initial list price was 510 credits."
+        },
+        {
+          "article_id": "harbor-correction",
+          "content_hash": "e5196d525fe0ef233ad26ba69b42e5e35a38b9e5cbe53f7c1c1f69c5db4ae5d7",
+          "start": 31,
+          "end": 109,
+          "quote": "The list price is corrected to 490 credits, replacing the initial 510 credits."
+        }
+      ],
+      "gold_answer": "Initial 510; corrected 490 credits; correction supersedes launch.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "harbor-q3",
+      "split": "validation",
+      "event_ids": [
+        "event-harbor"
+      ],
+      "question": "Compare HarborHub 8 and HarborHub 9 original launch prices, keeping the older archive distinct from current news.",
+      "categories": [
+        "old_news",
+        "time_precision",
+        "reprint"
+      ],
+      "filters": {},
+      "answerable": true,
+      "expected_articles": [
+        "harbor-old",
+        "harbor-launch"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "harbor-old",
+          "content_hash": "78673cfa287d426814427c9c7ab6d4f8938d156840bf33ca9c7f7e3e8d36388e",
+          "start": 32,
+          "end": 94,
+          "quote": "The previous generation launched on 2025-06-10 at 420 credits."
+        },
+        {
+          "article_id": "harbor-launch",
+          "content_hash": "b06cbcf7e6c4be5d095ad0f547e4a73b61ff0793bc1e407163bb1a1200c303bf",
+          "start": 62,
+          "end": 101,
+          "quote": "The initial list price was 510 credits."
+        }
+      ],
+      "gold_answer": "Previous 420; new initial 510 credits.",
+      "human_review_status": "pending_independent_human_review"
+    },
+    {
+      "id": "harbor-q4",
+      "split": "validation",
+      "event_ids": [
+        "event-harbor"
+      ],
+      "question": "What unreleased circuit diagram is included in the HarborHub 9 afternoon article?",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "filters": {
+        "start": "2026-12-04T13:00:00Z",
+        "end": "2026-12-04T23:59:59Z"
+      },
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "gold_answer": "Insufficient evidence: the only in-window article has no extracted body.",
+      "human_review_status": "pending_independent_human_review"
+    }
+  ]
+}

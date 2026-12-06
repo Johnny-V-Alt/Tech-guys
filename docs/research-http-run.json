@@ -1,0 +1,45 @@
+{
+  "scope": "Isolated synthetic HTTP acceptance; no real model",
+  "generated_at": "2026-12-06T05:51:01.271013+00:00",
+  "unauthenticated_get": 401,
+  "login": 200,
+  "cross_origin_write": 403,
+  "missing_action_header": 403,
+  "invalid_request": 400,
+  "tasks": [
+    {
+      "id": "d022009bf18241e98077123b7fce4578",
+      "state": "needs_configuration",
+      "claims": 0,
+      "evidence_current": null,
+      "tools": [],
+      "metrics": null
+    },
+    {
+      "id": "d81a35bcce534b68a09fab568c78f083",
+      "state": "succeeded",
+      "claims": 2,
+      "evidence_current": true,
+      "tools": [
+        "search_articles",
+        "read_article",
+        "get_event_history",
+        "read_article",
+        "get_event_history"
+      ],
+      "metrics": {
+        "tool_calls": 5,
+        "model_calls": 0,
+        "actual_usage": null,
+        "embedding_usage": null,
+        "reranker_usage": null,
+        "input_byte_budget_bound": 0,
+        "output_tokens_per_call_limit": 1800,
+        "usage_note": "Provider-reported usage only; budget bounds are not billing measurements."
+      }
+    }
+  ],
+  "old_news_excluded": true,
+  "persisted_refresh": true,
+  "disabled_source_revokes_report": true
+}

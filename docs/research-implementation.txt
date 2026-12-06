@@ -1,0 +1,20 @@
+Traceable research implementation record / 2026-12-05
+
+Integration branch: feature/traceable-research-agent, base206d089.
+Five pre-existing dirty files retained: README, UPSTREAM, package, desktop.css, index.tsx.
+origin currently points Johnny-V-Alt/Tech-guys (previous repository name redirected).
+No AGENTS.md found in repository/ancestor D:/CodexProjects; user-provided global instructions applied.
+ask-matt read as a workflow router; deep-module interfaces from codebase-design used. No tracker migration or skill bootstrap changes were needed for product delivery. Work assigned to isolated worktrees without publishing commits.
+
+Interfaces and task graph:
+1 ResearchIndex tools + safe immutable incremental local Qdrant generations.
+2 Node-owned read snapshot + authenticated task actions (depends on1 schema).
+3 PraisonAI workflow and TaskStore, separate session/checkpoint/report, strict allowlist (depends1).
+4 Research UI progress/history/retry/evidence offsets (depends2/3).
+5 MCP stdio discovery/list/call and protocol error tests (depends1).
+6 frozen event-disjoint synthetic evaluation (depends1/3); actual measurements only.
+7 integrated tests, browser validation, architecture/provenance/demo docs (dependsall).
+
+Non-negotiable invariants: original publication times; stale/disabled body rejected at query and report display; source content is inert data; no arbitrary shell/network tool; no implicit real model call; task failures cannot become succeeded; research record cannot directly publish; reused editorial citation/numeric/unit/date checks at Node boundary; explicit synthetic evaluation and demo model labels.
+
+Known external obligations: model, embedding and reranker endpoints/credentials; independent human corpus review; real-model small-batch acceptance. No paid requests made by default, no accuracy prefilled.

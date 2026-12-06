@@ -36,3 +36,10 @@ No upstream LICENSE or copyright notice was removed. New integration code is ide
 - github-markdown-css 5.9.0: https://github.com/sindresorhus/github-markdown-css ; MIT. Direct import of the unmodified `github-markdown-light.css` stylesheet. License retained in `vendor/github-markdown-css/license`. Chinese reader spacing and image constraints are separate local CSS overrides.
 - jsdom 31.0.1 and @types/jsdom 30.0.0 are development-only dependencies for DOMPurify regression tests. Publisher scripts and external resources are not enabled in the test DOM.
 - No Mozilla Readability integration was added for this change.
+
+
+## Research Agent integration (2026-12-05)
+
+Direct installed dependency reuse: PraisonAI Agents 1.8.8 (MIT), Qdrant Client 1.20.0 (Apache-2.0), MCP Python SDK 2.3.0 (MIT), and their separately licensed dependencies locked in `research-requirements.lock.txt`. No upstream SDK source files are copied or relicensed. Integration code, fixture annotations, orchestration, guardrails and evaluation harness are local additions. See `docs/research-provenance.md` for primary source and license links.
+
+Cursor-inspired visual interpretation uses the local VoltAgent awesome-design-md analysis (snapshot dd50aa80080529ed23ef8e5a908e3fbd298ce625); no Cursor logo, proprietary font, screenshots or commercial assets are redistributed. Existing frontend AGPL and backend/collector license notices remain applicable.

@@ -28,8 +28,7 @@
   ],
   "new_code": "Integration adapters, storage/import/query, derived processing, editorial policy and validation, digest history, local orchestration and tests",
   "reference_only": [
-    "zenfeed",
-    "Folo"
+    "zenfeed"
   ],
   "licenses": "Retain original LICENSE files; collector imports GPL TrendRadar code. See vendor/TrendRadar/LICENSE and web/LICENSE.",
   "reused_python_symbols": [
@@ -258,5 +257,19 @@
       "@types/jsdom": "30.0.0"
     },
     "readability_added": false
+  },
+  "research_agent": {
+    "praisonaiagents": "1.8.8",
+    "qdrant_client": "1.20.0",
+    "mcp": "2.3.0",
+    "reuse": "Installed SDK Agent execution and tools; Qdrant persistence/query; actual MCP stdio transport and typed tools",
+    "new_code": [
+      "research/",
+      "web/server/services/research.ts",
+      "web/src/components/portal/research.tsx"
+    ],
+    "authority": "Node/SQLite facts, Python read-only validation plus separate derived/task stores",
+    "external_model_validation": "not_run_credentials_absent",
+    "benchmark": "synthetic32_not_independently_human_reviewed"
   }
 }

@@ -1,0 +1,2721 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-06T05:48:09.543052+00:00",
+  "dataset_id": "synthetic-research-v1",
+  "fixture_as_of": "2026-12-05T00:00:00Z",
+  "fixture_sha256": {
+    "snapshot.json": "a3aaf6c97a3f950c1cce7e126676229719b7c3555aea50c0a28866190e67722f",
+    "questions.json": "6baf6f37f93cdee08954f4e46112ebf3544b7de5afdf05e7e988db883220b347"
+  },
+  "human_review_status": "pending_independent_human_review",
+  "scope": "Synthetic engineering diagnostic; not real-world accuracy evidence.",
+  "split": "dev",
+  "k": 8,
+  "question_count": 16,
+  "embedding": "hash-demo-nonsemantic",
+  "reranker": "lexical-demo-nonsemantic",
+  "generation_model_calls": 0,
+  "external_sdk_run": false,
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost": null
+  },
+  "notes": [
+    "Latency is measured search wall time; build time is separate.",
+    "Recall/MRR/nDCG use binary relevance and collapse reprint/chunk duplicates by dedup_key.",
+    "K is the raw chunk budget, before duplicate collapse. Macro means exclude nulls; n is reported.",
+    "Citation existence does not establish semantic support.",
+    "No-answer empty retrieval is a retrieval proxy, not a generated refusal score.",
+    "Claims/refusals are null unless actual reports are supplied; support needs human annotations."
+  ],
+  "aggregate": {
+    "keyword": {
+      "recall_at_k": {
+        "mean": 0.9166666666666666,
+        "n": 12
+      },
+      "precision_at_k": {
+        "mean": 0.2604166666666667,
+        "n": 12
+      },
+      "mrr_at_k": {
+        "mean": 0.9375,
+        "n": 12
+      },
+      "ndcg_at_k": {
+        "mean": 0.8895126183186906,
+        "n": 12
+      },
+      "gold_evidence_coverage": {
+        "mean": 0.9166666666666666,
+        "n": 12
+      },
+      "no_answer_retrieval_empty": {
+        "mean": 0.0,
+        "n": 4
+      },
+      "citation_validity": {
+        "mean": null,
+        "n": 0
+      },
+      "unsupported_claim_rate": {
+        "mean": null,
+        "n": 0
+      },
+      "refusal_correctness": {
+        "mean": null,
+        "n": 0
+      },
+      "latency_ms": {
+        "median": 4.174849999998287,
+        "p95_nearest_rank": 22.900399999969068,
+        "n": 16
+      }
+    },
+    "vector": {
+      "recall_at_k": {
+        "mean": 0.5833333333333334,
+        "n": 12
+      },
+      "precision_at_k": {
+        "mean": 0.17708333333333334,
+        "n": 12
+      },
+      "mrr_at_k": {
+        "mean": 0.7291666666666666,
+        "n": 12
+      },
+      "ndcg_at_k": {
+        "mean": 0.5919591417390805,
+        "n": 12
+      },
+      "gold_evidence_coverage": {
+        "mean": 0.5416666666666666,
+        "n": 12
+      },
+      "no_answer_retrieval_empty": {
+        "mean": 0.0,
+        "n": 4
+      },
+      "citation_validity": {
+        "mean": null,
+        "n": 0
+      },
+      "unsupported_claim_rate": {
+        "mean": null,
+        "n": 0
+      },
+      "refusal_correctness": {
+        "mean": null,
+        "n": 0
+      },
+      "latency_ms": {
+        "median": 21.988299999975425,
+        "p95_nearest_rank": 81.8618999999785,
+        "n": 16
+      }
+    },
+    "hybrid": {
+      "recall_at_k": {
+        "mean": 0.75,
+        "n": 12
+      },
+      "precision_at_k": {
+        "mean": 0.21875,
+        "n": 12
+      },
+      "mrr_at_k": {
+        "mean": 0.8194444444444444,
+        "n": 12
+      },
+      "ndcg_at_k": {
+        "mean": 0.705400883364578,
+        "n": 12
+      },
+      "gold_evidence_coverage": {
+        "mean": 0.75,
+        "n": 12
+      },
+      "no_answer_retrieval_empty": {
+        "mean": 0.0,
+        "n": 4
+      },
+      "citation_validity": {
+        "mean": null,
+        "n": 0
+      },
+      "unsupported_claim_rate": {
+        "mean": null,
+        "n": 0
+      },
+      "refusal_correctness": {
+        "mean": null,
+        "n": 0
+      },
+      "latency_ms": {
+        "median": 25.837350000017523,
+        "p95_nearest_rank": 49.6398999999883,
+        "n": 16
+      }
+    },
+    "rerank": {
+      "recall_at_k": {
+        "mean": 0.9166666666666666,
+        "n": 12
+      },
+      "precision_at_k": {
+        "mean": 0.2604166666666667,
+        "n": 12
+      },
+      "mrr_at_k": {
+        "mean": 0.8888888888888888,
+        "n": 12
+      },
+      "ndcg_at_k": {
+        "mean": 0.8508363150219632,
+        "n": 12
+      },
+      "gold_evidence_coverage": {
+        "mean": 0.9166666666666666,
+        "n": 12
+      },
+      "no_answer_retrieval_empty": {
+        "mean": 0.0,
+        "n": 4
+      },
+      "citation_validity": {
+        "mean": null,
+        "n": 0
+      },
+      "unsupported_claim_rate": {
+        "mean": null,
+        "n": 0
+      },
+      "refusal_correctness": {
+        "mean": null,
+        "n": 0
+      },
+      "latency_ms": {
+        "median": 25.575550000013436,
+        "p95_nearest_rank": 105.81089999999449,
+        "n": 16
+      }
+    }
+  },
+  "rows": [
+    {
+      "question_id": "aster-q1",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 22.900399999969068,
+      "retrieved_article_ids": [
+        "aster-lab",
+        "aster-launch",
+        "aster-correction",
+        "delta-lab",
+        "ember-lab",
+        "harbor-lab",
+        "boreal-lab",
+        "cedar-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f",
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q2",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 5.30789999999115,
+      "retrieved_article_ids": [
+        "aster-correction",
+        "aster-launch",
+        "ember-correction",
+        "harbor-correction",
+        "boreal-correction",
+        "delta-correction",
+        "cedar-correction",
+        "fjord-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q3",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "latency_ms": 4.104600000005121,
+      "retrieved_article_ids": [
+        "aster-launch",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 2,
+      "retrieved_unique_groups": 2,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q4",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 2.629599999977472,
+      "retrieved_article_ids": [
+        "aster-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "16c136589dd5bde0a89ddf2e6fd192daa0c3fc0193312de8a77e9b9dcb59bb6e"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q1",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 4.050399999982801,
+      "retrieved_article_ids": [
+        "boreal-lab",
+        "boreal-correction",
+        "boreal-launch",
+        "delta-lab",
+        "ember-lab",
+        "harbor-lab",
+        "cedar-lab",
+        "fjord-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "54b411b6107ed0b6a66386a3cafe5e4a6c097c5a2c5bb9dfacf9daa573da419f",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.9197207891481876,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q2",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 4.24359999999524,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "boreal-launch",
+        "boreal-old",
+        "ember-correction",
+        "harbor-correction",
+        "delta-correction",
+        "aster-correction",
+        "cedar-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "54b411b6107ed0b6a66386a3cafe5e4a6c097c5a2c5bb9dfacf9daa573da419f",
+        "dd13df5ce8f76202dc7f765c2e6c33833c1191ac42d904889d580bf528793b51",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q3",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "old_news",
+        "time_precision",
+        "reprint"
+      ],
+      "latency_ms": 3.2524999999736792,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "cedar-correction",
+        "granite-correction",
+        "boreal-launch",
+        "ember-correction",
+        "harbor-correction",
+        "delta-correction",
+        "aster-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "54b411b6107ed0b6a66386a3cafe5e4a6c097c5a2c5bb9dfacf9daa573da419f",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.25,
+      "ndcg_at_k": 0.2640681225725909,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q4",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 3.493600000012975,
+      "retrieved_article_ids": [
+        "boreal-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "aa91a9bba621e84f2f5e699d3b8f37ddf448fdcbcfbd927d60d464a2cee7d4e3"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q1",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 4.978700000037861,
+      "retrieved_article_ids": [
+        "cedar-lab",
+        "cedar-launch",
+        "granite-lab",
+        "cedar-correction",
+        "delta-lab",
+        "ember-lab",
+        "harbor-lab",
+        "boreal-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "439b103532b95804f613bc25a49d9892e44e7b085222bf8733a024b43b99312a",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q2",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 4.248000000018237,
+      "retrieved_article_ids": [
+        "cedar-correction",
+        "granite-correction",
+        "ember-correction",
+        "harbor-correction",
+        "boreal-correction",
+        "delta-correction",
+        "aster-correction",
+        "fjord-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q3",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "source_filter",
+        "independent_source",
+        "reprint"
+      ],
+      "latency_ms": 4.106100000001334,
+      "retrieved_article_ids": [
+        "cedar-lab",
+        "granite-lab",
+        "delta-lab",
+        "ember-lab",
+        "harbor-lab",
+        "boreal-lab",
+        "fjord-lab",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q4",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 4.318500000010772,
+      "retrieved_article_ids": [
+        "cedar-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "beb48e67541c56e118090605c348f84697de1bbb1b9fe621969aa20f46562847"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q1",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 4.378700000017943,
+      "retrieved_article_ids": [
+        "delta-lab",
+        "delta-correction",
+        "delta-old",
+        "delta-launch",
+        "delta-missing",
+        "ember-lab",
+        "harbor-lab",
+        "boreal-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "0cb9cc7b240497c685bd0c6d423c3472839af124c4dd127dbd6b24eaab9947f9",
+        "bb4cda706b69335019f878836403260c223d3611708b2a41ba0881af64bb7a56",
+        "b8d4f44dd1d50a5b2a8a2dae8a0900c441beec1e8f0a88db3a052b9722e3781c",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.8772153153380493,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q2",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 4.362400000047728,
+      "retrieved_article_ids": [
+        "delta-correction",
+        "delta-launch",
+        "delta-old",
+        "ember-correction",
+        "harbor-correction",
+        "boreal-correction",
+        "aster-correction",
+        "cedar-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "bb4cda706b69335019f878836403260c223d3611708b2a41ba0881af64bb7a56",
+        "0cb9cc7b240497c685bd0c6d423c3472839af124c4dd127dbd6b24eaab9947f9",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q3",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "latency_ms": 3.802300000018022,
+      "retrieved_article_ids": [
+        "delta-launch",
+        "delta-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "bb4cda706b69335019f878836403260c223d3611708b2a41ba0881af64bb7a56",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 2,
+      "retrieved_unique_groups": 2,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q4",
+      "split": "dev",
+      "mode": "keyword",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 3.5872999999924104,
+      "retrieved_article_ids": [
+        "delta-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "b8d4f44dd1d50a5b2a8a2dae8a0900c441beec1e8f0a88db3a052b9722e3781c"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q1",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 24.509899999998197,
+      "retrieved_article_ids": [
+        "aster-lab",
+        "boreal-lab",
+        "ember-lab",
+        "granite-lab",
+        "aster-correction",
+        "cedar-lab",
+        "boreal-correction",
+        "fjord-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q2",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 22.04999999997881,
+      "retrieved_article_ids": [
+        "aster-launch",
+        "aster-correction",
+        "boreal-correction",
+        "granite-correction",
+        "fjord-correction",
+        "ember-correction",
+        "cedar-correction",
+        "delta-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q3",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "latency_ms": 23.222599999996874,
+      "retrieved_article_ids": [
+        "aster-launch",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 2,
+      "retrieved_unique_groups": 2,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q4",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 20.46419999999216,
+      "retrieved_article_ids": [
+        "aster-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "16c136589dd5bde0a89ddf2e6fd192daa0c3fc0193312de8a77e9b9dcb59bb6e"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q1",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 81.8618999999785,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "aster-correction",
+        "ember-correction",
+        "boreal-reprint",
+        "cedar-correction",
+        "delta-correction",
+        "harbor-correction",
+        "granite-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "748918e3fa7da1372b87384a06d2042f181f2cedb3b17079f359ff4d357b7635",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.25,
+      "ndcg_at_k": 0.2640681225725909,
+      "gold_evidence_coverage": 0.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q2",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 21.92659999997204,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "ember-correction",
+        "aster-correction",
+        "ember-old",
+        "harbor-correction",
+        "delta-correction",
+        "fjord-correction",
+        "cedar-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "9bf839d2d25b040a14be5fa8e6c70c603e6bf79ab6567f6e9b089ea5d23cda35",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q3",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "old_news",
+        "time_precision",
+        "reprint"
+      ],
+      "latency_ms": 20.47570000001997,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "cedar-correction",
+        "aster-correction",
+        "granite-correction",
+        "ember-correction",
+        "harbor-correction",
+        "delta-correction",
+        "fjord-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "ndcg_at_k": 0.0,
+      "gold_evidence_coverage": 0.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q4",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 19.465500000023894,
+      "retrieved_article_ids": [
+        "boreal-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "aa91a9bba621e84f2f5e699d3b8f37ddf448fdcbcfbd927d60d464a2cee7d4e3"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q1",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 21.204800000020896,
+      "retrieved_article_ids": [
+        "cedar-lab",
+        "cedar-correction",
+        "granite-lab",
+        "boreal-lab",
+        "fjord-lab",
+        "harbor-lab",
+        "delta-lab",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q2",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 21.581400000002304,
+      "retrieved_article_ids": [
+        "cedar-correction",
+        "ember-correction",
+        "granite-correction",
+        "boreal-correction",
+        "delta-correction",
+        "harbor-correction",
+        "aster-correction",
+        "fjord-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q3",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "source_filter",
+        "independent_source",
+        "reprint"
+      ],
+      "latency_ms": 21.765700000003108,
+      "retrieved_article_ids": [
+        "cedar-lab",
+        "ember-lab",
+        "granite-lab",
+        "fjord-lab",
+        "boreal-lab",
+        "delta-lab",
+        "harbor-lab",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q4",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 21.05860000000348,
+      "retrieved_article_ids": [
+        "cedar-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "beb48e67541c56e118090605c348f84697de1bbb1b9fe621969aa20f46562847"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q1",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 24.434199999973316,
+      "retrieved_article_ids": [
+        "delta-correction",
+        "delta-old",
+        "boreal-correction",
+        "ember-correction",
+        "harbor-correction",
+        "cedar-correction",
+        "aster-correction",
+        "granite-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "0cb9cc7b240497c685bd0c6d423c3472839af124c4dd127dbd6b24eaab9947f9",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "ndcg_at_k": 0.0,
+      "gold_evidence_coverage": 0.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q2",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 24.42580000001726,
+      "retrieved_article_ids": [
+        "granite-correction",
+        "delta-correction",
+        "ember-correction",
+        "fjord-correction",
+        "boreal-correction",
+        "cedar-correction",
+        "harbor-correction",
+        "aster-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.5,
+      "ndcg_at_k": 0.38685280723454163,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q3",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "latency_ms": 25.160700000014913,
+      "retrieved_article_ids": [
+        "delta-launch",
+        "delta-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "bb4cda706b69335019f878836403260c223d3611708b2a41ba0881af64bb7a56",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 2,
+      "retrieved_unique_groups": 2,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q4",
+      "split": "dev",
+      "mode": "vector",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 44.23950000000332,
+      "retrieved_article_ids": [
+        "delta-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "b8d4f44dd1d50a5b2a8a2dae8a0900c441beec1e8f0a88db3a052b9722e3781c"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q1",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 31.831600000032267,
+      "retrieved_article_ids": [
+        "aster-lab",
+        "ember-lab",
+        "aster-correction",
+        "boreal-lab",
+        "aster-launch",
+        "delta-lab",
+        "granite-lab",
+        "cedar-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.8503449055347546,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q2",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 42.14560000002621,
+      "retrieved_article_ids": [
+        "aster-launch",
+        "aster-correction",
+        "boreal-correction",
+        "ember-correction",
+        "granite-correction",
+        "fjord-correction",
+        "delta-correction",
+        "cedar-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q3",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "latency_ms": 49.6398999999883,
+      "retrieved_article_ids": [
+        "aster-launch",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 2,
+      "retrieved_unique_groups": 2,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q4",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 29.364799999996194,
+      "retrieved_article_ids": [
+        "aster-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "16c136589dd5bde0a89ddf2e6fd192daa0c3fc0193312de8a77e9b9dcb59bb6e"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q1",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 24.312300000019604,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "boreal-lab",
+        "ember-correction",
+        "aster-correction",
+        "ember-lab",
+        "aster-lab",
+        "delta-correction",
+        "harbor-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.5,
+      "ndcg_at_k": 0.38685280723454163,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q2",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 25.388800000030187,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "ember-correction",
+        "aster-correction",
+        "harbor-correction",
+        "delta-correction",
+        "boreal-old",
+        "boreal-launch",
+        "fjord-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "dd13df5ce8f76202dc7f765c2e6c33833c1191ac42d904889d580bf528793b51",
+        "54b411b6107ed0b6a66386a3cafe5e4a6c097c5a2c5bb9dfacf9daa573da419f",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.8175295903539445,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q3",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "old_news",
+        "time_precision",
+        "reprint"
+      ],
+      "latency_ms": 21.85900000000629,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "cedar-correction",
+        "granite-correction",
+        "ember-correction",
+        "aster-correction",
+        "harbor-correction",
+        "delta-correction",
+        "fjord-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "ndcg_at_k": 0.0,
+      "gold_evidence_coverage": 0.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q4",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 22.151299999961793,
+      "retrieved_article_ids": [
+        "boreal-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "aa91a9bba621e84f2f5e699d3b8f37ddf448fdcbcfbd927d60d464a2cee7d4e3"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q1",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 19.149999999967804,
+      "retrieved_article_ids": [
+        "cedar-lab",
+        "cedar-correction",
+        "granite-lab",
+        "cedar-launch",
+        "boreal-lab",
+        "delta-lab",
+        "harbor-lab",
+        "fjord-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "439b103532b95804f613bc25a49d9892e44e7b085222bf8733a024b43b99312a",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.8772153153380493,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q2",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 24.618599999996604,
+      "retrieved_article_ids": [
+        "cedar-correction",
+        "ember-correction",
+        "granite-correction",
+        "boreal-correction",
+        "harbor-correction",
+        "delta-correction",
+        "aster-correction",
+        "fjord-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q3",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "source_filter",
+        "independent_source",
+        "reprint"
+      ],
+      "latency_ms": 21.836899999982506,
+      "retrieved_article_ids": [
+        "cedar-lab",
+        "granite-lab",
+        "ember-lab",
+        "delta-lab",
+        "fjord-lab",
+        "boreal-lab",
+        "harbor-lab",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q4",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 22.969899999964127,
+      "retrieved_article_ids": [
+        "cedar-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "beb48e67541c56e118090605c348f84697de1bbb1b9fe621969aa20f46562847"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q1",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 35.48960000000534,
+      "retrieved_article_ids": [
+        "delta-correction",
+        "delta-old",
+        "delta-lab",
+        "ember-correction",
+        "boreal-correction",
+        "harbor-correction",
+        "cedar-correction",
+        "aster-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "0cb9cc7b240497c685bd0c6d423c3472839af124c4dd127dbd6b24eaab9947f9",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.3333333333333333,
+      "ndcg_at_k": 0.3065735963827292,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q2",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 27.36299999997982,
+      "retrieved_article_ids": [
+        "delta-correction",
+        "ember-correction",
+        "granite-correction",
+        "boreal-correction",
+        "delta-old",
+        "harbor-correction",
+        "fjord-correction",
+        "cedar-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "0cb9cc7b240497c685bd0c6d423c3472839af124c4dd127dbd6b24eaab9947f9",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q3",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "latency_ms": 26.340599999969072,
+      "retrieved_article_ids": [
+        "delta-launch",
+        "delta-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "bb4cda706b69335019f878836403260c223d3611708b2a41ba0881af64bb7a56",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 2,
+      "retrieved_unique_groups": 2,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q4",
+      "split": "dev",
+      "mode": "hybrid",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 26.285900000004858,
+      "retrieved_article_ids": [
+        "delta-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "b8d4f44dd1d50a5b2a8a2dae8a0900c441beec1e8f0a88db3a052b9722e3781c"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q1",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 37.37820000003467,
+      "retrieved_article_ids": [
+        "aster-lab",
+        "aster-launch",
+        "delta-lab",
+        "ember-lab",
+        "harbor-lab",
+        "boreal-lab",
+        "cedar-lab",
+        "fjord-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f",
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q2",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 25.346600000034414,
+      "retrieved_article_ids": [
+        "aster-launch",
+        "aster-correction",
+        "ember-correction",
+        "harbor-correction",
+        "cedar-launch",
+        "granite-launch",
+        "boreal-launch",
+        "harbor-reprint"
+      ],
+      "retrieved_chunk_ids": [
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "439b103532b95804f613bc25a49d9892e44e7b085222bf8733a024b43b99312a",
+        "4d9af1f9d25392b9893cdca314f7ca8000e7f6c7f31b5c83073631a293e32d2b",
+        "54b411b6107ed0b6a66386a3cafe5e4a6c097c5a2c5bb9dfacf9daa573da419f",
+        "6e4dac03a937ecf793277a7c72942792ec883a9b3acf7e3f9493ec7e1596f3a3"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q3",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "latency_ms": 25.29549999997016,
+      "retrieved_article_ids": [
+        "aster-launch",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 2,
+      "retrieved_unique_groups": 2,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "aster-q4",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 24.414100000001326,
+      "retrieved_article_ids": [
+        "aster-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "16c136589dd5bde0a89ddf2e6fd192daa0c3fc0193312de8a77e9b9dcb59bb6e"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q1",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 105.81089999999449,
+      "retrieved_article_ids": [
+        "boreal-lab",
+        "boreal-correction",
+        "delta-lab",
+        "ember-lab",
+        "boreal-launch",
+        "harbor-lab",
+        "cedar-lab",
+        "fjord-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "54b411b6107ed0b6a66386a3cafe5e4a6c097c5a2c5bb9dfacf9daa573da419f",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.8503449055347546,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q2",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 26.46679999998014,
+      "retrieved_article_ids": [
+        "boreal-launch",
+        "boreal-correction",
+        "boreal-old",
+        "granite-reprint",
+        "aster-launch",
+        "ember-correction",
+        "harbor-correction",
+        "cedar-launch"
+      ],
+      "retrieved_chunk_ids": [
+        "54b411b6107ed0b6a66386a3cafe5e4a6c097c5a2c5bb9dfacf9daa573da419f",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "dd13df5ce8f76202dc7f765c2e6c33833c1191ac42d904889d580bf528793b51",
+        "194be5011091579d99b97404edb0dd6c60c9922ea19b0b7d1b62b3d2ac8604e7",
+        "1b319b0dd2ba8d2a3645fcc3efb542acbcb915bcb3fd222b6ad5a6ebc63a7197",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "439b103532b95804f613bc25a49d9892e44e7b085222bf8733a024b43b99312a"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q3",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "old_news",
+        "time_precision",
+        "reprint"
+      ],
+      "latency_ms": 25.80449999999246,
+      "retrieved_article_ids": [
+        "boreal-correction",
+        "cedar-correction",
+        "granite-correction",
+        "ember-correction",
+        "harbor-correction",
+        "boreal-launch",
+        "delta-correction",
+        "aster-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "54b411b6107ed0b6a66386a3cafe5e4a6c097c5a2c5bb9dfacf9daa573da419f",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.16666666666666666,
+      "ndcg_at_k": 0.21840743681816419,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "boreal-q4",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 23.384300000032,
+      "retrieved_article_ids": [
+        "boreal-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "aa91a9bba621e84f2f5e699d3b8f37ddf448fdcbcfbd927d60d464a2cee7d4e3"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q1",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 21.64370000002691,
+      "retrieved_article_ids": [
+        "cedar-lab",
+        "granite-lab",
+        "delta-lab",
+        "cedar-launch",
+        "ember-lab",
+        "harbor-lab",
+        "boreal-lab",
+        "fjord-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "439b103532b95804f613bc25a49d9892e44e7b085222bf8733a024b43b99312a",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.8772153153380493,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q2",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 25.033099999973274,
+      "retrieved_article_ids": [
+        "cedar-correction",
+        "granite-correction",
+        "ember-correction",
+        "harbor-correction",
+        "boreal-correction",
+        "delta-correction",
+        "aster-correction",
+        "fjord-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464",
+        "f458ee30f68dc5e6d6797f82cd6347719dc353a5fab0610b1d91ecd074ed8a8b",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "f32f77ea216840746a02d00208fc29db5e66195f1f0de6f83d1d7ea1ebc86a97"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.6131471927654584,
+      "gold_evidence_coverage": 0.5,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q3",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "source_filter",
+        "independent_source",
+        "reprint"
+      ],
+      "latency_ms": 24.9800999999934,
+      "retrieved_article_ids": [
+        "cedar-lab",
+        "granite-lab",
+        "delta-lab",
+        "ember-lab",
+        "harbor-lab",
+        "boreal-lab",
+        "fjord-lab",
+        "aster-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "a3ab4771aa6a84af9729f604375a20b2e550ba4a908f9a6561af74989aef801f",
+        "ca740ecc1c97ad6ec2107d8e1997bc5ac9fc48aca0b4ac8afc8cfd6179560dfe",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095",
+        "58c91380c0719b1d83e19e581c19346b6f41be37ace69efcc405400036a0960f",
+        "667701f8c7ce61cf1d6388aac45490b5e6108f7bd5c4fc6d1932ce572c9aaf6b",
+        "bf8205722fe1c4a6bd32ed2d3f6e4282d7d004acda2a19aba15eefa06c8019c6",
+        "ca30e7c9c97e9119c3e2ba766afb6f8c5cf51cb4b747b515852591b13add1d9f"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "cedar-q4",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 26.19270000002416,
+      "retrieved_article_ids": [
+        "cedar-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "beb48e67541c56e118090605c348f84697de1bbb1b9fe621969aa20f46562847"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q1",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "cross_article",
+        "independent_source"
+      ],
+      "latency_ms": 26.258600000005572,
+      "retrieved_article_ids": [
+        "delta-old",
+        "delta-lab",
+        "delta-correction",
+        "delta-launch",
+        "ember-correction",
+        "harbor-correction",
+        "cedar-old",
+        "ember-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "0cb9cc7b240497c685bd0c6d423c3472839af124c4dd127dbd6b24eaab9947f9",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c",
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "bb4cda706b69335019f878836403260c223d3611708b2a41ba0881af64bb7a56",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "49e2c854879fa3b048c6cc7e59a60e89e9a7c2feb26b3181d6bd7cdd7dcc7fef",
+        "4cb2480a186b8df9789a577e454ebbcb70046d28fa9d59b3f2860831aa8c6095"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 0.5,
+      "ndcg_at_k": 0.6509209298071326,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q2",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "conflicting_sources",
+        "correction"
+      ],
+      "latency_ms": 27.98739999997224,
+      "retrieved_article_ids": [
+        "delta-correction",
+        "delta-launch",
+        "delta-old",
+        "ember-correction",
+        "harbor-correction",
+        "boreal-correction",
+        "aster-correction",
+        "cedar-correction"
+      ],
+      "retrieved_chunk_ids": [
+        "da5ba0c656f69f33b0bc50ae8da282a0f49a45f3f52b091d5e4dc2cc0b157fa7",
+        "bb4cda706b69335019f878836403260c223d3611708b2a41ba0881af64bb7a56",
+        "0cb9cc7b240497c685bd0c6d423c3472839af124c4dd127dbd6b24eaab9947f9",
+        "278ffffdc1625852a0accb83968ba7bba1f47f0d921813936dc563f53f4111ce",
+        "365b5589929cf53ba209c3d6e8ad2f5a272220e72755232e123761f7d1b2064b",
+        "71254ff18eabb7ca27ea1a0894b0375e19a8d96696889b22a93cb31a48119c7d",
+        "e719b3ac707d6b5a419595524ff6cf5bbd675419840eae0581bb446b6cb9a353",
+        "ed1373c65561f7f1adea63030699fe2bf5b5c41ebcbcd33f50d6c3de15756464"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q3",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "old_news",
+        "time_filter",
+        "reprint"
+      ],
+      "latency_ms": 27.23869999999806,
+      "retrieved_article_ids": [
+        "delta-launch",
+        "delta-lab"
+      ],
+      "retrieved_chunk_ids": [
+        "bb4cda706b69335019f878836403260c223d3611708b2a41ba0881af64bb7a56",
+        "21e839ca1aab167fa3614c1b623732fd0ab4fc93848b9a5ba3ff4404202b537c"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 2,
+      "retrieved_unique_groups": 2,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "delta-q4",
+      "split": "dev",
+      "mode": "rerank",
+      "categories": [
+        "missing_body",
+        "no_answer"
+      ],
+      "latency_ms": 24.718099999972765,
+      "retrieved_article_ids": [
+        "delta-missing"
+      ],
+      "retrieved_chunk_ids": [
+        "b8d4f44dd1d50a5b2a8a2dae8a0900c441beec1e8f0a88db3a052b9722e3781c"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 1,
+      "retrieved_unique_groups": 1,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    }
+  ],
+  "build_latency_ms": 1811.6148000000294
+}
