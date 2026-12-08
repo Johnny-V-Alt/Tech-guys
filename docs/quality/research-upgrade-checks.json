@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-08",
+  "baseline": "36d0deb3fe1180082d64b86796ba2679e34daf30",
+  "python": {
+    "passed": 73,
+    "seconds": 18.43,
+    "command": "python -m pytest research -q"
+  },
+  "node": {
+    "passed": 108,
+    "files": 11,
+    "seconds": 3.12,
+    "command": "corepack pnpm exec vitest run"
+  },
+  "typescript": "PASSED",
+  "pip_check": "PASSED",
+  "impeccable_detector": {
+    "findings": 0,
+    "limitation": "static detector only, not complete accessibility audit"
+  },
+  "browser": {
+    "citation_anchor": true,
+    "manual_review_persisted_after_refresh": true,
+    "review_cross_origin_and_missing_marker_rejected": true,
+    "source_revocation_and_stale_review_blocked": true,
+    "mobile_no_horizontal_overflow": true
+  },
+  "production_build": "PASSED",
+  "build_warning": "Existing JS chunk exceeds 500kB; no performance improvement claimed.",
+  "real_model_acceptance": "NOT_RUN",
+  "human_reviewed_questions": 0,
+  "protocol_scope": "Real SDK/tool execution with MockTransport responses; synthetic returned usage is not actual model billing."
+}

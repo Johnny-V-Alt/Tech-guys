@@ -1,4 +1,9 @@
-# Tech-guys · 计算机科技资讯
+# Tech-guys · 可溯源科技情报研究 Agent
+
+
+[当前开发分支](https://github.com/Johnny-V-Alt/Tech-guys/tree/feature/traceable-research-agent) · [架构与恢复](docs/research-agent.md) · [实际归档评测／NOT_RUN](docs/research-acceptance-20261208.md) · [演示与录屏](docs/research-job-demo.md) · [求职说明](docs/research-career.md)
+
+**保留原新闻平台，新增PraisonAI三Agent、版本安全Qdrant索引与MCP stdio研究层。真实生成／embedding／重排未配置，真实模型评测NOT_RUN；32题实际归档标签全部待人工审核。** 原32题合成工程诊断继续单独保留，不冒充真实质量成绩。
 
 把计算机相关的新消息聚合到一起，按领域、时间和来源阅读，保留原文依据，再进行人工选稿或可选的 AI 归纳与评优。
 

@@ -1,5 +1,7 @@
 # 研究模块实施与早期验收记录
 
+最新一轮：[2026-12-08实际归档评测与NOT_RUN验收](research-acceptance-20261208.md)。下文是历史记录，不代表真实模型已验收。
+
 本文保留研究模块首次验收时的真实结果；其中暖白配色、旧资源哈希及该次浏览器测量是历史快照。当前前端已按用户澄清改为深色编辑器工作台，以 [最新视觉验收](cursor-editor-redesign.md) 和 [实际测量记录](cursor-editor-verification.json) 为准。
 
 2026-12-06，分支 `feature/traceable-research-agent`，基线 `206d089`。保留开始时已有工作区改动。首次验收时尚未提交、推送或创建 PR。当前 origin 为 `Johnny-V-Alt/Tech-guys`；请求中的旧仓库名为 `zhichao-tech-news`。

@@ -1,0 +1,53 @@
+{
+  "execution_mode": "engineering_ui_recording_no_live_model",
+  "real_model_demos": {
+    "normal": "NOT_RUN",
+    "conflict": "NOT_RUN",
+    "insufficient": "NOT_RUN"
+  },
+  "clips": [
+    {
+      "id": "01-extract",
+      "title": "确定性摘录 · 非模型研究",
+      "task_id": "f4dbbfd40cad4093bd477c690598716d",
+      "state": "succeeded",
+      "execution": "evidence_extract",
+      "provider_mode": "deterministic",
+      "model_calls": 0,
+      "video": "01-extract.webm",
+      "screenshot": "01-extract.png",
+      "page_errors": []
+    },
+    {
+      "id": "02-conflict-not-run",
+      "title": "冲突核查请求 · 真实模型 NOT_RUN",
+      "task_id": "d8f374737fdd445e8e76bef91d267d5a",
+      "state": "needs_configuration",
+      "execution": "praisonai",
+      "provider_mode": "not_run",
+      "model_calls": 0,
+      "video": "02-conflict-not-run.webm",
+      "screenshot": "02-conflict-not-run.png",
+      "page_errors": []
+    },
+    {
+      "id": "03-insufficient",
+      "title": "缺证据失败路径 · 非模型拒答实验",
+      "task_id": "3cf79960ea7e46ed9821fa0be44d21f3",
+      "state": "failed",
+      "execution": "evidence_extract",
+      "provider_mode": "deterministic_failed",
+      "model_calls": 0,
+      "video": "03-insufficient.webm",
+      "screenshot": "03-insufficient.png",
+      "page_errors": []
+    }
+  ],
+  "checks": {
+    "citation_anchor": true,
+    "manual_review_persisted_after_refresh": true,
+    "review_cross_origin_and_missing_marker_rejected": true,
+    "source_revocation_and_stale_review_blocked": true,
+    "mobile_no_horizontal_overflow": true
+  }
+}

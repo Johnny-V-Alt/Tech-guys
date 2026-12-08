@@ -15,3 +15,6 @@ vendor/frontend/** text eol=lf
 
 # Frozen evaluation manifests hash exact bytes, including line endings.
 research/fixtures/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Actual-archive evaluation manifests also hash exact UTF-8 bytes.
+docs/evaluation/**/*.json -text

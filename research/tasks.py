@@ -90,6 +90,11 @@ class TaskStore:
                 task_id TEXT NOT NULL REFERENCES tasks(id), sequence INTEGER NOT NULL,
                 at TEXT NOT NULL, type TEXT NOT NULL, level TEXT NOT NULL,
                 tool TEXT, data TEXT NOT NULL, PRIMARY KEY(task_id,sequence));
+              CREATE TABLE IF NOT EXISTS claim_reviews (
+                task_id TEXT NOT NULL REFERENCES tasks(id), claim_id TEXT NOT NULL,
+                report_hash TEXT NOT NULL, reviewer TEXT NOT NULL, decision TEXT NOT NULL,
+                note TEXT NOT NULL, reviewed_at TEXT NOT NULL,
+                PRIMARY KEY(task_id, claim_id));
               CREATE TABLE IF NOT EXISTS worker_lease (
                 singleton INTEGER PRIMARY KEY CHECK(singleton=1), task_id TEXT,
                 token TEXT, expires REAL);
@@ -143,6 +148,7 @@ class TaskStore:
         record["report"] = json.loads(record["report"]) if record["report"] else None
         record["checkpoint"] = json.loads(record["checkpoint"]) if record["checkpoint"] else None
         record.pop("lease_token", None)
+        record["claim_reviews"] = [dict(r) for r in db.execute("SELECT * FROM claim_reviews WHERE task_id=?", (row["id"],))]
         record["needs_configuration"] = record["state"] == "needs_configuration"
         record["events"] = [dict(r) for r in db.execute("SELECT sequence,at,type,level,tool,data FROM events WHERE task_id=? ORDER BY sequence", (row["id"],))]
         for event in record["events"]:
@@ -171,7 +177,7 @@ class TaskStore:
             row = db.execute("SELECT state FROM tasks WHERE id=?", (task_id,)).fetchone()
             if row is None:
                 raise KeyError("task_not_found")
-            if row["state"] == "succeeded":
+            if row["state"] in {"succeeded", "abstained"}:
                 return None
             if db.execute("SELECT token FROM worker_lease WHERE singleton=1").fetchone()[0]:
                 raise WorkerBusy("research_worker_busy")
@@ -204,7 +210,7 @@ class TaskStore:
                 raise LeaseLost("worker_lease_lost")
 
     def finish(self, task_id, token, state, report=None, reason=None):
-        if state not in {"succeeded", "failed", "needs_configuration", "interrupted"}:
+        if state not in {"succeeded", "abstained", "failed", "needs_configuration", "interrupted"}:
             raise ValueError("invalid_terminal_state")
         with self._db() as db:
             db.execute("BEGIN IMMEDIATE")
@@ -226,4 +232,28 @@ class TaskStore:
             if row["state"] in {"failed", "interrupted", "needs_configuration"}:
                 db.execute("UPDATE tasks SET state='queued',report=NULL,failure_reason=NULL,checkpoint=NULL,updated_at=? WHERE id=?", (utc(), task_id))
                 self._event(db, task_id, "requeued")
+        return self.get(task_id)
+
+    def review_claim(self, task_id, claim_id, decision, reviewer, note):
+        """Explicit operator action; never called by Agents or MCP tools."""
+        import hashlib
+        self._id(task_id)
+        if decision not in {'supported', 'rejected', 'needs_changes'}:
+            raise ValueError('invalid_review_decision')
+        if not isinstance(reviewer,str) or not 1 <= len(reviewer.strip()) <= 80:
+            raise ValueError('invalid_reviewer')
+        if not isinstance(note,str) or not 1 <= len(note.strip()) <= 1000:
+            raise ValueError('review_note_required')
+        with self._db() as db:
+            db.execute('BEGIN IMMEDIATE')
+            row=db.execute('SELECT state,report FROM tasks WHERE id=?',(task_id,)).fetchone()
+            if not row or row['state']!='succeeded' or not row['report']:
+                raise ValueError('completed_report_required')
+            report=json.loads(row['report'])
+            if not any(c['id']==claim_id for c in report.get('claims',[])):
+                raise ValueError('unknown_claim')
+            digest=hashlib.sha256(row['report'].encode('utf-8')).hexdigest()
+            db.execute('INSERT OR REPLACE INTO claim_reviews VALUES(?,?,?,?,?,?,?)',
+                       (task_id,claim_id,digest,reviewer.strip(),decision,note.strip(),utc()))
+            self._event(db,task_id,'human_review',{'claim_id':claim_id,'decision':decision,'reviewer':reviewer.strip(),'note':note.strip(),'report_hash':digest})
         return self.get(task_id)

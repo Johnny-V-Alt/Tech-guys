@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-07T16:41:44.809360+00:00",
+  "execution_mode": "live_provider_acceptance",
+  "configuration": {
+    "live_opt_in": false,
+    "services": {
+      "generation": {
+        "configured": false,
+        "missing": [
+          "RESEARCH_MODEL",
+          "OPENAI_API_KEY"
+        ]
+      },
+      "embedding": {
+        "configured": false,
+        "missing": [
+          "RESEARCH_EMBEDDING_URL",
+          "RESEARCH_EMBEDDING_MODEL",
+          "RESEARCH_EMBEDDING_KEY"
+        ]
+      },
+      "reranker": {
+        "configured": false,
+        "missing": [
+          "RESEARCH_RERANK_URL",
+          "RESEARCH_RERANK_MODEL",
+          "RESEARCH_RERANK_KEY"
+        ]
+      }
+    }
+  },
+  "services": {
+    "generation": {
+      "status": "NOT_RUN",
+      "reason": "configuration_missing_or_live_not_enabled",
+      "actual_usage": null,
+      "latency_ms": null
+    },
+    "embedding": {
+      "status": "NOT_RUN",
+      "reason": "configuration_missing_or_live_not_enabled",
+      "actual_usage": null,
+      "latency_ms": null
+    },
+    "reranker": {
+      "status": "NOT_RUN",
+      "reason": "configuration_missing_or_live_not_enabled",
+      "actual_usage": null,
+      "latency_ms": null
+    }
+  },
+  "status": "NOT_RUN"
+}

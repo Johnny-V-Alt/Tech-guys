@@ -38,7 +38,7 @@ Node 继续持有文章库与来源配置的事实写入权；Python 只读取�
 
 ## 生命周期与资源
 
-`data/research/research.sqlite` 保存请求、状态、尝试次数、事件日志、检查点和报告。状态包括 `queued`、`running`、`succeeded`、`failed`、`needs_configuration`、`interrupted`。单个研究 worker 使用数据库租约和定期心跳，过期任务标记为中断；可重试任务重新排队。检查点用于审计和安全重试，不代表能从中间一条外部模型响应精确续跑。外部请求中断后，提供方是否已计费可能未知。
+`data/research/research.sqlite` 保存请求、状态、尝试次数、事件日志、检查点和报告。状态包括 `queued`、`running`、`succeeded`、`abstained`、`failed`、`needs_configuration`、`interrupted`。单个研究 worker 使用数据库租约和定期心跳，过期任务标记为中断；可重试任务重新排队。检查点用于审计和安全重试，不代表能从中间一条外部模型响应精确续跑。外部请求中断后，提供方是否已计费可能未知。
 
 研究 worker 与采集器使用独立 Python 环境和任务资源。研究任务一次最多一个 worker；不会把长期模型工作放进采集器串行队列。它们仍共享电脑的 CPU、内存和磁盘，因此本机负载会互相影响。模型调用数、工具调用数、上下文字符数、每次输出 token 和总执行时间由研究适配器限制；这些限额不等于实际费用。
 
@@ -107,3 +107,16 @@ $researchSnapshot = Join-Path $researchState 'live-snapshot.json'
 MCP 暴露 `search_articles`、`read_article`、`get_event_history`、`generate_report`。前三者读取本地归档；`generate_report` 创建持久任务并按显式 execution 执行。它不是任意网页下载、文件浏览或 shell 执行工具。只向可信本机客户端配置这个 server；启动命令与快照路径由用户控制。
 
 `research/eval.py` 使用固定语料独立运行四种检索模式，输出 Recall@K、Precision@K、MRR、nDCG、证据覆盖和实测延迟。附带的32题是 AI 编写的合成样本，**独立人工核验数为0**，不能作为真实新闻准确率。生成引文、无依据断言和拒答指标仅在提供实际报告及必要人工标注后计算；没有观测值就保留 null。详见 [fixture 说明](../research/fixtures/README.md) 与 [来源记录](research-provenance.md)。
+
+
+## 2026-12-08 验收补充
+
+[最新实现、实际归档逐题报告与NOT_RUN状态](research-acceptance-20261208.md)为本轮依据。真实服务缺失，未执行付费模型或下载本地权重。使用`research-acceptance.ps1`统一运行；配置示例`research-config.example.json`复制为被Git忽略的`.env.research.json`后只在本机编辑。加载配置本身不会开启远程调用，需要操作者明确传`-AllowLive`。公开仓库不含完整真实正文。
+
+HTTP本机生成仍使用启动Node进程的环境；验收脚本配置只影响它启动的子进程，不会更新已运行网站。要在网页使用真实服务，在同一个已设置模型环境的终端停止并重新启动网站。可选择显式loopback HTTP服务，需`RESEARCH_ALLOW_LOCAL_HTTP=1`；不允许普通局域网或公网HTTP，密钥和URL不能由文章工具传入。
+
+三角色与原生SDK工具循环保留；模型ID包含`/`时仍通过固定SDK的原生OpenAI兼容调用路径发送原始model ID，协议回归覆盖这一点。单Agent比较路径只供隔离评测，不取代网页默认三Agent流程。
+
+新增`claim_reviews`表为研究SQLite的幂等迁移，记录审核人、依据、判定、时间和报告哈希，事件保留审计。Node管理接口的`action=review`验证当前引用后调用Python持久化；Agent和MCP没有此写权限。人工判断不会自动进入精选，旧编辑／发布审核仍然适用。
+
+最终一致性检查只接收每条主张自己的引用及请求范围；模型必须回传核查片段ID集合。通过表示模型支持性检查通过，不代表独立事实认证。索引与网页校验扩展到来源元数据，历史旧格式报告可能显示失效而要求重新研究。

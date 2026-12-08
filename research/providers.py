@@ -62,6 +62,8 @@ def _endpoint(url: str, allow_http: bool) -> str:
     parsed = urlparse(url)
     if parsed.scheme not in ({'https', 'http'} if allow_http else {'https'}):
         raise ProviderConfigurationError('Provider endpoint requires HTTPS (HTTP must be explicitly enabled)')
+    if parsed.scheme == 'http' and parsed.hostname not in {'localhost','127.0.0.1','::1'}:
+        raise ProviderConfigurationError('HTTP is restricted to explicit loopback services')
     if not parsed.netloc or parsed.username or parsed.password or parsed.fragment or parsed.query:
         raise ProviderConfigurationError('Provider endpoint must be a configured URL without credentials, query or fragment')
     return url.rstrip('/')

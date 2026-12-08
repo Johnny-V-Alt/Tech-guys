@@ -3,8 +3,8 @@ import { createHash } from "node:crypto"
 import { researchRequest, verifyResearchReport } from "./research"
 const now = new Date("2026-12-05T00:00:00Z")
 const text = "模型 v2 在2026年12月01日提供32 GB配置。😀 支持工具调用。"
-const article = { id: "a".repeat(64), enabled: true, content_status: "full_text", content_text: text }
-function report() { return { claims: [{ text: "提供32 GB配置。", kind: "vendor_claim", citations: [{ article_id: article.id, quote: "提供32 GB配置。", chunk_id: "chunk-1", content_hash: createHash("sha256").update(text).digest("hex"), start_char: 0, end_char: Array.from(text).length }] }] } }
+const article = { id: "a".repeat(64), enabled: true, content_status: "full_text", content_text: text, canonical_url: "https://example.org/article", sources: [{ source_id: "source", kind: "tech_media" }] }
+function report() { return { claims: [{ text: "提供32 GB配置。", kind: "vendor_claim", citations: [{ article_id: article.id, quote: "提供32 GB配置。", chunk_id: "chunk-1", source_url: article.canonical_url, source_id: "source", source_kind: "tech_media", published_at: null, modified_at: null, event_at: null, body_version: createHash("sha256").update(text).digest("hex"), content_hash: createHash("sha256").update(text).digest("hex"), start_char: Array.from(text.split("提供")[0]).length, end_char: Array.from(text.split("提供")[0]).length + Array.from("提供32 GB配置。").length }] }] } }
 describe("research request and evidence trust boundary", () => {
   it("sets an original publication window of exactly seven days", () => {
     expect(researchRequest({ question: "工具调用有哪些变化" }, now)).toMatchObject({ start: "2026-11-28T00:00:00.000Z", end: "2026-12-05T00:00:00.000Z", execution: "praisonai", mode: "keyword" })
@@ -24,6 +24,15 @@ describe("research request and evidence trust boundary", () => {
     }
     const value = report(); value.claims[0].citations[0].end_char = 2
     expect(() => verifyResearchReport(value, { articles: [article] })).toThrow()
+  })
+  it("invalidates corrected publication metadata and source classification", () => {
+    for (const change of [{ published_at: "2020-01-01" }, { modified_at: "2026-12-01" }, { event_at: "2026-11-30" }, { canonical_url: "https://example.org/new" }, { sources: [{ source_id: "source", kind: "official_release" }] }]) expect(() => verifyResearchReport(report(), { articles: [{ ...article, ...change }] })).toThrow()
+  })
+  it("rejects broad quote ranges and a mismatched body version", () => {
+    const broad = report(); broad.claims[0].citations[0].start_char = 0
+    expect(() => verifyResearchReport(broad, { articles: [article] })).toThrow()
+    const old = report(); old.claims[0].citations[0].body_version = "old"
+    expect(() => verifyResearchReport(old, { articles: [article] })).toThrow()
   })
   it("uses Unicode scalar offsets for citations after emoji", () => {
     const value = report(); value.claims[0].text = "支持工具调用。"

@@ -23,3 +23,6 @@ logs/
 **/*.key
 *.zip
 !web/pnpm-lock.yaml
+
+# Intermediate duplicate browser recordings; named reviewed clips are delivered.
+docs/demos/raw/

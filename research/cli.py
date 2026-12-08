@@ -16,15 +16,17 @@ from .agent import Rejected, run_task
 def parser():
     result = argparse.ArgumentParser(description="Local archive research worker")
     sub = result.add_subparsers(dest="command", required=True)
-    for name in ("index", "create", "run", "list", "get", "retry", "mcp"):
+    for name in ("index", "create", "run", "list", "get", "retry", "review", "mcp"):
         item = sub.add_parser(name)
         item.add_argument("--state", required=True, type=Path)
         if name in {"index", "create", "run", "mcp"}:
             item.add_argument("--snapshot", required=True, type=Path)
         else:
             item.add_argument("--snapshot", type=Path)
-        if name in {"run", "get", "retry"}:
+        if name in {"run", "get", "retry", "review"}:
             item.add_argument("--id", required=True)
+        if name == "review":
+            item.add_argument("--review", required=True, type=Path)
         if name == "create":
             item.add_argument("--request", required=True, type=Path)
     return result
@@ -45,6 +47,10 @@ def dispatch(args):
         return store.list()
     if args.command == "retry":
         return store.retry(args.id)
+    if args.command == "review":
+        if args.review.stat().st_size > 10000: raise ValueError("review_too_large")
+        value=json.loads(args.review.read_text(encoding="utf-8-sig"))
+        return store.review_claim(args.id, **value)
     if args.command == "index":
         from .config import create_index
         # Index libraries may emit progress; the bridge has exactly one envelope.

@@ -208,7 +208,7 @@ def evaluate(index: Any, *, directory: Path = FIXTURES, modes: tuple = MODES,
         "schema_version": 1, "generated_at": datetime.now(timezone.utc).isoformat(),
         "dataset_id": manifest["dataset_id"], "fixture_as_of": manifest["as_of"],
         "fixture_sha256": manifest["sha256"], "human_review_status": manifest["human_review_status"],
-        "scope": "Synthetic engineering diagnostic; not real-world accuracy evidence.",
+        "scope": "Actual archived corpus; draft labels pending human review." if manifest.get("corpus_kind")=="actual_local_archive_not_independently_verified" else "Synthetic engineering diagnostic; not real-world accuracy evidence.",
         "split": split, "k": k, "question_count": len(items),
         "embedding": getattr(getattr(index, "embedding", None), "label", None),
         "reranker": getattr(getattr(index, "reranker", None), "label", None),
@@ -256,9 +256,12 @@ def main() -> None:
             started = time.perf_counter()
             index.build()
             build_ms = (time.perf_counter() - started) * 1000
-            result = evaluate(index, directory=args.fixtures, modes=tuple(args.modes),
+            from .config import QueryIndex
+            measured = index if args.demo else QueryIndex(root, snapshot)
+            result = evaluate(measured, directory=args.fixtures, modes=tuple(args.modes),
                               split=args.split, k=args.k, reports=reports)
             result["build_latency_ms"] = build_ms
+            result["provider_usage"] = getattr(measured, "calls", None)
             return result
         finally:
             close = getattr(index, "close", None)

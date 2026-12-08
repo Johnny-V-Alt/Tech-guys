@@ -1,0 +1,166 @@
+{
+  "status": "NOT_RUN",
+  "reason": "real_embedding_or_reranker_not_configured",
+  "rows": [
+    {
+      "question_id": "archive-01",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-02",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-03",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-04",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-05",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-06",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-07",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-08",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-09",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-10",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-11",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-12",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-13",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-14",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-15",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-16",
+      "status": "NOT_RUN",
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "citation_validity": null,
+      "unsupported_claim_rate": null,
+      "refusal_correctness": null
+    }
+  ]
+}

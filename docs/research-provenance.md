@@ -25,3 +25,12 @@
 引文存在性与数值检查是机械一致性约束；独立模型一致性检查是模型评审。二者都不能替代人工核验整条主张。没有实际生成报告时，回答引文有效率、无依据断言与拒答指标应为 null。没有提供方返回 usage 时 token 不能按字符数伪装为实测值，也不能虚构费用。
 
 真实服务商的工具调用兼容性、真实 embedding/reranker 的质量、费用、网络失败行为、长时间运行及采集器共同负载，需要在操作者授权的本机配置中验证。不要将测试双、合成摘录或 SDK 导入成功写成真实外部模型调用成功。上线评估还需人工检查代表性真实文章与30–50题、纠正金标、记录 reviewer/date/adjudication、冻结新的事件隔离数据集，再执行独立验证。
+
+
+## 2026-12-08 实际归档试点
+
+新增11篇实际本机存档、32题，来源URL、正文哈希、日期和feed归属在`docs/evaluation/archive-20261208/sources.json`，完整正文仍在私有缓存，不复制到公开仓库。问题、相关性、短引文和答案边界是助手草拟，human_review_status=pending，独立人工审核0。它与原虚构fixture是不同数据集，不能把“真实存档”写成“报道事实已证实”。没有发现独立冲突双方时如实记录缺失，未编造对立来源。
+
+新增代码由本项目实现：`live.py`、`archive_dataset.py`、`benchmark.py`、逐主张审核与精确引用绑定、批处理预算适配、Node入库测试副本与录屏脚本。继续通过既有PraisonAI、Qdrant、MCP、httpx SDK调用；本轮未复制新第三方应用或迁移现有网站，没有新增运行时依赖。
+
+浏览器验收使用本机已安装Playwright-core1.65.0（Apache-2.0）及其Chromium／ffmpeg录制工具，仅用于本地测试和工程录屏，未打包进网站或修改运行时锁文件；脚本接受操作者指定的安装路径，视频仍保留实际执行模式。NewsNow、TrendRadar、Trafilatura、Huey、Folo和daily.dev的复用归属不变，见THIRD_PARTY_NOTICES与UPSTREAM。

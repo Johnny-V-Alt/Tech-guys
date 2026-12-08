@@ -27,14 +27,17 @@ export function verifyResearchReport(report: Row, snapshot: Row) {
   check(report && Array.isArray(report.claims) && report.claims.length <= 20, "无效研究结论")
   for (const claim of report.claims) {
     check(typeof claim.text === "string" && claim.text.length <= 600 && Array.isArray(claim.citations) && claim.citations.length > 0 && claim.citations.length <= 4, "结论需要可定位引文")
-    check(["source_report", "vendor_claim", "inference", "conflicting", "unverified"].includes(claim.kind || claim.category || claim.verification), "结论类型无效")
+    check(["fact", "source_view", "source_report", "vendor_claim", "inference", "conflicting", "unverified"].includes(claim.kind || claim.category || claim.verification), "结论类型无效")
     for (const c of claim.citations) {
       const a = snapshot.articles.find((a: Row) => a.id === c.article_id && a.enabled)
       check(a, "来源已停用或文章已不存在")
       validateCitation(c, { articles: [a] } as any)
-      check(c.content_hash === createHash("sha256").update(a.content_text || "").digest("hex"), "正文版本已变化")
+      const bodyHash = createHash("sha256").update(a.content_text || "").digest("hex")
+      check(c.content_hash === bodyHash && c.body_version === bodyHash, "正文版本已变化")
+      check(c.source_url === a.canonical_url && c.published_at === (a.published_at ?? null) && c.modified_at === (a.modified_at ?? null) && c.event_at === (a.event_at ?? null), "来源时间或地址已更正")
+      check((a.sources || []).some((s: Row) => s.source_id === c.source_id && s.kind === c.source_kind), "来源归属或类型已变化")
       const start = c.start_char ?? c.start, end = c.end_char ?? c.end
-      check(Number.isInteger(start) && Number.isInteger(end) && start >= 0 && end > start && Array.from(a.content_text || "").slice(start, end).join("").includes(c.quote), "引文定位无效")
+      check(Number.isInteger(start) && Number.isInteger(end) && start >= 0 && end > start && end <= Array.from(a.content_text || "").length && Array.from(a.content_text || "").slice(start, end).join("") === c.quote, "引文定位无效")
       check(typeof c.chunk_id === "string" && c.chunk_id.length > 0, "缺少片段标识")
     }
     const quoted = claim.citations.map((c: Row) => c.quote).join("\n")
@@ -52,12 +55,13 @@ export class ResearchService {
   get python() { return process.env.RESEARCH_PYTHON || join(this.ops.root, ".runtime", "research", "Scripts", "python.exe") }
   async snapshot() {
     const store = await getContentStore(), base = await store.processing.snapshot(), config = await this.ops.sourceConfig()
+    const configuredSources = new Map(config.sources.map((s: Row) => [s.id, s]))
     const enabled = new Set(config.sources.filter((s: Row) => s.enabled !== false).map((s: Row) => s.id))
     const parent = new Map(base.articles.map(a => [a.id, a.id]))
     const find = (id: string): string => { const p = parent.get(id)!; if (p === id) return id; const r = find(p); parent.set(id, r); return r }
     for (const { relation: r } of base.relation_cache) if (r.kind === "duplicate" && r.decision === "accepted" && parent.has(r.left_id) && parent.has(r.right_id)) { const [a,b] = [find(r.left_id),find(r.right_id)].sort(); parent.set(b,a) }
     const articles = base.articles.map(a => {
-      const sources = (a.sources as Row[]).filter(s => enabled.has(s.source_id)).map(s => ({ ...s, url: s.original_url }))
+      const sources = (a.sources as Row[]).filter(s => enabled.has(s.source_id)).map(s => ({ ...s, kind: (configuredSources.get(s.source_id) as Row | undefined)?.kind || s.kind, url: s.original_url }))
       const label = (base.label_cache[a.id] as Row | undefined)?.label
       return { ...a, enabled: sources.length > 0, sources, topics: label?.topics || [], event_id: base.events.find(e => e.article_ids.includes(a.id))?.id || null, dedup_key: find(a.id) }
     })
@@ -92,6 +96,22 @@ export class ResearchService {
     }
     check(method === "POST" && body && JSON.stringify(body).length <= 10000, "无效研究操作")
     return this.ops.serial(async () => {
+      if (body!.action === "review") {
+        check(/^[a-f0-9]{32}$/.test(body!.id), "研究任务ID无效")
+        const task = await this.command("get", ["--id", body!.id])
+        check(task.state === "succeeded" && task.report, "只有完整报告可以人工审核")
+        verifyResearchReport(task.report, snapshot)
+        const value = body!.review
+        check(value && ["supported", "rejected", "needs_changes"].includes(value.decision), "审核结论无效")
+        check(typeof value.claim_id === "string" && /^claim-[1-8]$/.test(value.claim_id), "主张无效")
+        check(typeof value.reviewer === "string" && value.reviewer.trim().length > 0 && value.reviewer.length <= 80, "请填写审核人")
+        check(typeof value.note === "string" && value.note.trim().length > 0 && value.note.length <= 1000, "请填写审核依据")
+        const reviewPath = join(this.state, `review-${randomBytes(12).toString("hex")}.json`)
+        await writeFile(reviewPath, JSON.stringify({ claim_id: value.claim_id, decision: value.decision, reviewer: value.reviewer, note: value.note }), { mode: 0o600 })
+        const result = await this.command("review", ["--id", body!.id, "--review", reviewPath])
+        await this.ops.audit("research_claim_review", { id: task.id, claim_id: value.claim_id, decision: value.decision, reviewer: value.reviewer })
+        return result
+      }
       const tasks = await this.command("list")
       check(!tasks.some((task: Row) => task.state === "running"), "已有研究任务执行中，请稍后重试")
       if (body!.action === "retry") {

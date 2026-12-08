@@ -1,0 +1,257 @@
+[
+  {
+    "id": "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+    "title": "OpenAI 再度抛出重要数学成果：宣称证明矩阵乘法指数为 9/4",
+    "canonical_url": "https://www.ithome.com/1/033/050.htm",
+    "published_at": "2026-11-26T10:52:00+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "560f543119dda7f88b9cb92f4651dc59e4f1e2ea5c5ba2c084b2735fed12c560",
+    "dedup_key": "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+    "event_id": "matrix",
+    "sources": [
+      {
+        "article_id": "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "source_id": "ithome-hot",
+        "original_url": "https://www.ithome.com/1/033/050.htm",
+        "name": "IT之家科技资讯",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/033/050.htm"
+      }
+    ]
+  },
+  {
+    "id": "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+    "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+    "canonical_url": "https://www.ithome.com/1/036/622.htm",
+    "published_at": "2026-12-03T13:47:00+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "64120096676e449739f7c30247b5a93d7c0aa5b704acf688243dad7f5060adbc",
+    "dedup_key": "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+    "event_id": "deepseek-policy",
+    "sources": [
+      {
+        "article_id": "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "source_id": "ithome-hot",
+        "original_url": "https://www.ithome.com/1/036/622.htm",
+        "name": "IT之家科技资讯",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/036/622.htm"
+      }
+    ]
+  },
+  {
+    "id": "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+    "title": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性",
+    "canonical_url": "https://www.ithome.com/1/037/286.htm",
+    "published_at": "2026-12-04T14:08:20+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "d6754347431a4d5d71c125399ae99f70c8381e66dcbefaf70cdca7dd2bd89e44",
+    "dedup_key": "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+    "event_id": "gemini-api",
+    "sources": [
+      {
+        "article_id": "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "source_id": "ithome-rss",
+        "original_url": "https://www.ithome.com/1/037/286.htm",
+        "name": "IT之家 RSS",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/037/286.htm"
+      }
+    ]
+  },
+  {
+    "id": "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+    "title": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash",
+    "canonical_url": "https://www.ithome.com/1/036/777.htm",
+    "published_at": "2026-12-04T02:22:00+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "7ad864abd09eab8a5ebb70051fdecd483a9fe3d3ea6a74ef09605842f6f17d9d",
+    "dedup_key": "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+    "event_id": "qwen-release",
+    "sources": [
+      {
+        "article_id": "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "source_id": "ithome-hot",
+        "original_url": "https://www.ithome.com/1/036/777.htm",
+        "name": "IT之家科技资讯",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/036/777.htm"
+      },
+      {
+        "article_id": "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "source_id": "ithome-rss",
+        "original_url": "https://www.ithome.com/1/036/777.htm",
+        "name": "IT之家 RSS",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/036/777.htm"
+      }
+    ]
+  },
+  {
+    "id": "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+    "title": "商汤开源机器人操作视觉语言模型 SenseNova-RoboRSI-27B 正式版，RoboDojo 评测得分超 GPT-6 Astra",
+    "canonical_url": "https://www.ithome.com/1/032/887.htm",
+    "published_at": "2026-11-26T07:54:00+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "7d995499ef009f4a8115d35497f3d0801e95ee83ecfdc382381d0781837c80c3",
+    "dedup_key": "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+    "event_id": "robot-release",
+    "sources": [
+      {
+        "article_id": "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "source_id": "ithome-hot",
+        "original_url": "https://www.ithome.com/1/032/887.htm",
+        "name": "IT之家科技资讯",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/032/887.htm"
+      },
+      {
+        "article_id": "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "source_id": "ithome-rss",
+        "original_url": "https://www.ithome.com/1/032/887.htm",
+        "name": "IT之家 RSS",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/032/887.htm"
+      }
+    ]
+  },
+  {
+    "id": "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+    "title": "腾讯开放 Hy4 数学原始思维链：开源 HyProver 系统，评测幻觉率仅 9.5%",
+    "canonical_url": "https://www.ithome.com/1/037/073.htm",
+    "published_at": "2026-12-04T08:29:00+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "974a8a9b538b1db6f0bd1a78debfba1b57c5334ed255ff9f57935145c107e541",
+    "dedup_key": "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+    "event_id": "hyprover",
+    "sources": [
+      {
+        "article_id": "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "source_id": "ithome-hot",
+        "original_url": "https://www.ithome.com/1/037/073.htm",
+        "name": "IT之家科技资讯",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/037/073.htm"
+      }
+    ]
+  },
+  {
+    "id": "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+    "title": "Introducing Search for Agents",
+    "canonical_url": "https://blog.cloudflare.com/search-for-agents/",
+    "published_at": "2026-11-25T14:00:00+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "da8e6f276fb2ce1bb8ca2d9e259b74420e27233dd5696d0ff8cba9756de0862c",
+    "dedup_key": "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+    "event_id": "cloudflare-related",
+    "sources": [
+      {
+        "article_id": "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+        "source_id": "cloudflare-blog",
+        "original_url": "https://blog.cloudflare.com/search-for-agents/",
+        "name": "Cloudflare 技术博客",
+        "kind": "developer_blog",
+        "url": "https://blog.cloudflare.com/search-for-agents/"
+      }
+    ]
+  },
+  {
+    "id": "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+    "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
+    "canonical_url": "https://blog.cloudflare.com/java4shell-waf-protection/",
+    "published_at": "2026-11-18T14:52:10+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "09694c42c26be92a80c09fcb612ce2f60a9f791b778300bc941063098958c59a",
+    "dedup_key": "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+    "event_id": "cloudflare-related",
+    "sources": [
+      {
+        "article_id": "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+        "source_id": "cloudflare-blog",
+        "original_url": "https://blog.cloudflare.com/java4shell-waf-protection/",
+        "name": "Cloudflare 技术博客",
+        "kind": "developer_blog",
+        "url": "https://blog.cloudflare.com/java4shell-waf-protection/"
+      }
+    ]
+  },
+  {
+    "id": "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774",
+    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
+    "canonical_url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
+    "published_at": "2026-11-20T20:24:38+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "e6aada08758ccb0261e972616ca46f24045537ef8749e9b87d3410a72c28b06b",
+    "dedup_key": "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774",
+    "event_id": "cloudflare-related",
+    "sources": [
+      {
+        "article_id": "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774",
+        "source_id": "cloudflare-blog",
+        "original_url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
+        "name": "Cloudflare 技术博客",
+        "kind": "developer_blog",
+        "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/"
+      }
+    ]
+  },
+  {
+    "id": "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+    "title": "间接投资 DeepSeek 后，知乎官宣与 DeepSeek 展开内容合作",
+    "canonical_url": "https://www.ithome.com/1/033/522.htm",
+    "published_at": "2026-11-27T07:44:00+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "998ccd9d7aa5ea6e6f7bb877a44c7298111e563867dd4ba086146cd1fc9d5df7",
+    "dedup_key": "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+    "event_id": "zhihu-deepseek",
+    "sources": [
+      {
+        "article_id": "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "source_id": "ithome-hot",
+        "original_url": "https://www.ithome.com/1/033/522.htm",
+        "name": "IT之家科技资讯",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/033/522.htm"
+      },
+      {
+        "article_id": "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "source_id": "ithome-rss",
+        "original_url": "https://www.ithome.com/1/033/522.htm",
+        "name": "IT之家 RSS",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/033/522.htm"
+      }
+    ]
+  },
+  {
+    "id": "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+    "title": "知乎 CEO 周源回应间接投资 DeepSeek：对长期价值有清晰判断，不会牺牲主营业务发展",
+    "canonical_url": "https://www.ithome.com/1/032/582.htm",
+    "published_at": "2026-11-26T01:51:00+00:00",
+    "modified_at": null,
+    "event_at": null,
+    "content_sha256": "0fa03d0eab1528d1f65d9e80a1ba5287f0c6cac7f4ee776f685e49659076f0c9",
+    "dedup_key": "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+    "event_id": "zhihu-deepseek",
+    "sources": [
+      {
+        "article_id": "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "source_id": "ithome-hot",
+        "original_url": "https://www.ithome.com/1/032/582.htm",
+        "name": "IT之家科技资讯",
+        "kind": "tech_media",
+        "url": "https://www.ithome.com/1/032/582.htm"
+      }
+    ]
+  }
+]

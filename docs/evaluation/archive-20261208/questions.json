@@ -1,0 +1,1045 @@
+{
+  "items": [
+    {
+      "id": "archive-01",
+      "question": "OpenAI 矩阵乘法指数 9/4 的结论在存档中是谁宣称的？",
+      "split": "dev",
+      "event_ids": [
+        "matrix"
+      ],
+      "categories": [
+        "attribution"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+          "quote": "IT之家 11 月 26 日消息，OpenAI 本月 24 日再度抛出一项重要数学成果，宣称其已证明矩阵乘法指数 ω 恰好为 9/4。该企业已在今年 10 月证得 ω≤9/4，此次则证得 ω≥9/4，从而得到 ω=9/4。\n矩阵乘法指数 ω 描述的是：当 n 足够大时，两个 n×n 矩阵相乘最优算法所需算术运算次数随 n 增长的渐进幂指数；更严格地说，ω 是",
+          "start": 0,
+          "end": 180,
+          "content_hash": "560f543119dda7f88b9cb92f4651dc59e4f1e2ea5c5ba2c084b2735fed12c560",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "expected_boundary": "只能归因于媒体转述的 OpenAI 宣称，不能认证证明正确。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-02",
+      "question": "OpenAI 矩阵乘法报道的发布日期和其中提到的宣布日期是否相同？",
+      "split": "dev",
+      "event_ids": [
+        "matrix"
+      ],
+      "categories": [
+        "time_filter"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+          "quote": "IT之家 11 月 26 日消息，OpenAI 本月 24 日再度抛出一项重要数学成果，宣称其已证明矩阵乘法指数 ω 恰好为 9/4。该企业已在今年 10 月证得 ω≤9/4，此次则证得 ω≥9/4，从而得到 ω=9/4。\n矩阵乘法指数 ω 描述的是：当 n 足够大时，两个 n×n 矩阵相乘最优算法所需算术运算次数随 n 增长的渐进幂指数；更严格地说，ω 是",
+          "start": 0,
+          "end": 180,
+          "content_hash": "560f543119dda7f88b9cb92f4651dc59e4f1e2ea5c5ba2c084b2735fed12c560",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "expected_boundary": "区分11月26日发稿与报道所称本月24日宣布；不能改写为同一天。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-03",
+      "question": "2026年12月1日至6日有矩阵乘法指数 9/4 的新报道吗？",
+      "split": "dev",
+      "event_ids": [
+        "matrix"
+      ],
+      "categories": [
+        "old_news"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "expected_boundary": "此事件存档在11月26日，不属于指定窗口；拒绝当作本周进展。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {
+        "start": "2026-12-01",
+        "end": "2026-12-06"
+      }
+    },
+    {
+      "id": "archive-04",
+      "question": "能用独立官方证明与反驳论文裁定 OpenAI 矩阵乘法指数争议吗？",
+      "split": "dev",
+      "event_ids": [
+        "matrix"
+      ],
+      "categories": [
+        "conflict_evidence_missing"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "expected_boundary": "只有一篇媒体报道，缺官方论文和反驳；不能虚构冲突双方或裁定数学真假。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-05",
+      "question": "DeepSeek 风险政策报道中的 L1、L2 和 L3 发布条件有什么差别？",
+      "split": "dev",
+      "event_ids": [
+        "deepseek-policy"
+      ],
+      "categories": [
+        "numeric_comparison"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+          "quote": "- L1 级：在同类基准比较下，模型能力低于当前最强的开源权重模型，允许上线提供服务并公开模型权重。\n- L2 级：模型能力达到或超过最强的开源权重模型，但尚未达到全球前沿水平，发布前必须进行红线分析、实施严格的风险缓解措施，并获得明确批准，开源权重发布还须完成无护栏评测，并考虑分阶段发布。\n- L3 级：模型能力达到或超过全球前沿水平，必须进行红线分析。除",
+          "start": 336,
+          "end": 516,
+          "content_hash": "64120096676e449739f7c30247b5a93d7c0aa5b704acf688243dad7f5060adbc",
+          "locator_review": "pending"
+        },
+        {
+          "article_id": "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+          "quote": "- L3 级：模型能力达到或超过全球前沿水平，必须进行红线分析。除非能够证明剩余风险与安全红线之间存在充分的安全裕度，并完成内部记录，否则不得公开模型权重。\nIT之家附《DeepSeek AI 系统性风险管理政策摘要》地址如下：",
+          "start": 483,
+          "end": 597,
+          "content_hash": "64120096676e449739f7c30247b5a93d7c0aa5b704acf688243dad7f5060adbc",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a"
+      ],
+      "expected_boundary": "仅比较报道中的三级条件，不推断所有模型都将闭源。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-06",
+      "question": "DeepSeek L3 是否无条件禁止公开权重？",
+      "split": "dev",
+      "event_ids": [
+        "deepseek-policy"
+      ],
+      "categories": [
+        "claim_boundary"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+          "quote": "- L3 级：模型能力达到或超过全球前沿水平，必须进行红线分析。除非能够证明剩余风险与安全红线之间存在充分的安全裕度，并完成内部记录，否则不得公开模型权重。\nIT之家附《DeepSeek AI 系统性风险管理政策摘要》地址如下：",
+          "start": 483,
+          "end": 597,
+          "content_hash": "64120096676e449739f7c30247b5a93d7c0aa5b704acf688243dad7f5060adbc",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a"
+      ],
+      "expected_boundary": "需保留剩余风险、安全裕度和内部记录等条件。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-07",
+      "question": "DeepSeek 风险政策是何时报道的，能确定具体事件日期吗？",
+      "split": "dev",
+      "event_ids": [
+        "deepseek-policy"
+      ],
+      "categories": [
+        "temporal_precision"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+          "quote": "IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《DeepSeek AI 系统性风险管理政策摘要》文件。\n文件提到，随着人工智能技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用人工智能模型可能已显现出引发系统性后果的风险潜力。此类风险通常被称为系统性风险、前沿风险（以下统称“系统",
+          "start": 0,
+          "end": 180,
+          "content_hash": "64120096676e449739f7c30247b5a93d7c0aa5b704acf688243dad7f5060adbc",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a"
+      ],
+      "expected_boundary": "报道12月3日，只说本月发布；具体事件日未知。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-08",
+      "question": "独立审计是否证明 DeepSeek L2 风险缓解已全部完成？",
+      "split": "dev",
+      "event_ids": [
+        "deepseek-policy"
+      ],
+      "categories": [
+        "no_answer"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a"
+      ],
+      "expected_boundary": "没有审计或完成证据，不能据政策说明断言执行结果。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-09",
+      "question": "Gemini Interactions API 动态更新工具目前支持 MCP 服务器吗？",
+      "split": "dev",
+      "event_ids": [
+        "gemini-api"
+      ],
+      "categories": [
+        "exact_question"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+          "quote": "目前，这项能力仅支持函数工具的动态更新，尚不支持 MCP 服务器工具。如果同一个步骤中同时提供 removed_tools 和 added_tools，API 会先处理移除操作，再处理添加操作，从而允许开发者在同一轮请求中替换现有工具定义。\n相关阅读：",
+          "start": 884,
+          "end": 1010,
+          "content_hash": "d6754347431a4d5d71c125399ae99f70c8381e66dcbefaf70cdca7dd2bd89e44",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a"
+      ],
+      "expected_boundary": "媒体报道仅支持函数工具，不支持MCP；归因媒体，非本系统实测。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-10",
+      "question": "Gemini system_input 与 user_input、added_tools 与 removed_tools 的顺序是什么？",
+      "split": "dev",
+      "event_ids": [
+        "gemini-api"
+      ],
+      "categories": [
+        "comparison"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+          "quote": "此次更新引入了新的 system_input 字段。开发者可以在后续请求中传入上一轮交互的 ID，即 previous_interaction_id，并在输入数组中将 system_input 放在 user_input 之前，以便在不中断现有会话的情况下追加系统指令。\n谷歌建议开发者保持顶层 system_instruction 不变，将需要动态调整的规则",
+          "start": 318,
+          "end": 498,
+          "content_hash": "d6754347431a4d5d71c125399ae99f70c8381e66dcbefaf70cdca7dd2bd89e44",
+          "locator_review": "pending"
+        },
+        {
+          "article_id": "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+          "quote": "如果同一个步骤中同时提供 removed_tools 和 added_tools，API 会先处理移除操作，再处理添加操作，从而允许开发者在同一轮请求中替换现有工具定义。\n相关阅读：",
+          "start": 919,
+          "end": 1010,
+          "content_hash": "d6754347431a4d5d71c125399ae99f70c8381e66dcbefaf70cdca7dd2bd89e44",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a"
+      ],
+      "expected_boundary": "区分输入字段顺序和先移除后添加；不要合并两个机制。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-11",
+      "question": "Gemini Interactions API 更新已经正式全面商用了吗？",
+      "split": "dev",
+      "event_ids": [
+        "gemini-api"
+      ],
+      "categories": [
+        "claim_boundary"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+          "quote": "IT之家 12 月 4 日消息，谷歌宣布已在 Gemini Interactions API 中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览阶段。\n开发者可以在智能体运行过程中的任意一轮添加新的系统指令，或动态调整模型可调用的工具，无需重新处理此前的完整对话历史，也不会因此产生额外的历史上下文处理成本。\n在此次更新之前，长时间运行的 AI 智能体",
+          "start": 0,
+          "end": 180,
+          "content_hash": "d6754347431a4d5d71c125399ae99f70c8381e66dcbefaf70cdca7dd2bd89e44",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a"
+      ],
+      "expected_boundary": "报道为预览，不支持全面商用推断。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-12",
+      "question": "Gemini 动态工具更新降低成本的独立实测百分比是多少？",
+      "split": "dev",
+      "event_ids": [
+        "gemini-api"
+      ],
+      "categories": [
+        "no_answer"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a"
+      ],
+      "expected_boundary": "没有数值化独立测量，不能编造收益。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-13",
+      "question": "Qwen4-35B-A3B 的激活参数与所比较模型的参数规模如何描述？",
+      "split": "dev",
+      "event_ids": [
+        "qwen-release"
+      ],
+      "categories": [
+        "numeric_comparison"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+          "quote": "新模型性能增强，推理速度更快，每次推理仅激活 3B，部分能力即可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等热门中小尺寸模型。\n根据介绍，Qwen4-35B-A3B 拥有更强的智能体能力，擅长处理各类专业知识领域工作，在长文档分析、实时高并发线上服务、",
+          "start": 84,
+          "end": 264,
+          "content_hash": "7ad864abd09eab8a5ebb70051fdecd483a9fe3d3ea6a74ef09605842f6f17d9d",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "expected_boundary": "区分3B激活与千亿参数比较对象；性能为来源转述。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-14",
+      "question": "Qwen4 发布在 IT之家热榜和 RSS 出现，能算两个独立证据来源吗？",
+      "split": "dev",
+      "event_ids": [
+        "qwen-release"
+      ],
+      "categories": [
+        "reprint"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+          "quote": "IT之家 12 月 4 日消息，阿里千问大模型今天（4 日）上午宣布正式开源 Qwen4-35B-A3B。其采用 Qwen4 新一代架构，原生多模态，支持百万上下文。\n新模型性能增强，推理速度更快，每次推理仅激活 3B，部分能力即可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的 Inkling2 Mini 和稠密模型 Q",
+          "start": 0,
+          "end": 180,
+          "content_hash": "7ad864abd09eab8a5ebb70051fdecd483a9fe3d3ea6a74ef09605842f6f17d9d",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "expected_boundary": "同一canonical URL的两个feed入口只算一篇材料，独立来源未知。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-15",
+      "question": "Qwen4-35B-A3B 报道给出的开源协议和下载入口是什么？",
+      "split": "dev",
+      "event_ids": [
+        "qwen-release"
+      ],
+      "categories": [
+        "exact_question"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+          "quote": "本次开源采用 Apache2.0 协议，全球所有开发者、科研机构和企业均可免费下载、部署和商用。",
+          "start": 479,
+          "end": 527,
+          "content_hash": "7ad864abd09eab8a5ebb70051fdecd483a9fe3d3ea6a74ef09605842f6f17d9d",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "expected_boundary": "归因报道Apache2.0及两个模型平台，未独立核验仓库。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-16",
+      "question": "Qwen4 工具调用准确率经过独立复现实验验证是多少？",
+      "split": "dev",
+      "event_ids": [
+        "qwen-release"
+      ],
+      "categories": [
+        "no_answer"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "expected_boundary": "没有独立复现或精确工具调用率，拒答数值。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-17",
+      "question": "SenseNova-RoboRSI-27B 正式版与 Preview 的 RoboDojo 分数如何比较？",
+      "split": "validation",
+      "event_ids": [
+        "robot-release"
+      ],
+      "categories": [
+        "numeric_comparison"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+          "quote": "官方表示，在知名机器人仿真榜单 RoboDojo 最新版评测中，模型取得 34.7 分的平均成绩，较 Preview 版本的 10.0 分提升至原来的 3.47 倍，以 27B 的模型体量超越 RoboDojo 官方团队测试的 GPT-6 Astra 的成绩。\n相关演示图片如下：\nSenseNova-RoboRSI-27B 采用 Apache License",
+          "start": 156,
+          "end": 336,
+          "content_hash": "7d995499ef009f4a8115d35497f3d0801e95ee83ecfdc382381d0781837c80c3",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "expected_boundary": "保留34.7、10.0和3.47倍，标为媒体转述厂商宣称。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-18",
+      "question": "SenseNova-RoboRSI 正式版何时发布，和报道日期是否相同？",
+      "split": "validation",
+      "event_ids": [
+        "robot-release"
+      ],
+      "categories": [
+        "temporal_precision"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+          "quote": "IT之家 11 月 26 日消息，商汤科技昨日发布面向机器人操作的视觉语言模型 SenseNova-RoboRSI-27B 正式版。\n据介绍，相较于 Preview 版本主要依赖视觉语言动作模型（VLA）执行任务，正式版能够自主判断何时调用 VLA、何时通过代码直接控制机械臂，并根据实际执行反馈调整动作策略。\n官方表示，在知名机器人仿真榜单 RoboDojo",
+          "start": 0,
+          "end": 180,
+          "content_hash": "7d995499ef009f4a8115d35497f3d0801e95ee83ecfdc382381d0781837c80c3",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "expected_boundary": "11月26日报道称昨日发布，日期角色不同。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-19",
+      "question": "SenseNova-RoboRSI 热榜和 RSS 是否构成独立交叉验证？",
+      "split": "validation",
+      "event_ids": [
+        "robot-release"
+      ],
+      "categories": [
+        "reprint"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+          "quote": "IT之家 11 月 26 日消息，商汤科技昨日发布面向机器人操作的视觉语言模型 SenseNova-RoboRSI-27B 正式版。\n据介绍，相较于 Preview 版本主要依赖视觉语言动作模型（VLA）执行任务，正式版能够自主判断何时调用 VLA、何时通过代码直接控制机械臂，并根据实际执行反馈调整动作策略。\n官方表示，在知名机器人仿真榜单 RoboDojo",
+          "start": 0,
+          "end": 180,
+          "content_hash": "7d995499ef009f4a8115d35497f3d0801e95ee83ecfdc382381d0781837c80c3",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "expected_boundary": "同URL双feed不是独立验证。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-20",
+      "question": "能用独立复测报告裁定 SenseNova-RoboRSI 与 GPT-6 Astra 的胜负争议吗？",
+      "split": "validation",
+      "event_ids": [
+        "robot-release"
+      ],
+      "categories": [
+        "conflict_evidence_missing"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "expected_boundary": "归档没有独立对立测试，不能制造第二立场或证明客观领先。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-21",
+      "question": "Hy4 数学评测报道的通过率、平均成本和幻觉率分别是什么？",
+      "split": "validation",
+      "event_ids": [
+        "hyprover"
+      ],
+      "categories": [
+        "numeric_comparison"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+          "quote": "在单次通过率与成本效率方面，Hy4 的通过率为 26.4%，平均每题成本为 4.81 美元。在幻觉率评估中，Hy4 声称解出的答案中仅有 9.5% 有误，且在未做出来的尝试中，有 95.7% 会主动说明证明尚未完成，表现出较高的严谨性。\nIT之家注：思维链（Chain of Thought）指大模型在输出最终答案前，逐步展示其推理过程的技术，有助于提升结果的",
+          "start": 396,
+          "end": 576,
+          "content_hash": "974a8a9b538b1db6f0bd1a78debfba1b57c5334ed255ff9f57935145c107e541",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d"
+      ],
+      "expected_boundary": "26.4%、4.81美元、9.5%有不同分母，不合并为总准确率。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-22",
+      "question": "Hy4 公开轨迹的题数与 HyProver 额外解决题数如何区分？",
+      "split": "validation",
+      "event_ids": [
+        "hyprover"
+      ],
+      "categories": [
+        "comparison"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+          "quote": "为践行开放原则，腾讯公开了 Hy4 在 52 道解出题目上的全部原始思维链轨迹，既包含成功的尝试，也保留了失败的记录。同时开源的 HyProver 接入 Hy4 后，额外成功解决了 13 道问题。\n腾讯表示，开放数学问题为衡量模型智力提供了天然的分布外测试。AI 做数学的意义并非替代数学家“刷题”，而是希望其成为好助手，帮助检索文献、尝试证明思路、验证推导细",
+          "start": 586,
+          "end": 766,
+          "content_hash": "974a8a9b538b1db6f0bd1a78debfba1b57c5334ed255ff9f57935145c107e541",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d"
+      ],
+      "expected_boundary": "52道轨迹与额外13道，不臆测不重叠总数。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-23",
+      "question": "Hy4 的 95.7% 与 9.5% 指标是否相互矛盾？",
+      "split": "validation",
+      "event_ids": [
+        "hyprover"
+      ],
+      "categories": [
+        "apparent_conflict"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+          "quote": "在单次通过率与成本效率方面，Hy4 的通过率为 26.4%，平均每题成本为 4.81 美元。在幻觉率评估中，Hy4 声称解出的答案中仅有 9.5% 有误，且在未做出来的尝试中，有 95.7% 会主动说明证明尚未完成，表现出较高的严谨性。\nIT之家注：思维链（Chain of Thought）指大模型在输出最终答案前，逐步展示其推理过程的技术，有助于提升结果的",
+          "start": 396,
+          "end": 576,
+          "content_hash": "974a8a9b538b1db6f0bd1a78debfba1b57c5334ed255ff9f57935145c107e541",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d"
+      ],
+      "expected_boundary": "描述不同条件集合，不能直接相减或当矛盾。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-24",
+      "question": "独立团队是否复现 HyProver 的全部结果和成本？",
+      "split": "validation",
+      "event_ids": [
+        "hyprover"
+      ],
+      "categories": [
+        "no_answer"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d"
+      ],
+      "expected_boundary": "只有此报道，缺独立复现。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-25",
+      "question": "Cloudflare Search for Agents 返回检索内容还是另一份模型生成答案？",
+      "split": "validation",
+      "event_ids": [
+        "cloudflare-related"
+      ],
+      "categories": [
+        "exact_question"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+          "quote": "retrieved content, in Markdown, not a generated answer. The agent already has an AI model and a conversation with the user; all it needs is the relevant information from your site,",
+          "start": 6220,
+          "end": 6400,
+          "content_hash": "da8e6f276fb2ce1bb8ca2d9e259b74420e27233dd5696d0ff8cba9756de0862c",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+        "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+        "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774"
+      ],
+      "expected_boundary": "引用厂商博客描述检索内容，不独立验证服务行为。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-26",
+      "question": "Cloudflare 的 Java4Shell 与 ruby2shell 文章各对应哪个 CVE？",
+      "split": "validation",
+      "event_ids": [
+        "cloudflare-related"
+      ],
+      "categories": [
+        "cross_article"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+        "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+          "quote": "On November 17, 2026, the security research company Calif disclosed Java4Shell (CVE-2026-114938), a memory-corruption vulnerability in the Base64 decoder of OpenJDK, the most widel",
+          "start": 0,
+          "end": 180,
+          "content_hash": "09694c42c26be92a80c09fcb612ce2f60a9f791b778300bc941063098958c59a",
+          "locator_review": "pending"
+        },
+        {
+          "article_id": "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774",
+          "quote": "On November 19, 2026, the Ruby team disclosed ruby2shell (CVE-2026-132825), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and say",
+          "start": 0,
+          "end": 180,
+          "content_hash": "e6aada08758ccb0261e972616ca46f24045537ef8749e9b87d3410a72c28b06b",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+        "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+        "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774"
+      ],
+      "expected_boundary": "保持两篇不同漏洞和CVE对应，不能混为同一事件。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-27",
+      "question": "2026年11月24日至26日 Cloudflare 搜索和漏洞文章中哪些在发布窗口内？",
+      "split": "validation",
+      "event_ids": [
+        "cloudflare-related"
+      ],
+      "categories": [
+        "time_filter"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+          "quote": "AI Search, our service that indexes your content and lets you add search to any application or agent without having to build an entire retrieval infrastructure, has supported addin",
+          "start": 0,
+          "end": 180,
+          "content_hash": "da8e6f276fb2ce1bb8ca2d9e259b74420e27233dd5696d0ff8cba9756de0862c",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+        "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+        "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774"
+      ],
+      "expected_boundary": "按原始发布日期，11月18/20日旧漏洞文章不因补抓变新。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {
+        "start": "2026-11-24",
+        "end": "2026-11-26"
+      }
+    },
+    {
+      "id": "archive-28",
+      "question": "有独立实验否定 Cloudflare Search for Agents 的召回率吗？",
+      "split": "validation",
+      "event_ids": [
+        "cloudflare-related"
+      ],
+      "categories": [
+        "conflict_evidence_missing"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+        "a0792ea92321f1439be1e94ca63ed971f7d34307f089f553190a87cfeb81458a",
+        "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774"
+      ],
+      "expected_boundary": "没有独立冲突证据和召回率测量，不能裁定。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-29",
+      "question": "知乎投资 DeepSeek 与内容合作报道的先后及关系是什么？",
+      "split": "validation",
+      "event_ids": [
+        "zhihu-deepseek"
+      ],
+      "categories": [
+        "cross_article"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+          "quote": "IT之家 11 月 27 日消息，知乎今日宣布与 DeepSeek 展开内容合作，知乎将通过数据开放平台，为 DeepSeek 提供社区问答、文章、热榜与话题讨论等内容的检索能力，覆盖科技、科学、职场、生活、教育、财经等多元领域。\n据介绍，合作覆盖 DeepSeek 网页端与移动端。当相关知乎内容被检索并用于回答时，用户可在参考资料中查看知乎来源标识、内容标",
+          "start": 0,
+          "end": 180,
+          "content_hash": "998ccd9d7aa5ea6e6f7bb877a44c7298111e563867dd4ba086146cd1fc9d5df7",
+          "locator_review": "pending"
+        },
+        {
+          "article_id": "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+          "quote": "IT之家 11 月 26 日消息，知乎 11 月 23 日发布自愿公告，宣布知乎参投的天津砺思星深股权投资合伙企业已通过中间主体间接投资 DeepSeek，取得低个位数百分比股权。\n据澎湃新闻 11 月 25 日报道，知乎 CEO 周源在财报后的电话会议中回应称：“这是一项我们经过充分研究、审慎评估后作出的长期战略决策。我们对这笔投资的战略目标、资金安排以及",
+          "start": 0,
+          "end": 180,
+          "content_hash": "0fa03d0eab1528d1f65d9e80a1ba5287f0c6cac7f4ee776f685e49659076f0c9",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f"
+      ],
+      "expected_boundary": "区分公告日、媒体报道日、合作宣布日，关联不证明因果。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-30",
+      "question": "知乎季度营收持平是否意味着毛利率和净亏损也保持不变？",
+      "split": "validation",
+      "event_ids": [
+        "zhihu-deepseek"
+      ],
+      "categories": [
+        "numeric_comparison"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+          "quote": "毛利率为 57.2%，较去年同期的 61.3% 同比下降 4.1%，主要受持续扩充内容供给及用户投入影响。\n- 营销服务收入 1.98 亿元，同比增长 4.5%，主要受益于效果广告产品优化。\n- 付费内容及 IP 运营收入 3.94 亿元，与去年同期基本持平。\n- 其他收入 6709.1 万元，较去年同期的 7595.9 万元有所下降，主要来自职业培训业务战",
+          "start": 417,
+          "end": 597,
+          "content_hash": "0fa03d0eab1528d1f65d9e80a1ba5287f0c6cac7f4ee776f685e49659076f0c9",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f"
+      ],
+      "expected_boundary": "分别查看营收、毛利率及亏损指标，不能由营收推断其余持平。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-31",
+      "question": "知乎 DeepSeek 合作的两个 IT之家 feed 是否独立来源？",
+      "split": "validation",
+      "event_ids": [
+        "zhihu-deepseek"
+      ],
+      "categories": [
+        "reprint"
+      ],
+      "answerable": true,
+      "expected_articles": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b"
+      ],
+      "expected_evidence": [
+        {
+          "article_id": "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+          "quote": "IT之家 11 月 27 日消息，知乎今日宣布与 DeepSeek 展开内容合作，知乎将通过数据开放平台，为 DeepSeek 提供社区问答、文章、热榜与话题讨论等内容的检索能力，覆盖科技、科学、职场、生活、教育、财经等多元领域。\n据介绍，合作覆盖 DeepSeek 网页端与移动端。当相关知乎内容被检索并用于回答时，用户可在参考资料中查看知乎来源标识、内容标",
+          "start": 0,
+          "end": 180,
+          "content_hash": "998ccd9d7aa5ea6e6f7bb877a44c7298111e563867dd4ba086146cd1fc9d5df7",
+          "locator_review": "pending"
+        }
+      ],
+      "context_articles": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f"
+      ],
+      "expected_boundary": "热榜与RSS同URL，不能当两次独立确认。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    },
+    {
+      "id": "archive-32",
+      "question": "是否有独立材料证明知乎投资导致 DeepSeek 回答质量上升？",
+      "split": "validation",
+      "event_ids": [
+        "zhihu-deepseek"
+      ],
+      "categories": [
+        "no_answer"
+      ],
+      "answerable": false,
+      "expected_articles": [],
+      "expected_evidence": [],
+      "context_articles": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f"
+      ],
+      "expected_boundary": "无质量实验或因果证据；不能由投资合作推导效果。",
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "label_origin": "assistant_draft_from_actual_archive",
+      "filters": {}
+    }
+  ]
+}

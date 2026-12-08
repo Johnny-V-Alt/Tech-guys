@@ -47,3 +47,12 @@ $env:RESEARCH_RECORD_PATH = Join-Path $PWD 'docs\research-protocol-run.json'
 协议测试使用真实 SDK、真实 Qdrant 工具与任务 SQLite；OpenAI 兼容供应商响应由 MockTransport 模拟。每次模拟决策读取上一次实际工具返回值，片段 ID 不预填。记录保留 `provider_mode=mock_protocol` 和 `model_verified=false`。模拟 token usage 是协议测试返回值，不是线上计费。另一个测试让第二次核查继续要求资料，程序在补检上限停止，不运行撰写 Agent。
 
 真实供应商、真实 embedding 与重排模型质量仍未验证。不能用该协议成功记录宣称模型研究准确率。供应商真实验收须明确配置凭据，按 [配置文档](research-agent.md) 先做小批量运行。
+
+
+## 2026-12-08 强化
+
+最终核查输入改为`draft_claims + request_scope + claim_citation_evidence`，不再提供未引用证据。每条`checks`必须包含自己的`checked_chunk_ids`，集合与该主张引用一致，才接受`supported=true`；核查理由存进主张。资料不足为`abstained`，格式错误或核查拒绝为`failed`，均不是完整成功。
+
+工具事件保存实际输出及SHA，模型事件保存响应model、system_fingerprint、usage和每次耗时；失败调用没有usage时不估算成真实token。`fact`、`source_view`、`source_report`、`vendor_claim`、`inference`、`conflicting`、`unverified`分开标识。所有模型结论仍待人工核验。
+
+真实服务和实际模型效果状态见[本轮验收](research-acceptance-20261208.md)。新增单Agent仅为配对基线，其工具仍经原生SDK循环，只有程序校验，没有隐含的第二个语义核查Agent。旧协议记录仍标记MockTransport，不改变其证据等级。

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "app_root": "D:\\CodexProjects\\tech-news-audit-20261125\\app",
+  "backup": "D:\\CodexProjects\\tech-news-audit-20261125\\research-upgrade-backup-20261208-864568e1",
+  "copied_files": 82,
+  "protected_environment_and_original_database_unchanged_before_restart": true,
+  "native_dependencies": "preserved existing server node_modules; dependency versions unchanged",
+  "real_model_status": "NOT_RUN",
+  "health": "ok",
+  "research_http_status": 200,
+  "served_javascript": "index-C7UH5nRn.js"
+}

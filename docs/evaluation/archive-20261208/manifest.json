@@ -1,0 +1,23 @@
+{
+  "dataset_id": "actual-archive-pilot-20261208",
+  "as_of": "2026-12-08T00:00:00Z",
+  "sha256": {
+    "snapshot.json": "ce57f550a76ed8003e7547e8c7bb7659a3e648ce251bc6a81afa7ea928373eee",
+    "questions.json": "543df0dc8cc3eb1f78d955af570eb0cdbc258860797736af7b890e14112a446a"
+  },
+  "human_review_status": "pending",
+  "independently_human_checked_questions": 0,
+  "corpus_kind": "actual_local_archive_not_independently_verified",
+  "label_origin": "assistant_draft",
+  "grouping": "conservative related-event clusters; benchmark-only; not Node event annotations",
+  "archive_input_sha256": "8414dbcbb7225fe325a3eab0c5c014cb098be63c6fb1273056942d5b8fd92a93",
+  "article_count": 11,
+  "question_count": 32,
+  "limitations": [
+    "Narrow pilot; all reported news remains unverified.",
+    "No independently conflicting pair was found in selected archive. Conflict samples test disclosure of missing opposing evidence.",
+    "No fabricated missing-body article added. Positive missing-body and independent-conflict coverage remain pending.",
+    "Reprints here are actual same-URL feed aliases, not invented independent publishers.",
+    "Evidence spans and relevance labels are drafts, not human gold. Full bodies are private."
+  ]
+}

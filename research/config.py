@@ -32,8 +32,25 @@ def create_index(state, snapshot, mode="keyword"):
             raise ProviderConfigurationError("embedding_not_configured")
         url, model, key = (os.environ.get("RESEARCH_EMBEDDING_" + name, "") for name in ("URL", "MODEL", "KEY"))
         embedding = BoundedEmbedding(OpenAIEmbeddingProvider(url, model, key, batch_size=64,
-            revision=os.environ.get("RESEARCH_EMBEDDING_REVISION", ""), timeout=20))
+            revision=os.environ.get("RESEARCH_EMBEDDING_REVISION", ""), timeout=20,
+            allow_http=os.environ.get("RESEARCH_ALLOW_LOCAL_HTTP")=="1"))
         if mode == "rerank":
             url, model, key = (os.environ.get("RESEARCH_RERANK_" + name, "") for name in ("URL", "MODEL", "KEY"))
-            reranker = HTTPReranker(url, model, key, timeout=20)
+            reranker = HTTPReranker(url, model, key, timeout=20, allow_http=os.environ.get("RESEARCH_ALLOW_LOCAL_HTTP")=="1")
     return ResearchIndex(state, snapshot, embedding=embedding, reranker=reranker)
+
+
+class QueryIndex:
+    """Fresh per-query provider budgets for batch evaluation of one fixed index."""
+    def __init__(self, root, snapshot):
+        self.root, self.snapshot = root, snapshot
+        self.embedding = self.reranker = None
+        self.calls = []
+
+    def search_articles(self, query, mode, **kwargs):
+        index = create_index(self.root, self.snapshot, mode)
+        hits = index.search_articles(query, mode=mode, **kwargs)
+        self.calls.append({'mode': mode, 'embedding_usage': getattr(index.embedding, 'usage', None),
+                           'reranker_usage': getattr(index.reranker, 'usage', None)})
+        self.embedding, self.reranker = index.embedding, index.reranker
+        return hits

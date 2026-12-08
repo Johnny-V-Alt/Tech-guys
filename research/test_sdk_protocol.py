@@ -13,14 +13,16 @@ from research.tasks import TaskStore
 from research.test_retrieval import article, write_snapshot
 
 
-@pytest.mark.parametrize("repeat_supplement", [False, True])
-def test_actual_praisonai_three_agent_supplement_loop(tmp_path, repeat_supplement):
+@pytest.mark.parametrize("repeat_supplement,final_mode", [(False,"supported"),(True,"supported"),(False,"rejected"),(False,"malformed")])
+@pytest.mark.parametrize("model_id", ["protocol-fixture", "local/fixture"])
+def test_actual_praisonai_three_agent_supplement_loop(tmp_path, repeat_supplement, model_id, final_mode):
     from openai import AsyncOpenAI
     snapshot = tmp_path / 'snapshot.json'
     write_snapshot(snapshot, [article('a', 'Orion v2 supports two tools. This is a synthetic release.', title='Orion tool calling'), article('b', 'Patch CVE-2026-12345 applies to Agent tools.', title='Security patch')])
     state = {'calls': 0, 'seen': [], 'chunks': {}}
     def transport(request):
         payload=json.loads(request.content)
+        assert payload['model']==model_id
         state['calls']+=1
         state['seen'].append(payload)
         step=state['calls']
@@ -56,8 +58,13 @@ def test_actual_praisonai_three_agent_supplement_loop(tmp_path, repeat_supplemen
             message={'role':'assistant','content':json.dumps({'title':'Synthetic multi-agent result','claims':[{'text':c['text'],'verification':'source_report','citations':[{'chunk_id':c['chunk_id'],'quote':c['text']}]}], 'limitations':['Mock provider protocol; not a real model quality evaluation.']})}
         else:
             assert step==10
-            assert 'draft_claims' in payload['messages'][-1]['content']
-            message={'role':'assistant','content':json.dumps({'checks':[{'claim_id':'claim-1','supported':True,'reason':'Exact synthetic source quote.'}]})}
+            material=json.loads(payload['messages'][-1]['content'])['data']
+            assert 'draft_claims' in material and 'accepted_evidence' not in material
+            assert set(material['claim_citation_evidence'])=={'claim-1'}
+            assert [c['article_id'] for c in material['claim_citation_evidence']['claim-1']]==['b']
+            assert 'Orion v2' not in json.dumps(material['claim_citation_evidence'])
+            message={'role':'assistant','content':json.dumps({'checks':[{'claim_id':'claim-1','checked_chunk_ids':[state['chunks']['b']['chunk_id']],'supported':final_mode!='rejected','reason':'Exact synthetic source quote.'}]})}
+        if step==10 and final_mode=='malformed': message['content']='not valid JSON'
         return httpx.Response(200,json={'id':f'mock-{step}','object':'chat.completion','created':0,'model':'protocol-fixture','choices':[{'index':0,'message':message,'finish_reason':'tool_calls' if step in (1,2,5,6) else 'stop'}], 'usage':{'prompt_tokens':11,'completion_tokens':7,'total_tokens':18}})
     clients=[]
     def factory():
@@ -65,14 +72,19 @@ def test_actual_praisonai_three_agent_supplement_loop(tmp_path, repeat_supplemen
         async_client=AsyncOpenAI(api_key='test-placeholder',base_url='https://provider.invalid/v1',http_client=httpx.AsyncClient(transport=httpx.MockTransport(transport)))
         clients.append((sync,async_client))
         return {'sync':sync,'async':async_client}
-    with patch.dict(os.environ,{'RESEARCH_LIVE':'1','RESEARCH_MODEL':'protocol-fixture','OPENAI_API_KEY':'test-placeholder','OPENAI_BASE_URL':'https://provider.invalid/v1','PRAISONAI_TELEMETRY_DISABLED':'true','DO_NOT_TRACK':'1'}):
+    with patch.dict(os.environ,{'RESEARCH_LIVE':'1','RESEARCH_MODEL':model_id,'OPENAI_API_KEY':'test-placeholder','OPENAI_BASE_URL':'https://provider.invalid/v1','PRAISONAI_TELEMETRY_DISABLED':'true','DO_NOT_TRACK':'1'}):
         store=TaskStore(tmp_path/'tasks')
         task=store.create({'question':'Orion tools security','mode':'keyword','execution':'praisonai'})
         result=run_task(store,task['id'],snapshot,provider_client_factory=factory)
     for sync,async_client in clients:
         sync.close()
         asyncio.run(async_client.close())
-    assert result['state']=='succeeded',(result['failure_reason'],state['calls'],state['seen'])
+    if not repeat_supplement and final_mode!='supported':
+        assert result['state']=='failed' and result['report'] is None
+        assert result['failure_reason']==('invalid_model_json' if final_mode=='malformed' else 'consistency_check_rejected')
+        assert len([e for e in result['events'] if e['type']=='model_usage'])==10
+        return
+    assert result['state']==('abstained' if repeat_supplement else 'succeeded'),(result['failure_reason'],state['calls'],state['seen'])
     if repeat_supplement:
         assert state['calls']==8
         assert result['report']['answer_status']=='abstained'
@@ -89,7 +101,7 @@ def test_actual_praisonai_three_agent_supplement_loop(tmp_path, repeat_supplemen
     assert result['report']['model_verified'] is False
     assert result['report']['metrics']['actual_usage'][0]['total_tokens']==18
     record=Path(os.environ.get('RESEARCH_RECORD_PATH', str(tmp_path/'protocol-run.json')))
-    record.write_text(json.dumps({'scope':'Actual PraisonAI 1.8.8 agents and tool executions; mocked OpenAI responses, no model quality claim', 'task':result},ensure_ascii=False,indent=2),encoding='utf-8')
+    record.write_text(json.dumps({'scope':'Actual PraisonAI 1.8.8 agents and tool executions; mocked OpenAI responses, no model quality claim', 'task':result},ensure_ascii=False,indent=2),encoding='utf-8',newline='\n')
 
 
 def test_actual_mcp_success_search_read_history(tmp_path):

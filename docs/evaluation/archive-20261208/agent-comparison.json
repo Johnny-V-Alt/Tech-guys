@@ -1,0 +1,74 @@
+[
+  {
+    "question_id": "archive-01",
+    "pipeline": "single_agent",
+    "mode": "rerank",
+    "status": "NOT_RUN",
+    "reason": "pass_run_models_and_configure_all_real_services",
+    "quality": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "latency_ms": null,
+    "generation_cost_estimate": null
+  },
+  {
+    "question_id": "archive-01",
+    "pipeline": "three_agent",
+    "mode": "rerank",
+    "status": "NOT_RUN",
+    "reason": "pass_run_models_and_configure_all_real_services",
+    "quality": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "latency_ms": null,
+    "generation_cost_estimate": null
+  },
+  {
+    "question_id": "archive-20",
+    "pipeline": "single_agent",
+    "mode": "rerank",
+    "status": "NOT_RUN",
+    "reason": "pass_run_models_and_configure_all_real_services",
+    "quality": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "latency_ms": null,
+    "generation_cost_estimate": null
+  },
+  {
+    "question_id": "archive-20",
+    "pipeline": "three_agent",
+    "mode": "rerank",
+    "status": "NOT_RUN",
+    "reason": "pass_run_models_and_configure_all_real_services",
+    "quality": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "latency_ms": null,
+    "generation_cost_estimate": null
+  },
+  {
+    "question_id": "archive-28",
+    "pipeline": "single_agent",
+    "mode": "rerank",
+    "status": "NOT_RUN",
+    "reason": "pass_run_models_and_configure_all_real_services",
+    "quality": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "latency_ms": null,
+    "generation_cost_estimate": null
+  },
+  {
+    "question_id": "archive-28",
+    "pipeline": "three_agent",
+    "mode": "rerank",
+    "status": "NOT_RUN",
+    "reason": "pass_run_models_and_configure_all_real_services",
+    "quality": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "latency_ms": null,
+    "generation_cost_estimate": null
+  }
+]

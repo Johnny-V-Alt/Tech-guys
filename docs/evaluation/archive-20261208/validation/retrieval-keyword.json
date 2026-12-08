@@ -1,0 +1,857 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-07T16:53:23.238361+00:00",
+  "dataset_id": "actual-archive-pilot-20261208",
+  "fixture_as_of": "2026-12-08T00:00:00Z",
+  "fixture_sha256": {
+    "snapshot.json": "ce57f550a76ed8003e7547e8c7bb7659a3e648ce251bc6a81afa7ea928373eee",
+    "questions.json": "543df0dc8cc3eb1f78d955af570eb0cdbc258860797736af7b890e14112a446a"
+  },
+  "human_review_status": "pending",
+  "scope": "Actual archived corpus; draft labels pending human review.",
+  "split": "validation",
+  "k": 8,
+  "question_count": 16,
+  "embedding": null,
+  "reranker": null,
+  "generation_model_calls": 0,
+  "external_sdk_run": false,
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost": null
+  },
+  "notes": [
+    "Latency is measured search wall time; build time is separate.",
+    "Recall/MRR/nDCG use binary relevance and collapse reprint/chunk duplicates by dedup_key.",
+    "K is the raw chunk budget, before duplicate collapse. Macro means exclude nulls; n is reported.",
+    "Citation existence does not establish semantic support.",
+    "No-answer empty retrieval is a retrieval proxy, not a generated refusal score.",
+    "Claims/refusals are null unless actual reports are supplied; support needs human annotations."
+  ],
+  "aggregate": {
+    "keyword": {
+      "recall_at_k": {
+        "mean": 0.875,
+        "n": 12
+      },
+      "precision_at_k": {
+        "mean": 0.13541666666666666,
+        "n": 12
+      },
+      "mrr_at_k": {
+        "mean": 0.6666666666666666,
+        "n": 12
+      },
+      "ndcg_at_k": {
+        "mean": 0.7142081326706542,
+        "n": 12
+      },
+      "gold_evidence_coverage": {
+        "mean": 0.75,
+        "n": 12
+      },
+      "no_answer_retrieval_empty": {
+        "mean": 0.0,
+        "n": 4
+      },
+      "citation_validity": {
+        "mean": null,
+        "n": 0
+      },
+      "unsupported_claim_rate": {
+        "mean": null,
+        "n": 0
+      },
+      "refusal_correctness": {
+        "mean": null,
+        "n": 0
+      },
+      "latency_ms": {
+        "median": 9.032400000251073,
+        "p95_nearest_rank": 13.00840000021708,
+        "n": 16
+      }
+    }
+  },
+  "rows": [
+    {
+      "question_id": "archive-17",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "numeric_comparison"
+      ],
+      "latency_ms": 10.62999999976455,
+      "retrieved_article_ids": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "retrieved_chunk_ids": [
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-18",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "temporal_precision"
+      ],
+      "latency_ms": 9.24970000050962,
+      "retrieved_article_ids": [
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "retrieved_chunk_ids": [
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-19",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "reprint"
+      ],
+      "latency_ms": 12.162200000602752,
+      "retrieved_article_ids": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "retrieved_chunk_ids": [
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.125,
+      "ndcg_at_k": 0.31546487678572877,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-20",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "conflict_evidence_missing"
+      ],
+      "latency_ms": 13.00840000021708,
+      "retrieved_article_ids": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254"
+      ],
+      "retrieved_chunk_ids": [
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-21",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "numeric_comparison"
+      ],
+      "latency_ms": 12.12779999968916,
+      "retrieved_article_ids": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "retrieved_chunk_ids": [
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-22",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "comparison"
+      ],
+      "latency_ms": 8.90490000074351,
+      "retrieved_article_ids": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "retrieved_chunk_ids": [
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-23",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "apparent_conflict"
+      ],
+      "latency_ms": 8.324399999764864,
+      "retrieved_article_ids": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "retrieved_chunk_ids": [
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-24",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "no_answer"
+      ],
+      "latency_ms": 9.159899999758636,
+      "retrieved_article_ids": [
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b"
+      ],
+      "retrieved_chunk_ids": [
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-25",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "exact_question"
+      ],
+      "latency_ms": 8.206999999856635,
+      "retrieved_article_ids": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "retrieved_chunk_ids": [
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "ndcg_at_k": 0.0,
+      "gold_evidence_coverage": 0.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-26",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "cross_article"
+      ],
+      "latency_ms": 8.72460000027786,
+      "retrieved_article_ids": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "c851a250df92def96949f9a38b7520849e8022c305259b96b22a6f7a40877774"
+      ],
+      "retrieved_chunk_ids": [
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "c143d48d3b0880e4582f9f767d179912d6c76ff0200c59fb685a6285fe0f1fad"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 0.125,
+      "ndcg_at_k": 0.19342640361727081,
+      "gold_evidence_coverage": 0.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-27",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "time_filter"
+      ],
+      "latency_ms": 7.612999999764725,
+      "retrieved_article_ids": [
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333"
+      ],
+      "retrieved_chunk_ids": [
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "b1ba77099c0a476c9f0970ab036fbf0c0c0bcfc42c3eaed4ddd37ae37a3bcd35"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 0.25,
+      "ndcg_at_k": 0.43067655807339306,
+      "gold_evidence_coverage": 0.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 4,
+      "retrieved_unique_groups": 4,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-28",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "conflict_evidence_missing"
+      ],
+      "latency_ms": 9.833600000092702,
+      "retrieved_article_ids": [
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "a9bc069d7df2112171f7d581825bc11505d2b27a06782707707dc394915d0333",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "retrieved_chunk_ids": [
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "7c11382921277e4f3a76cddf9205a8d423407c147a424fffcb79c7810330ae2e",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-29",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "cross_article"
+      ],
+      "latency_ms": 8.477700000184996,
+      "retrieved_article_ids": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "retrieved_chunk_ids": [
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.25,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 2,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-30",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "numeric_comparison"
+      ],
+      "latency_ms": 8.616199999778473,
+      "retrieved_article_ids": [
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "retrieved_chunk_ids": [
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-31",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "reprint"
+      ],
+      "latency_ms": 9.562400000504567,
+      "retrieved_article_ids": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c"
+      ],
+      "retrieved_chunk_ids": [
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.125,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "gold_evidence_coverage": 1.0,
+      "no_answer_retrieval_empty": null,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 1,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    },
+    {
+      "question_id": "archive-32",
+      "split": "validation",
+      "mode": "keyword",
+      "categories": [
+        "no_answer"
+      ],
+      "latency_ms": 8.178299999599403,
+      "retrieved_article_ids": [
+        "db1e18fdd4cd30a62bd6fe0b85b91e17b5d2ee2824507ca6ef230414c408a53b",
+        "6a62b2abc7f2c189c16c2dbb74d3ab2034a9e0f40a93fb134acfed1c12ec9d2f",
+        "b21335b7670ccf6e9757015c20f26e3e2a19db3650d947ab8848d40edea44d7d",
+        "4e59b3358b6d8d48bd0a5f95855d4da4e4774ce122bd62654db5b8ce2cc4237a",
+        "3f4037fc022d90788f7d7785f3c7d2a275bbbe03a3c523ae8689fd87fa268e5a",
+        "0b677b033af59c6f29e34e9fb276a7f34d1f3284e1a82557730ae6e35dc3c254",
+        "8697089908f2c82596ed9a1718ddaef40e4ee53bf6c7dd92ef3d81de93f4227c",
+        "a7b70bd1ca3f4c08b8199a8b4ef681534abd79f353c4bc286e7ac60cd125a197"
+      ],
+      "retrieved_chunk_ids": [
+        "91fe7a40b2d526894d507982d0b596e304cc4d0c9ee4e3de3ff4b07e78384e44",
+        "0054aa34d9a38bf7fc18d37b0dbc353138edcbbb2360cf5b3c85f8c06fc0a561",
+        "a1d58ee4ad0b469e8993b7ae0872fbbeed571707eacd92f064b967f4299a0127",
+        "049603a6a1f64bc71678ccfdd9d0f51b4caae700187129234536d23b0bde6701",
+        "686a36aa182ab47ea514bc9432c9ed14c11802c24c42a918447d7b6732902205",
+        "b98209853fc4686613004c122aa91c5adb1ee497ff6b0808fd1e5797ce35485e",
+        "2fba02a3f928686abe3a319839f68d4c40a8fae5624abba6a920cc853a474e39",
+        "cf5fe18dce779c6690ce6f0622c8f020145edcb38383d464623a86b63092e51b"
+      ],
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mrr_at_k": null,
+      "ndcg_at_k": null,
+      "gold_evidence_coverage": null,
+      "no_answer_retrieval_empty": false,
+      "retrieved_chunks": 8,
+      "retrieved_unique_groups": 8,
+      "relevant_groups": 0,
+      "citation_validity": null,
+      "citation_count": 0,
+      "unsupported_claim_rate": null,
+      "annotated_claim_count": 0,
+      "refusal_correctness": null
+    }
+  ],
+  "status": "RAN",
+  "build": {
+    "generation": "gen-b1eca9d85cca4938996eabf36bd520c3",
+    "snapshot_sha256": "ce57f550a76ed8003e7547e8c7bb7659a3e648ce251bc6a81afa7ea928373eee",
+    "unchanged": true,
+    "chunks": 49,
+    "embedding_fingerprint": null,
+    "embedded_chunks": 0,
+    "reused_chunks": 49,
+    "reused_vectors": 0,
+    "embedding_label": null
+  },
+  "build_and_evaluation_ms": 2219.804999999724,
+  "provider_usage": [
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    },
+    {
+      "mode": "keyword",
+      "embedding_usage": null,
+      "reranker_usage": null
+    }
+  ],
+  "configured_embedding_model": null,
+  "configured_embedding_revision": null,
+  "configured_reranker_model": null
+}

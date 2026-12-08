@@ -101,15 +101,17 @@ def _load_snapshot(path: Path):
         db_path = Path(authority['db_path']).resolve()
         with sqlite3.connect(db_path.as_uri() + '?mode=ro', uri=True, timeout=5) as db:
             db.row_factory = sqlite3.Row
-            facts = {row['id']: dict(row) for row in db.execute('SELECT id,canonical_url,title,content_status,content_text,published_at FROM content_articles')}
+            columns={row['name'] for row in db.execute('PRAGMA table_info(content_articles)')}
+            fields=['id','canonical_url','title','content_status','content_text','published_at'] + [k for k in ('modified_at','event_at') if k in columns]
+            facts = {row['id']: dict(row) for row in db.execute('SELECT '+','.join(fields)+' FROM content_articles')}
         source_bytes = Path(authority['sources_path']).read_bytes()
         source_config = json.loads(source_bytes.decode('utf-8-sig'))
-        enabled = {row['id'] for row in source_config['sources'] if row.get('enabled',True)}
+        enabled = {row['id']:row for row in source_config['sources'] if row.get('enabled',True)}
         revision = json.dumps(facts, sort_keys=True, ensure_ascii=False).encode('utf-8') + source_bytes
         for aid, value in list(by_id.items()):
             live = facts.get(aid)
-            sources = [source for source in value.get('sources',[]) if source.get('source_id') in enabled]
-            same = live is not None and all(live.get(k) == value.get(k) for k in ('canonical_url','title','content_status','content_text','published_at'))
+            sources = [source for source in value.get('sources',[]) if source.get('source_id') in enabled and enabled[source['source_id']].get('kind',source.get('kind'))==source.get('kind')]
+            same = live is not None and all(live.get(k) == value.get(k) for k in fields if k!='id')
             by_id[aid] = {**value, 'sources': sources, 'enabled': bool(same and sources and value.get('enabled'))}
     return snapshot, by_id, _sha(raw + revision)
 
@@ -431,7 +433,8 @@ class ResearchIndex:
             result = {key: chunk[key] for key in ('chunk_id', 'article_id', 'body_version', 'content_hash',
                                                    'start', 'end', 'text')}
             result.update(title=article.get('title', ''), source_url=article.get('canonical_url'),
-                          published_at=article.get('published_at'), source_kind=source.get('kind', 'unknown'),
+                          published_at=article.get('published_at'), modified_at=article.get('modified_at'),
+                          event_at=article.get('event_at'), source_kind=source.get('kind', 'unknown'),
                           source_id=source.get('source_id'), dedup_key=dedup_key, score=float(score),
                           content_status=article.get('content_status'),
                           publication_precision=article.get('publication_precision'), retrieval_mode=mode,
