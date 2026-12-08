@@ -1,13 +1,56 @@
 # Tech-guys · 可溯源科技情报研究 Agent
 
+在现有科技资讯采集与阅读平台上增加研究层：PraisonAI 检索、证据核查、报告撰写三个 Agent，结合 Qdrant 索引、MCP 工具与逐主张引用，研究结果保留来源、时间和正文版本。
 
-[当前开发分支](https://github.com/Johnny-V-Alt/Tech-guys/tree/feature/traceable-research-agent) · [架构与恢复](docs/research-agent.md) · [实际归档评测／NOT_RUN](docs/research-acceptance-20261208.md) · [演示与录屏](docs/research-job-demo.md) · [求职说明](docs/research-career.md)
+当前分支包含原新闻平台及新增研究层，网页提供阅读、管理与研究入口。
 
-**保留原新闻平台，新增PraisonAI三Agent、版本安全Qdrant索引与MCP stdio研究层。真实生成／embedding／重排未配置，真实模型评测NOT_RUN；32题实际归档标签全部待人工审核。** 原32题合成工程诊断继续单独保留，不冒充真实质量成绩。
+[当前研究源码](https://github.com/Johnny-V-Alt/Tech-guys/tree/feature/traceable-research-agent) · [架构与配置](https://github.com/Johnny-V-Alt/Tech-guys/blob/feature/traceable-research-agent/docs/research-agent.md) · [三 Agent 协议](https://github.com/Johnny-V-Alt/Tech-guys/blob/feature/traceable-research-agent/docs/research-multi-agent.md) · [最新验收](https://github.com/Johnny-V-Alt/Tech-guys/blob/feature/traceable-research-agent/docs/research-acceptance-20261208.md) · [工程录屏](https://github.com/Johnny-V-Alt/Tech-guys/blob/feature/traceable-research-agent/docs/demos/README.md) · [求职讲解](https://github.com/Johnny-V-Alt/Tech-guys/blob/feature/traceable-research-agent/docs/research-career.md)
 
-把计算机相关的新消息聚合到一起，按领域、时间和来源阅读，保留原文依据，再进行人工选稿或可选的 AI 归纳与评优。
+## 工程能力
 
-**Windows 本机网站。优先复用 NewsNow、TrendRadar，再用连接代码组成完整的数据与阅读流程。**
+- **有界研究流程**：检索 Agent 使用 PraisonAI SDK 原生工具循环；核查可接收、要求一次补检或拒答，撰写仅接收通过核查的证据。
+- **可定位引用**：文章ID、正文哈希与版本、精确短引文和字符位置；最终核查绑定每条主张自己的引文，人工审核独立留痕。
+- **版本安全检索**：SQLite 作为内容事实源，Qdrant 索引可重建；增量代次切换、来源撤销和元数据变化使旧证据失效。
+- **持久任务**：租约、心跳、调用与时间上限，防止过期 worker 覆盖新尝试；重试不承诺恢复未保存的模型响应。
+- **实际 MCP stdio**：搜索、正文、事件历史与受限报告工具；模型不具备发布、任意文件或任意网络访问权限。
+- **完整产品集成**：React / TypeScript / Node、Python、采集与阅读、引用导航、审核和移动布局。
+
+## 当前验证状态
+
+| 范围 | 已有证据 |
+| --- | --- |
+| 工程回归 | 最新提交记录Python73项、Node108项通过，TypeScript与构建通过 |
+| 三 Agent 协议 | 真实SDK和工具执行，供应商响应由MockTransport模拟；不是模型质量实测 |
+| 真实归档试点 | 11篇实际存档、32题、8个关联事件组；开发／验证各16题，独立人工审核0题 |
+| 已运行检索 | 关键词基线；验证分区Recall@8为0.875，标签待审核，不是研究回答准确率 |
+| 真实模型与语义检索 | 生成、embedding、reranker、单／三Agent对照均为NOT_RUN |
+| 录屏 | 确定性摘录、缺配置、缺证据等工程路径，0次模型调用 |
+
+真实归档正文不随仓库发布，完整复现实验需要同版本归档副本；公开合成fixture可用于工程验证。真实模型效果、独立冲突材料、人工审核及未见任务验证仍待完成。项目不宣称三Agent优于单Agent，也不将精确引文存在等同于结论成立。
+
+## 运行研究分支
+
+Windows、Python3.12、Node24，先取得当前分支：
+
+```powershell
+git clone --branch feature/traceable-research-agent https://github.com/Johnny-V-Alt/Tech-guys.git tech-guys-agent
+cd tech-guys-agent
+& .\setup.ps1
+& .\research-setup.ps1
+& .\launch.ps1
+```
+
+打开 http://127.0.0.1:4320/research 。无模型配置时可显式使用确定性摘录；真实模型研究需要私有服务配置与明确开启，操作见[验收入口](https://github.com/Johnny-V-Alt/Tech-guys/blob/feature/traceable-research-agent/docs/research-acceptance-20261208.md)。
+
+## 上游与新增工作
+
+NewsNow、TrendRadar 等提供平台与采集基础，daily.dev／Folo提供部分前端参考；本项目新增研究工具、索引代次、Agent交接、任务持久化、引用校验、审核与评测。来源及许可证见[复用说明](https://github.com/Johnny-V-Alt/Tech-guys/blob/feature/traceable-research-agent/docs/research-provenance.md)与本仓库第三方声明。
+
+---
+
+## 原新闻平台：安装与使用
+
+以下保留采集、阅读、编辑及运维说明；在默认main运行这些命令不会自动获得尚在功能分支的研究模块。
 
 ## 下载后怎样运行
 
